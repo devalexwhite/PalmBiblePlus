@@ -61,4 +61,5 @@
   3    4     false     AUTOOFF_IN_AUTOSCROLL
   3    5     false     SHOW_CHAPTER_VERSE_IN_SEARCH
   3    6     true      SHOW_POPUP_LIST_IN_VIEWER
+  3    7     false     LONG_TAP_POPUP_XREF
 

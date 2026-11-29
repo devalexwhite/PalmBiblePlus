@@ -22,6 +22,8 @@
 
 
 #include <stdio.h>
+#include <stdlib.h>
+#include <ctype.h>
 
 char *table[256] = {
     "\x00", "*", "*", ":", "c", "d", "f", "g",
@@ -95,8 +97,16 @@ int main(int argc, char **argv)
         "			     Call68KFuncType *call68KFuncP)\n"
         "{\n\n\tchar *args = (char *)userData68KP;\n#else\n"
         "void initChars(char *args) {\n#endif\n\tint i;\n"
-        "\tfor (i=0; i<0xff; i++)\n"
-        "\t\targs[i] = args[256+i] = args[512+i] = TxtGlueLowerChar( i );\n");
+        "\tfor (i=0; i<0xff; i++) {\n"
+        "\t\tunsigned char c = (unsigned char)i;\n"
+        "\t\tif ((c >= 'A' && c <= 'Z') || (c >= 0xC0 && c <= 0xDE && c != 0xD7))\n"
+        "\t\t\tc += 32;\n"
+        "\t\telse if (c == 0x8A || c == 0x8C || c == 0x8E)\n"
+        "\t\t\tc += 16;\n"
+        "\t\telse if (c == 0x9F)\n"
+        "\t\t\tc = 0xFF;\n"
+        "\t\targs[i] = args[256+i] = args[512+i] = (char)c;\n"
+        "\t}\n");
 
 
     for (j = 0; j <= 0xff; j++) {

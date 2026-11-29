@@ -27,11 +27,13 @@
 #ifndef PALMFONTCONV_PALMTYPES_H
 #define PALMFONTCONV_PALMTYPES_H
 
+#include <stdint.h>
+
 typedef unsigned char Boolean;
 typedef unsigned char Byte;
-typedef unsigned short Word;
-typedef signed short SWord;
-typedef unsigned long DWord;
+typedef uint16_t Word;
+typedef int16_t SWord;
+typedef uint32_t DWord;
 typedef struct FontTagV2 {
 /* 0 */ Word fontType;
 /* 2 */ Word firstChar;

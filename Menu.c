@@ -24,7 +24,7 @@
 
 #include <PalmOS.h>
 #include "PalmBible.h"
-#include "PalmBible_res.h"
+#include "Palmbible_Res.h"
 
 // arpruss: 04/01/04: simplified code by creating actions array
 static struct {

@@ -35,7 +35,7 @@
 #include "sonyjog.h"
 #include "tw.h"
 #include "PalmBible.h"
-#include "PalmBible_res.h"
+#include "Palmbible_Res.h"
 #include "PalmChars.h"
 #include "keyboard.h"
 #include "rotate.h"
@@ -45,7 +45,7 @@
 #ifdef OPT_SPEAK
 #include "flite.h"
 #endif
-#include "hsExt.h"
+#include "hsext.h"
 
 // #define TEST_SPEAK  // For testing speech without Moose
 

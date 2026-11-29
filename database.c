@@ -27,7 +27,7 @@
 #include <VFSMgr.h>
 #include "DIA.h"
 #include "PalmBible.h"
-#include "PalmBible_Res.h"
+#include "Palmbible_Res.h"
 #include "unzip.h"
 #include "zfile.h"
 

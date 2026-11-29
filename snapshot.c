@@ -22,7 +22,7 @@
 
 #include <PalmOS.h>
 #include "PalmBible.h"
-#include "Palmbible_res.h"
+#include "Palmbible_Res.h"
 //#include "snapshot.h"
 
 DmOpenRef snapshotDB;

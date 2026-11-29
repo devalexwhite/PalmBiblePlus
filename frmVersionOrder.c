@@ -5,7 +5,7 @@
 #include <PalmOS.h>
 #include <VFSMgr.h>
 #include "PalmBible.h"
-#include "PalmBible_res.h"
+#include "Palmbible_Res.h"
 #include "resize.h"
 
 typedef struct VersionType {

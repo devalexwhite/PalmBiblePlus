@@ -32,7 +32,7 @@
 #include "endianutils.h"
 #include "grayfont.h"
 #include "grayfontutils.h"
-#include "PalmBible_Res.h"
+#include "Palmbible_Res.h"
 #ifdef OPT_BOOLEAN
 #include "BooleanSearch.h"
 #endif

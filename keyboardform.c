@@ -23,7 +23,7 @@
 #include <TxtGlue.h>
 #include "sonyjog.h"
 #include "PalmBible.h"
-#include "PalmBible_res.h"
+#include "Palmbible_Res.h"
 #include "keyboard.h"
 #include "resize.h"
 #include "tw.h"

@@ -1,0 +1,61 @@
+//This software and its source code is in the Public Domain.
+//Use at your own risk.
+
+//palmprof fixes a problem with some recent PalmOS PDAs that
+//do not allow you to start typing in some text fields
+//immediately, but require an extra tap.  To install,
+//just hotsync palmprof. You can run it to turn on and
+//off.  Turn off before deleting.
+
+
+#include "palmprof_Res.h"
+
+#define	kFrmNavHeaderFlagsObjectFocusStartState  0x00000001
+#define	kFrmNavHeaderFlagsAppFocusStartState     0x00000002
+
+VERSION ID 1 "1.00"
+APPLICATIONICONNAME ID 1000 "palmprof"
+
+STRING ID strInfo "palmprof is a simple profiler.  It requires a card to dump data to."
+
+FORM ID frmMain AT (0 0 160 160)
+NOFRAME
+BEGIN
+  TITLE "palmprof 1.00"
+
+  LABEL "Public Domain by A. R. Pruss" AUTOID AT (CENTER 16) FONT 0
+
+  FIELD ID fldInfo AT (5 PREVBOTTOM + 1 150 77) NONEDITABLE MULTIPLELINES
+  LABEL "Total hits recorded: " AUTOID AT (5 PREVBOTTOM + 1)
+  FIELD ID fldTotal AT (PREVRIGHT PREVTOP 60 11) NONEDITABLE
+
+  PUSHBUTTON "Off" ID btnOff AT (5 BOTTOM@140 75 20) GROUP grpOnOff
+  PUSHBUTTON "On" ID btnOn AT (RIGHT@155 PREVTOP 75 20) GROUP grpOnOff
+  BUTTON "Dump" ID btnDump AT (5 BOTTOM@158 AUTO AUTO) USABLE
+  BUTTON "Clear" ID btnClear AT (PREVRIGHT+5 PREVTOP AUTO AUTO) USABLE
+  BUTTON "Refresh" ID btnRefresh AT (PREVRIGHT+5 PREVTOP AUTO AUTO) USABLE
+END
+
+ALERT altErrWrite
+ERROR
+BEGIN
+     TITLE "Error writing"
+     MESSAGE "Error writing profiler data to card (maybe you have no card?)"
+     BUTTONS "OK"
+END
+
+ALERT altNoData
+ERROR
+BEGIN
+     TITLE "No data"
+     MESSAGE "No profiler data is currently available."
+     BUTTONS "OK"
+END
+
+ALERT altSaved
+INFORMATION
+BEGIN
+     TITLE "Saved!"
+     MESSAGE "Profiler data saved to ^1 on card."
+     BUTTONS "OK"
+END

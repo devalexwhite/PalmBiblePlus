@@ -1,0 +1,4 @@
+#!/bin/sh
+indent -bad -bbo -br -cdb -cdw -ce -cli4 -i4 -kr -l80 -nlp -nut -sc  $1
+sed "s/(  )/()/g" < $1 > $1.out
+mv $1.out $1

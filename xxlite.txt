@@ -1,0 +1,2 @@
+To generate the xxlite version, do not define OPT_FULL, and then
+rename the _xlite version to _xxlite.

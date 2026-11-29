@@ -1,0 +1,83 @@
+/*
+ * $Id$
+ */
+
+TODO
+
+General
+04/12/2008 02:40p.
+- The is fatal error when select menu, then Paste, for example, in the Search form
+
+- Fix 0x8000 in the feature memory free space function
+- Fix oddities with deleting search phrase
+- Check for available memory for word cache for search
+- Fix odd popup after PPI on left pane of split screen
+- Remove italics before PPI call
+- Highlight-and-copy (vs double-tap) (userwaldo)
+- Boxes around books/verse numbers (really? I think ours is more elegant) (Lou)
+- Search highlights search terms (Brandon/ClieTh55)
+- xref verse in different database
+- Colored Footnotes  (Done)
+* Configurable color for each bookmark category's highlight  (Ricardo: Done 21/11/2005 07:28a.)
+- Drop-Down History
+- Third screen of split screen
+- Try freeing some memory?
+- Verse input indicator
+- Choose xref database
+- Deaccent translit
+- Fullscreen mode (EinZtein)
+- Strict checks in decode.c for format string insertion
+- \Ci\C italics
+- Fix times when a hidden footnote appears at the beginning of a line instead of the end
+  because a space is wider than a footnote character so wrapping occurred the line before
+
+- Verse num tap brings to top (might break double-tap)?
+- Chapter/verse input in frmMain (is this still wanted?)
+- Bugfix: Extra word in CUV Phil (seems to be in the version? Also in MSGi.)
+- BibleReader copyrighted versions (e.g. NIV) (need permission: 17 USC 1201)
+
+Companion Applications
+- Maps (Cosmin)
+- Markup viewer to jump to Bible+ for verses (Cosmin)
+- Return-to-app integration (e.g., for concordance, markup viewer, Devotions)
+- Skinmaker (d-roC)
+
+Bookmark Stuff
+- Bookmark annotations as inline notes
+- Import bookmark with Memo (hard)
+- Bookmark annotations as separate version in lowerViewer (hard)
+- Link bookmark annotations to memos and display as separate version (hard)
+- Better Bookmark right arrow for pre-OS4 (still an issue?)
+- Export search results as bookmark category
+- More categories/multi-category bookmark (seems like an OS limitation) (luke)
+- Bookmark verse spans (hard: diff versions have diff verses) (luke)
+  - Hack: "Jn 3:16-17 set bookmark Jn 3:16, put 17 first in note." (MJD)
+
+Localization
+
+New Preferences
+- Alphabetized set-controls, except icons at top
+- Set-controls can be saved/restored as skins
+- Scroll full-screen to integer line
+- frmGotoYCH should list books top-to-bottom (not L-to-R) or make a pref
+- Graffiti Goto pause time (currently hardwired 3s) should be configurable
+- Chapter breaks optional
+
+------------------------------------------------------------------------
+
+Design Discussion
+
+Copyrighted Versions: there's a substitution cipher for each word. It doesn't
+seem trivially based on ^, but there sure are a bunch of EORs executed in
+the fourth code segment! Key setup? Of course, the DMCA prohibits me from
+publishing anything I do here, so why bother... If someone writes a readWord()
+for encrypted versions, we should talk and figure out a good way to incorporate
+it in a way that doesn't involve me breaking US law.
+
+Faster search: Some optimizations based on when the verse stops could be
+useful for advancing rdrReader->verse to the first possible verse match.
+Also, should chapter++ and verse=0, but need to look out for overflow.
+
+Import bookmarks: a bit of parsing. Possibly not too difficult. Selecting
+the memo itself is problematic; perhaps it can be done with copy-and-paste.
+

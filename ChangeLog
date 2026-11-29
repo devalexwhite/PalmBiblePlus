@@ -1,0 +1,47 @@
+2004-03-30 16:20 GMT-5 Ricardo Ramirez R. <rramirez/at/landatech/dot/com>
+   * Makefile
+     + USE_COLLAPSEUTILS_DEFINE_C because pilrc requires -D XXX and gcc
+       -DXXX
+
+2004-03-30 08:54 GMT-5 Ricardo Ramirez R. <rramirez/at/landatech/dot/com>
+   * fastgoto.c
+     * When returning to the previous form fixed.
+     * Formating of code
+     * Changed the function name from ReturnToMainForm to ReturnToPrevForm
+       to reflect the true
+
+2004-03-19 10:08 GMT-5 Ricardo Ramirez R. <rramirez/at/landatech/dot/com>
+   * frmGoto.c, frmMain.c, Menu.c, fastgoto.c
+     * Changed FrmGotoForm to FrmPopupForm
+   * fastgoto.c PalmBible.rcp
+     * Columns changed 10 in standard screen size, and to 14 in landscape.
+     + Memory leaks solved
+
+2004-03-17 11:23 GMT-5 Ricardo Ramirez R. <rramirez/at/landatech/dot/com>
+   * fastgoto.c
+     + Support for PalmOS 3.5.3
+   * fastgoto.c PalmBible.rcp
+     * Columns changed from 8 to 9 in standard screen size, and from 11 to 13
+       in landscape.
+
+2004-03-16 15:32 GMT-5 Ricardo Ramirez R. <rramirez/at/landatech/dot/com>
+   * fastgoto.c
+     * Show the current chapter in Chapter selector
+     * The chapter/verse numbers are centered
+     + The button back works
+
+2004-03-12 08:50 GMT-5 Ricardo Ramirez R. <rramirez/at/landatech/dot/com>
+   * fastgoto.c
+     + Go directly  to verse selector for books with only one chapter
+     + DIA Support
+     + 5 Navigator support
+   * main.c
+     + Handle event for form Fast Goto
+   * PalmBible.rcp
+     + Added FastGoto form
+   * PalmBible_res.h
+     + Added define for cmdBack
+   * frmGoto.c, Menu.c
+     * Changed lines with FrmGotoForm(frmGoto) to FrmGotoForm(frmFastGoto)
+   * frmMain.c
+     + Added Grafitti Shortcut G

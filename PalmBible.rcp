@@ -1,0 +1,1837 @@
+/*****************************************************************************
+
+    Bible Reader for Palm
+    Copyright (C) 2001  Poetry H.C. Poon
+    Modifications (C) 2003 Yih-Chun Hu
+
+    This program is free software; you can redistribute it and/or
+    modify it under the terms of the GNU General Public License
+    as published by the Free Software Foundation; either version 2
+    of the License, or (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with this program; if not, write to the Free Software
+    Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.
+
+    You may contact Poetry H.C. Poon at poetry@hongkong.com
+
+*****************************************************************************/
+/*
+ * $Id: PalmBible.rcp,v 1.263 2013/12/02 06:18:22 arpruss Exp $
+ */
+/****************************************************************************\
+* Warning: If you change the appearance of a form here, please ensure that   *
+* the form still looks proper when the display area is expanded or collapsed *
+\****************************************************************************/
+
+#include "Palmbible_Res.h"
+#include "resizeconsts.h"
+
+#define	kFrmNavHeaderFlagsObjectFocusStartState  0x00000001
+#define	kFrmNavHeaderFlagsAppFocusStartState     0x00000002
+
+APPLICATION ID 1 "PBLP"
+APPLICATIONICONNAME ID 1000 "strBibleReader"
+VERSION ID 1 "3.4 RC 9"
+
+// Enable Handera support
+HEX "sKst" ID 1000 0x00 0x00 0x00 0x00
+
+// Enable Dana Alphasmart large screen
+HEX "wTap" ID 1000
+    0x00 0x00 0x00 0x01
+
+#define BIN_FULLSCREEN    0
+#define BIN_NEEDINPUT     1
+#define BIN_BOOKSELECTION 2
+#define BIN_MAINFORM      3
+
+WORDLIST ID resizeFormIndex
+BEGIN
+    frmMain         frmMain
+    frmVersionInfo  frmVersionInfo
+    frmMemoEdit     frmMemoEdit
+    frmAnnoteEdit   frmAnnoteEdit
+    frmSkinChooser  frmSkinChooser
+    frmAbout        frmAbout
+    frmBookmark     frmBookmark
+    frmAddBookmark  frmAddBookmark
+    frmSearchResult frmSearchResult
+    frmSearch       frmSearch
+    frmDeleteVer    frmDeleteVer
+    frmGotoYCH      frmGotoYCH
+    frmFastGoto     frmFastGoto
+    frmPref         frmPref
+    frmKeyboard     frmKeyboard
+END
+
+ICONFAMILYEX
+BEGIN
+    BITMAP "bmp/bible_22x22x1.bmp" BPP 1
+    BITMAP "bmp/bible_22x22x2.bmp" BPP 2
+    BITMAP "bmp/bible_22x22x4.bmp" BPP 4
+    BITMAP "bmp/bible_22x22x8.bmp" BPP 8 DENSITY 1 TRANSPARENT 126 126 126
+    BITMAP "bmp/bp_64x44x8.bmp" BPP 8 DENSITY 2  TRANSPARENCY 0 255 0
+END
+
+SMALLICONFAMILYEX
+BEGIN
+    BITMAP "bmp/bible_15x9x1.bmp" BPP 1
+    BITMAP "bmp/bible_15x9x2.bmp" BPP 2
+    BITMAP "bmp/bible_15x9x4.bmp" BPP 4
+    BITMAP "bmp/bible_15x9x8.bmp" BPP 8 DENSITY 1
+    BITMAP "bmp/bible_30x18x8.bmp" BPP 8 DENSITY 2 TRANSPARENT 136 136 136
+END
+
+BITMAPFAMILY ID imgPPBL
+BEGIN
+    BITMAP "bmp/bible_22x22x1.bmp" BPP 1
+    BITMAP "bmp/bible_22x22x2.bmp" BPP 2
+    BITMAP "bmp/bible_22x22x4.bmp" BPP 4
+    BITMAP "bmp/bible_22x22x8.bmp" BPP 8 DENSITY 1 COMPRESS TRANSPARENT 126 126 126
+END
+
+BITMAPFAMILY ID imgNote
+BEGIN
+    BITMAP "bmp/Note_6x8x8.bmp" BPP 8 DENSITY 1 COMPRESS TRANSPARENT 255 255 255
+END
+
+BITMAPFAMILYEX ID imgSwapVerSelected
+BEGIN
+    BITMAP "bmp/swapver_s_7x11x4.bmp" BPP 4
+    BITMAP "bmp/swapver_s_7x11x8.bmp" BPP 8
+    BITMAP "bmp/swapver_s_10x18x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgSwapVer
+BEGIN
+    BITMAP "bmp/swapver_7x11x4.bmp" BPP 4
+    BITMAP "bmp/swapver_7x11x8.bmp" BPP 8
+    BITMAP "bmp/swapver_10x18x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAP ID imgLineLow "bmp/linelow_9x9x4.bmp" NOCOMPRESS
+BITMAP ID imgLineMid "bmp/linemid_9x9x4.bmp" NOCOMPRESS
+BITMAP ID imgLineHigh "bmp/linehigh_9x9x4.bmp" NOCOMPRESS
+
+BITMAP ID imgWordLow "bmp/wordlow_9x9x4.bmp" NOCOMPRESS
+BITMAP ID imgWordMid "bmp/wordmid_9x9x4.bmp" NOCOMPRESS
+BITMAP ID imgWordHigh "bmp/wordhigh_9x9x4.bmp" NOCOMPRESS
+
+BITMAPFAMILYEX ID imgForwardHandera 
+BEGIN
+     BITMAP "bmp/forward_15x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgForwardSelectedHandera 
+BEGIN
+     BITMAP "bmp/forward_s_15x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgBackHandera 
+BEGIN
+     BITMAP "bmp/back_12x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgBackSelectedHandera 
+BEGIN
+     BITMAP "bmp/back_s_12x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgBookmarkHandera
+BEGIN
+  BITMAP "bmp/bookmark_20x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgBookmarkSelectedHandera 
+BEGIN
+     BITMAP "bmp/bookmark_s_20x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgFindHandera 
+BEGIN
+     BITMAP "bmp/find_20x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgFindSelectedHandera 
+BEGIN
+     BITMAP "bmp/find_s_20x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgJumpHandera 
+BEGIN 
+      BITMAP "bmp/jump_21x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgJumpSelectedHandera 
+BEGIN 
+      BITMAP "bmp/jump_s_21x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgSnapshotHandera 
+BEGIN
+     BITMAP "bmp/snapshot_20x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgSnapshotSelectedHandera 
+BEGIN
+     BITMAP "bmp/snapshot_s_20x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgSwapverHandera 
+BEGIN 
+      BITMAP "bmp/swapver_11x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgSwapverSelectedHandera 
+BEGIN
+     BITMAP "bmp/swapver_s_11x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgToggleDualHandera 
+BEGIN
+     BITMAP "bmp/toggle_dual_17x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgToggleDualSelectedHandera 
+BEGIN
+     BITMAP "bmp/toggle_dual_s_17x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgVersionHandera 
+BEGIN
+     BITMAP "bmp/version_18x18x4.bmp" BPP 4
+END
+
+BITMAPFAMILYEX ID imgVersionSelectedHandera 
+BEGIN
+     BITMAP "bmp/version_s_18x18x4.bmp" BPP 4
+END     
+
+
+BITMAPFAMILYEX ID imgBackSelected COMPRESS
+BEGIN
+    BITMAP "bmp/back_s_8x12x1.bmp" BPP 1
+    BITMAP "bmp/back_s_8x12x4.bmp" BPP 4
+    BITMAP "bmp/back_s_8x12x8.bmp" BPP 8
+    BITMAP "bmp/back_s_16x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgForwardSelected COMPRESS
+BEGIN
+    BITMAP "bmp/forward_s_10x12x1.bmp" BPP 1
+    BITMAP "bmp/forward_s_10x12x4.bmp" BPP 4
+    BITMAP "bmp/forward_s_10x12x8.bmp" BPP 8
+    BITMAP "bmp/forward_s_20x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgSetVerSelected COMPRESS
+BEGIN
+    BITMAP "bmp/version_s_12x12x1.bmp" BPP 1
+    BITMAP "bmp/version_s_12x12x4.bmp" BPP 4
+    BITMAP "bmp/version_s_12x12x8.bmp" BPP 8
+    BITMAP "bmp/version_s_24x24x8_WITH_CROSS.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgGotoSelected COMPRESS
+BEGIN
+    BITMAP "bmp/jump_s_14x12x1.bmp" BPP 1
+    BITMAP "bmp/jump_s_14x12x4.bmp" BPP 4
+    BITMAP "bmp/jump_s_14x12x8.bmp" BPP 8
+    BITMAP "bmp/jump_s_28x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgSearchSelected COMPRESS
+BEGIN
+    BITMAP "bmp/find_s_13x12x1.bmp" BPP 1
+    BITMAP "bmp/find_s_13x12x4.bmp" BPP 4
+    BITMAP "bmp/find_s_13x12x8.bmp" BPP 8
+    BITMAP "bmp/find_s_26x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgBookmarkSelected COMPRESS
+BEGIN
+    BITMAP "bmp/bookmark_s_13x12x1.bmp" BPP 1
+    BITMAP "bmp/bookmark_s_13x12x4.bmp" BPP 4
+    BITMAP "bmp/bookmark_s_13x12x8.bmp" BPP 8
+    BITMAP "bmp/bookmark_s_26x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgSnapshotSelected COMPRESS
+BEGIN
+    BITMAP "bmp/snapshot_s_13x12x1.bmp" BPP 1
+    BITMAP "bmp/snapshot_s_13x12x4.bmp" BPP 4
+    BITMAP "bmp/snapshot_s_13x12x8.bmp" BPP 8
+    BITMAP "bmp/snapshot_s_26x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgToggleDualSelected COMPRESS
+BEGIN
+    BITMAP "bmp/toggle_dual_s_11x12x1.bmp" BPP 1
+    BITMAP "bmp/toggle_dual_s_11x12x4.bmp" BPP 4
+    BITMAP "bmp/toggle_dual_s_11x12x8.bmp" BPP 8
+    BITMAP "bmp/toggle_dual_s_22x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgHelpSelected COMPRESS
+BEGIN
+    BITMAP "bmp/help_s_10x10x1.bmp" BPP 1
+    BITMAP "bmp/help_s_10x10x8.bmp" BPP 8 TRANSPARENCY 0 255 0
+    BITMAP "bmp/help_s_20x20x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgBack COMPRESS
+BEGIN
+    BITMAP "bmp/back_8x12x1.bmp" BPP 1
+    BITMAP "bmp/back_8x12x4.bmp" BPP 4
+    BITMAP "bmp/back_8x12x8.bmp" BPP 8
+    BITMAP "bmp/back_16x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgForward COMPRESS
+BEGIN
+    BITMAP "bmp/forward_10x12x1.bmp" BPP 1
+    BITMAP "bmp/forward_10x12x4.bmp" BPP 4
+    BITMAP "bmp/forward_10x12x8.bmp" BPP 8
+    BITMAP "bmp/forward_20x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgSetVer COMPRESS
+BEGIN
+    BITMAP "bmp/version_12x12x1.bmp" BPP 1
+    BITMAP "bmp/version_12x12x4.bmp" BPP 4
+    BITMAP "bmp/version_12x12x8.bmp" BPP 8
+    BITMAP "bmp/version_24x24x8_WITH_CROSS.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgGoto COMPRESS
+BEGIN
+    BITMAP "bmp/jump_14x12x1.bmp" BPP 1
+    BITMAP "bmp/jump_14x12x4.bmp" BPP 4
+    BITMAP "bmp/jump_14x12x8.bmp" BPP 8
+    BITMAP "bmp/jump_28x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgSearch COMPRESS
+BEGIN
+    BITMAP "bmp/find_13x12x1.bmp" BPP 1
+    BITMAP "bmp/find_13x12x4.bmp" BPP 4
+    BITMAP "bmp/find_13x12x8.bmp" BPP 8
+    BITMAP "bmp/find_26x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgBookmark COMPRESS
+BEGIN
+    BITMAP "bmp/bookmark_13x12x1.bmp" BPP 1
+    BITMAP "bmp/bookmark_13x12x4.bmp" BPP 4
+    BITMAP "bmp/bookmark_13x12x8.bmp" BPP 8
+    BITMAP "bmp/bookmark_26x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgSnapshot COMPRESS
+BEGIN
+    BITMAP "bmp/snapshot_13x12x1.bmp" BPP 1
+    BITMAP "bmp/snapshot_13x12x4.bmp" BPP 4
+    BITMAP "bmp/snapshot_13x12x8.bmp" BPP 8
+    BITMAP "bmp/snapshot_26x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgToggleDual COMPRESS
+BEGIN
+    BITMAP "bmp/toggle_dual_11x12x1.bmp" BPP 1
+    BITMAP "bmp/toggle_dual_11x12x4.bmp" BPP 4
+    BITMAP "bmp/toggle_dual_11x12x8.bmp" BPP 8
+    BITMAP "bmp/toggle_dual_22x24x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+BITMAPFAMILYEX ID imgHelp COMPRESS
+BEGIN
+    BITMAP "bmp/help_10x10x1.bmp" BPP 1
+    BITMAP "bmp/help_10x10x8.bmp" BPP 8 TRANSPARENCY 0 255 0
+    BITMAP "bmp/help_20x20x8.bmp" BPP 8 DENSITY 2 TRANSPARENCY 0 255 0
+END
+
+
+MENU ID mnufrmMain
+BEGIN
+    PULLDOWN "strNavigate"
+	BEGIN
+		MENUITEM "strForward" ID mnuForward "F"
+		MENUITEM "strBack" ID mnuBack "B"
+		MENUITEM SEPARATOR
+		MENUITEM "strJumpMenu" ID mnuGotoYCH "J"
+		MENUITEM "strGotoMenu" ID mnuGoto "Z"
+		MENUITEM SEPARATOR
+		MENUITEM "strNotesMenu" ID mnuNotes "M"
+		MENUITEM SEPARATOR
+		MENUITEM "strBookmarkMenu" ID mnuBookmark "K"
+		MENUITEM "strAddBookmarkMenu" ID mnuAddBookmark "A"
+		MENUITEM SEPARATOR
+		MENUITEM "strSearchMenu" ID mnuSearch "S"
+	END
+	PULLDOWN "strView"
+	BEGIN
+		MENUITEM "strToggleFootnotes" ID mnuToggleFootnotes "N"
+		MENUITEM SEPARATOR
+		MENUITEM "strSplitUnsplitWindow" ID mnuSplitUnsplitWindow "D"
+		MENUITEM "strSwapSplitWindows" ID mnuSwapSplitWindows "W"
+		MENUITEM SEPARATOR
+		MENUITEM "strCopyScreen" ID mnuCopyScreen "C"
+		MENUITEM "strCopyVerse" ID mnuCopyVerse
+		MENUITEM SEPARATOR
+		MENUITEM "TOGGLE_AUTOSCROLL" ID mnuAutoscroll "U"
+#ifdef OPT_SPEAK
+		MENUITEM "SPEAK_TEXT" ID mnuSpeak "P"
+#endif
+		MENUITEM "TOGGLE_NIGHTMODE" ID mnuNightMode "I"
+	END
+	PULLDOWN "strOptions"
+	BEGIN
+		MENUITEM "strPreferencesMenu" ID mnuPreferences "R"
+		MENUITEM "strSkinChooserMenu" ID mnuSkinChooser
+		MENUITEM "strKeyboardMenu" ID mnuKeyboard "O"
+//		MENUITEM "strVersionOrderMenu" ID mnuVersionOrder "V"
+		MENUITEM SEPARATOR
+		MENUITEM "strDeleteVerMenu" mnuDeleteVer
+		MENUITEM SEPARATOR
+		MENUITEM "strVersionInfoMenu" ID mnuVersionInfo
+		MENUITEM "strAboutReader" ID mnuAbout
+	END
+END
+
+STRING ID strTitleWidth     "128"
+
+FORM ID frmMain AT (0 0 160 160)
+USABLE
+MENUID mnufrmMain
+BEGIN
+	/*
+	 * rramirez 2004/04/02
+	 * There is a problem when the current title is shorter than
+	 * the previous, FrmCopyTitle does the job, but not
+	 * FrmSetTitle, so I changed again in frmMain and set the title in
+	 * this resource of grater size
+	 */
+	TITLE "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+
+	/* where these buttons are affect maxTitleWidth in PalmBible.h */
+	/*
+	 * rramirez: These buttons are arranged at runtime
+	 */
+	BUTTON "" ID btnToggleDual AT (148 0 11 13) NOFRAME GRAPHICAL BITMAPID imgToggleDual SELECTEDBITMAPID imgToggleDualSelected
+	BUTTON "" ID btnSnapshot AT (148 0 13 13) NOFRAME GRAPHICAL BITMAPID imgSnapshot SELECTEDBITMAPID imgSnapshotSelected
+	BUTTON "" ID btnBookmark AT (148 0 13 13) NOFRAME GRAPHICAL BITMAPID imgBookmark SELECTEDBITMAPID imgBookmarkSelected
+	BUTTON "" ID btnSearch AT (148 0 13 13) NOFRAME GRAPHICAL BITMAPID imgSearch SELECTEDBITMAPID imgSearchSelected
+	BUTTON "" ID btnGoto AT (148 0 14 13) NOFRAME GRAPHICAL BITMAPID imgGoto SELECTEDBITMAPID imgGotoSelected
+	BUTTON "" ID btnSetVer AT (148 0 12 13) NOFRAME GRAPHICAL BITMAPID imgSetVer SELECTEDBITMAPID imgSetVerSelected
+	BUTTON "" ID btnSwapVer AT (148 0 12 13) NOFRAME GRAPHICAL BITMAPID imgSwapVer SELECTEDBITMAPID imgSwapVerSelected
+	BUTTON "" ID btnForward AT (148 0 10 13) NOFRAME GRAPHICAL BITMAPID imgForward SELECTEDBITMAPID imgForwardSelected NONUSABLE
+	BUTTON "" ID btnBack AT (148 0 8 13) NOFRAME GRAPHICAL BITMAPID imgBack SELECTEDBITMAPID imgBackSelected NONUSABLE
+
+  	BUTTON "" ID btnToggleDualHandera AT (148 0 17 18) NOFRAME GRAPHICAL BITMAPID imgToggleDualHandera SELECTEDBITMAPID imgToggleDualSelectedHandera
+  	BUTTON "" ID btnSnapshotHandera AT (148 0 20 18) NOFRAME GRAPHICAL BITMAPID imgSnapshotHandera SELECTEDBITMAPID imgSnapshotSelectedHandera
+  	BUTTON "" ID btnBookmarkHandera AT (148 0 20 18) NOFRAME GRAPHICAL BITMAPID imgBookmarkHandera SELECTEDBITMAPID imgBookmarkSelectedHandera
+  	BUTTON "" ID btnSearchHandera AT (148 0 20 18) NOFRAME GRAPHICAL BITMAPID imgFindHandera SELECTEDBITMAPID imgFindSelectedHandera
+  	BUTTON "" ID btnGotoHandera AT (148 0 21 18) NOFRAME GRAPHICAL BITMAPID imgJumpHandera SELECTEDBITMAPID imgJumpSelectedHandera
+  	BUTTON "" ID btnSetVerHandera AT (148 0 20 18) NOFRAME GRAPHICAL BITMAPID imgVersionHandera SELECTEDBITMAPID imgVersionSelectedHandera
+  	BUTTON "" ID btnSwapVerHandera AT (148 0 18 18) NOFRAME GRAPHICAL BITMAPID imgSwapverHandera SELECTEDBITMAPID imgSwapverSelectedHandera
+  	BUTTON "" ID btnForwardHandera AT (148 0 15 18) NOFRAME GRAPHICAL BITMAPID imgForwardHandera SELECTEDBITMAPID imgForwardSelectedHandera NONUSABLE
+  	BUTTON "" ID btnBackHandera AT (148 0 12 18) NOFRAME GRAPHICAL BITMAPID imgBackHandera SELECTEDBITMAPID imgBackSelectedHandera NONUSABLE
+
+	GADGET ggtView AT (GGTVIEW_TOPLEFTX GGTVIEW_TOPLEFTY GGTVIEW_EXTENTX GGTVIEW_EXTENTY)
+	LIST "" lstMainVer AT (RIGHT@160 11 90 154) NONUSABLE
+
+	/*
+	 * Gadgets for treos
+	 */
+	GADGET ID 2000 AT (153 0 7 13) USABLE
+	GADGET ID 2001 AT (140 0 13 13) USABLE
+	GADGET ID 2002 AT (133 0 7 13) USABLE
+END
+
+NAVIGATION ID frmMain
+    INITIALSTATE kFrmNavHeaderFlagsAppFocusStartState
+    INITIALOBJECTID 1
+    JUMPOBJECTID 2
+    BOTTOMLEFTOBJECTID 3
+    NAVIGATIONMAP
+      ROW btnBack btnForward btnSwapVer btnSetVer btnGoto btnSearch btnBookmark btnSnapshot btnToggleDual 2000 2001 2002
+      ROW ggtView
+    END
+
+WORDLIST ID frmMain  // resize info
+BEGIN
+    DIA_FORM_USE_BIN // formFlags
+    BIN_MAINFORM     // bin
+    DIA_STATE_MIN    // preferredState
+    // Object data
+    0             DIA_H_PLUS_DH+DIA_W_PLUS_DW          0 // the form itself
+    btnToggleDual DIA_X_RIGHT 0
+    btnSnapshot   DIA_X_RIGHT 0
+    btnBookmark   DIA_X_RIGHT 0
+    btnSearch     DIA_X_RIGHT 0
+    btnGoto       DIA_X_RIGHT 0
+    btnSetVer     DIA_X_RIGHT 0
+    btnSwapVer    DIA_X_RIGHT 0
+    btnForward    DIA_X_RIGHT 0
+    btnBack       DIA_X_RIGHT 0
+    ggtView       DIA_W_PLUS_DW+DIA_H_PLUS_DH 0
+    lstMainVer    DIA_X_RIGHT 0
+END
+
+
+// This form will be used to control shuttling between popups
+FORM ID frmController AT (0 0 160 160)
+USABLE
+MODAL
+NOFRAME
+SAVEBEHIND
+BEGIN
+    // empty form
+END
+
+
+FORM ID frmGoto AT (2 2 156 156)
+USABLE
+MODAL
+HELPID strGotoFormHelp
+BEGIN
+	TITLE "strGoto"
+
+	POPUPTRIGGER "" popMainVer AT (5 12 50 15) LEFTANCHOR
+	LIST "" lstMainVer AT (PREVLEFT+10 PREVTOP+2 50 44) VISIBLEITEMS 4 NONUSABLE
+	POPUPLIST ID popMainVer lstMainVer
+
+	POPUPTRIGGER "" popSubVer AT (80 12 50 15) LEFTANCHOR NONUSABLE
+	LIST "" lstSubVer AT (PREVLEFT+10 PREVTOP+2 50 44) VISIBLEITEMS 4 NONUSABLE
+	POPUPLIST ID popSubVer lstSubVer
+
+	LIST "" lstBook AT (5 28 146 66) VISIBLEITEMS 6 NONUSABLE
+
+	LABEL "strChapter" AUTOID AT (5 97)
+	LABEL "strVerse" AUTOID AT (PREVLEFT PREVTOP+12)
+
+	FIELD fldChapter AT (PREVRIGHT+5 PREVTOP-12 15 13) MAXCHARS 3 UNDERLINED EDITABLE NUMERIC RIGHTALIGN
+	FIELD fldVerse AT (PREVLEFT PREVTOP+12 PREVWIDTH PREVHEIGHT) MAXCHARS 3 UNDERLINED EDITABLE NUMERIC RIGHTALIGN
+	SCROLLBAR sclChapter AT (PREVRIGHT+5 PREVTOP-12+3 145-PREVRIGHT 7) NONUSABLE VALUE 1 MIN 1 MAX 1 PAGESIZE 1
+	SCROLLBAR sclVerse AT (PREVLEFT PREVTOP+12 PREVWIDTH PREVHEIGHT) NONUSABLE VALUE 1 MIN 1 MAX 1 PAGESIZE 1
+
+	CHECKBOX "strDualVer" chkDualVer AT (5 124 AUTO 11)
+
+
+	BUTTON "strOK" ID cmdOK AT (5 139 AUTO 13)
+	BUTTON "strCancel" cmdCancel AT (PREVRIGHT+4 139 AUTO 13)
+// arpruss: removed next as it caused emulator warnings
+// Ricardo: Let's move to a visible area in the form to see what happens...
+	GRAFFITISTATEINDICATOR AT (RIGHT@156 PREVTOP)
+END
+
+// don't need navigation control. The standard navigation is ok.
+
+STRING ID strGotoFormHelp "strGotoFormHelp"
+
+#ifdef OPT_SPEAK
+FORM ID frmWaitForEndOfVerse AT (2 40 156 80)
+USABLE
+MODAL
+BEGIN
+      TITLE "strSpeaking"
+
+      LABEL "strWaitForEndOfVerse" AUTOID AT (CENTER CENTER)
+
+      BUTTON "strOK" cmdOK AT (CENTER BOTTOM@76 AUTO AUTO)
+END
+
+ALERT altWaitForEndOfVerse
+INFORMATION
+BEGIN
+      TITLE "strSpeaking"
+
+      MESSAGE "strWaitForEndOfVerse"
+
+      BUTTONS "strOK"
+END
+#endif
+
+FORM ID frmFastGoto AT (0 0 162 162)
+USABLE
+MODAL
+HELPID strFastGotoFormHelp
+BEGIN
+	TITLE ""
+
+	TABLE tblFastGoto AT (2 15 156 132) ROWS 17 COLUMNS 14 COLUMNWIDTHS 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+	BUTTON "strOK"    ID cmdOK AT (2 148 AUTO 11)
+	BUTTON "strBack"  ID cmdBack AT (PREVRIGHT+4 148 AUTO 11)
+	REPEATBUTTON  "" ID btnBack	  AT (147 145 13 8) NONUSABLE LEFTANCHOR NOFRAME FONT 5
+	REPEATBUTTON  "" ID btnForward   AT (147 152 13 8) NONUSABLE LEFTANCHOR NOFRAME FONT 5
+END
+
+NAVIGATION ID frmFastGoto
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID tblFastGoto
+    JUMPOBJECTID cmdOK
+    BOTTOMLEFTOBJECTID cmdNext
+    NAVIGATIONMAP
+      ROW tblFastGoto
+      ROW cmdOK cmdBack btnForward btnBack
+    END
+
+STRING ID strFastGotoFormHelp "strFastGotoFormHelp"
+
+WORDLIST ID frmFastGoto  // resize info
+BEGIN
+    DIA_FORM_USE_BIN // formFlags
+    BIN_BOOKSELECTION   // bin
+    DIA_STATE_MIN    // preferredState
+    // Object data
+    0             DIA_H_PLUS_DH+DIA_W_PLUS_DW   0 // the form itself
+    tblFastGoto   DIA_H_PLUS_DH                 0
+    cmdOK         DIA_Y_BOTTOM                  0
+    cmdBack       DIA_Y_BOTTOM                  0
+    btnForward    DIA_Y_BOTTOM                  0
+    btnBack       DIA_Y_BOTTOM                  0
+END
+
+FORM ID frmKeyboard AT ( 2 2 156 156 )
+USABLE
+MODAL
+SAVEBEHIND
+HELPID strKeyboardHelp
+BEGIN
+	TITLE "$$KEYBOARD: SET KEYBOARD / GRAFFITI"
+
+	LABEL "$$KEYBOARD: KEYBOARD OR GRAFFITI" AUTOID AT (4 18) FONT 1
+
+	FIELD ID frmKeyboardStdKey AT (4 PREVTOP+15 15 15)
+	      USABLE LEFTALIGN EDITABLE UNDERLINED MAXCHARS 1 FONT 0
+
+	GRAFFITISTATEINDICATOR AT (PREVRIGHT+2 PREVTOP)
+
+	POPUPTRIGGER "NONE" ID frmKeyboardStdKeyActionPopup
+		     AT (60 PREVTOP 95 AUTO) LEFTANCHOR FONT 0
+	LIST "" ID frmKeyboardStdKeyActionList
+		AT (PREVLEFT PREVTOP 100 AUTO) NONUSABLE VISIBLEITEMS 14
+	POPUPLIST frmKeyboardStdKeyActionPopup frmKeyboardStdKeyActionList
+
+	LABEL "$$KEYBOARD: SPECIAL KEYS" AUTOID AT (4 PREVTOP+15) FONT 1
+
+	POPUPTRIGGER "$$KEY: RETURN" ID frmKeyboardSpecialKeyPopup
+		AT (4 PREVTOP+15 60 AUTO) LEFTANCHOR FONT 0
+	LIST "" ID frmKeyboardSpecialKeyList
+		AT (PREVLEFT PREVTOP 80 AUTO) NONUSABLE VISIBLEITEMS 14
+
+	POPUPLIST frmKeyboardSpecialKeyPopup frmKeyboardSpecialKeyList
+
+	POPUPTRIGGER "NONE" ID frmKeyboardSpecialKeyActionPopup
+		AT (60 PREVTOP 95 AUTO) LEFTANCHOR
+	LIST "" ID frmKeyboardSpecialKeyActionList
+		AT (PREVLEFT PREVTOP 100 AUTO) NONUSABLE VISIBLEITEMS 14
+	POPUPLIST frmKeyboardSpecialKeyActionPopup frmKeyboardSpecialKeyActionList
+
+	LABEL "$$KEYBOARD: INTERFERENCE MSG1" AUTOID
+		AT (4 PREVTOP+26) FONT 0
+	LABEL "$$KEYBOARD: INTERFERENCE MSG2" AUTOID
+		AT (4 PREVTOP+13) FONT 0
+
+	BUTTON "$$KEYBOARD: OK" ID frmKeyboardOK AT (3 BOTTOM@153 AUTO AUTO)
+	BUTTON "$$KEYBOARD: CANCEL" ID frmKeyboardCancel
+		AT (PREVRIGHT+4 PREVTOP AUTO AUTO)
+	BUTTON "$$KEYBOARD: DEFAULT" ID frmKeyboardDefault
+		AT (PREVRIGHT+4 PREVTOP AUTO AUTO)
+	BUTTON "$$KEYBOARD: CLEAR" ID frmKeyboardClear
+		AT (PREVRIGHT+4 PREVTOP AUTO AUTO)
+END
+
+NAVIGATION ID frmKeyboard
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID 1
+    JUMPOBJECTID 2
+    BOTTOMLEFTOBJECTID 3
+    NAVIGATIONMAP
+      ROW frmKeyboardStdKey
+      ROW frmKeyboardStdKeyActionPopup FORCEINTERACTION
+      ROW frmKeyboardSpecialKeyPopup frmKeyboardSpecialKeyActionPopup
+      ROW frmKeyboardOK BIGBUTTON  FORCEINTERACTION
+          frmKeyboardCancel
+          frmKeyboardDefault
+          frmKeyboardClear
+    END
+
+WORDLIST ID frmKeyboard  // resize info
+BEGIN
+    DIA_FORM_KEEP_LAST + DIA_FORM_USE_BIN // formFlags
+    BIN_FULLSCREEN     // bin
+    DIA_STATE_MIN      // preferredState
+    // Object data
+    0                  DIA_W_PLUS_DW + DIA_H_PLUS_DH 0
+    frmKeyboardOK      DIA_Y_BOTTOM                                 0
+    frmKeyboardCancel  DIA_Y_BOTTOM                                 0
+    frmKeyboardDefault DIA_Y_BOTTOM                                 0
+    frmKeyboardClear   DIA_Y_BOTTOM                                 0
+END
+
+STRING ID strKeyboardHelp    "$$KEYBOARD: HELP"
+
+STRINGTABLE ID strTblActions ""
+    "NONE"
+    "FULL_PAGE_UP"
+    "FULL_PAGE_DOWN"
+    "PREVIOUS_CHAPTER"
+    "NEXT_CHAPTER"
+    "PREVIOUS_VERSE"
+    "NEXT_VERSE"
+    "GO_BACK"
+    "GO_FORWARD"
+    "DELETE_VERSION_FORM"
+    "SHOW_BOOK_FORM"
+    "SHOW_GOTO_FORM"
+    "SHOW_BOOKMARKS_FORM"
+    "ADD_BOOKMARK"
+    "SHOW_PERSONAL_NOTE_FORM"
+    "SHOW_FIND_FORM"
+    "TOGGLE_FOOTNOTES"
+    "SPLIT_UNSPLIT_WINDOW"
+    "SWAP_SPLIT_WINDOWS"
+    "COPY_SCREEN"
+    "COPY_VERSE"
+    "SHOW_PREFERENCES_FORM"
+    "SHOW_CONTROLS_FORM"
+    "SHOW_SNAPSHOT_NAVIGATE_POPUP"
+    "SHOW_SELECT_BIBLE_POPUP"
+    "SHOW_SKINS_FORM"
+    "SHOW_ABOUT_BIBLES_FORM"
+    "COMMAND_STROKE"
+    "MENU"
+    "BRIGHTNESS_ADJUST"
+    "TOGGLE_BACKLIGHT"
+    "CONTRAST_ADJUST"
+    "NEXT_SEARCH_RESULT"
+    "PREVIOUS_SEARCH_RESULT"
+    "CROSSREFERENCE"
+    "VERSE_SEPARATOR"
+    "COPY_VERSE_REFERENCE"
+    "TOGGLE_SONY_STATUS_BAR"
+    "ROTATE_CW"
+    "ROTATE_CCW"
+    "SWAP_SPLIT_TYPE"
+    "WINDOW_DECREASE"
+    "WINDOW_INCREASE"
+    "CHANGE_ACTIVE"
+    "TOGGLE_AUTOSCROLL"
+    "PREVIOUS_BOOK"
+    "NEXT_BOOK"
+    "SPEAK_TEXT"
+    "SPEAK_VERSE"
+    "SPEAK_LABELED_VERSE"
+    "COPY_VERSE_AT"
+    "VERSION_ORDER"
+    "NIGHT_MODE"
+
+STRINGTABLE ID strTblKeys ""
+                "$$KEY: RETURN"
+                "$$KEY: TAB"
+                "$$KEY: UP"
+                "$$KEY: DOWN"
+                "$$KEY: LEFT"
+                "$$KEY: RIGHT"
+                "$$KEY: BACKSPACE"
+                "$$KEY: PAGE UP"
+                "$$KEY: PAGE DOWN"
+                "$$KEY: HARD1"
+                "$$KEY: HARD2"
+                "$$KEY: HARD3"
+                "$$KEY: HARD4"
+                "FAKE_KEY_NAV_UP"
+                "FAKE_KEY_NAV_DOWN"
+                "FAKE_KEY_NAV_LEFT"
+                "FAKE_KEY_NAV_RIGHT"
+                "FAKE_KEY_NAV_PRESS"
+                "vchrJogUp"
+                "vchrJogDown"
+                "vchrJogPush"
+                "vchrJogPushedUp"
+                "vchrJogPushedDown"
+                "vchrJogBack"
+                "FAKE_KEY_GESTURE_LEFT"
+                "FAKE_KEY_GESTURE_RIGHT"
+                "FAKE_KEY_GESTURE_DIAGONAL_LEFT"
+                "FAKE_KEY_GESTURE_DIAGONAL_RIGHT"
+                "FAKE_KEY_DIVIDER_TAP"
+                "FAKE_KEY_BTN_SWAPVER"
+                "FAKE_KEY_BTN_SETVER"
+                "FAKE_KEY_BTN_GOTO"
+                "FAKE_KEY_BTN_SEARCH"
+                "FAKE_KEY_BTN_BOOKMARK"
+                "FAKE_KEY_BTN_SNAPSHOT"
+                "FAKE_KEY_BTN_TOGGLE_DUAL"
+                "TW_FUNCTION"
+                "TW_TRIGGER_LEFT"
+                "TW_TRIGGER_RIGHT"
+                "TW_ACTION_UP"
+                "TW_ACTION_RIGHT"
+                "TW_ACTION_DOWN"
+                "TW_ACTION_LEFT"
+                "FAKE_KEY_TAP"
+
+
+FORM ID frmGotoYCH AT (0 0 160 160)
+USABLE
+BEGIN
+	TITLE "strJump"
+	BUTTON "" btnGotoYCHFormHelp AT (2 2 10 10) USABLE GRAPHICAL BITMAPID imgHelp SELECTEDBITMAPID imgHelpSelected
+
+	POPUPTRIGGER "" popMainVer AT (48 0 50 13) LEFTANCHOR
+	LIST "" lstMainVer AT (PREVLEFT+8 PREVTOP+2 50 156) NONUSABLE
+	POPUPLIST ID popMainVer lstMainVer
+
+	POPUPTRIGGER "" popSubVer AT (100 0 50 13) LEFTANCHOR NONUSABLE
+	LIST "" lstSubVer AT (PREVLEFT+8 PREVTOP+2 50 66) NONUSABLE
+	POPUPLIST ID popSubVer lstSubVer
+
+	TABLE tblBook AT (2 15 156 132) ROWS 45 COLUMNS 30 COLUMNWIDTHS 146 0 0 0 0 0 0 0 0 0 0  0 0 0 0 0 0 0 0 0 0  0 0 0 0 0 0 0 0 0
+
+	BUTTON "strOK" ID cmdOK AT (2 148 AUTO 11)
+	BUTTON "strCancel" cmdCancel AT (PREVRIGHT+4 148 AUTO 11)
+	CHECKBOX "strDualVer" chkDualVer AT (PREVRIGHT+3 148 AUTO 11)
+	REPEATBUTTON  "" ID btnForward AT (147 152 13 8) NONUSABLE LEFTANCHOR NOFRAME FONT 5
+	REPEATBUTTON  "" ID btnBack	AT (PREVLEFT-PREVWIDTH 152 13 8) NONUSABLE LEFTANCHOR NOFRAME FONT 5
+END
+
+STRING ID strGotoYCHFormHelp "strGotoYCHFormHelp"
+
+WORDLIST ID frmGotoYCH  // resize info
+BEGIN
+    DIA_FORM_USE_BIN // formFlags
+    BIN_FULLSCREEN   // bin
+    DIA_STATE_MIN    // preferredState
+    // Object data
+    0             DIA_H_PLUS_DH+DIA_W_PLUS_DW   0 // the form itself
+    cmdOK         DIA_Y_BOTTOM                  0
+    cmdCancel     DIA_Y_BOTTOM                  0
+    chkDualVer    DIA_Y_BOTTOM                  0
+    btnForward    DIA_Y_BOTTOM                  0
+    btnBack       DIA_Y_BOTTOM                  0
+    tblBook       DIA_H_PLUS_DH+DIA_W_PLUS_DW   0
+    popSubVer     DIA_X_PLUS_DW                 0
+    popMainVer    DIA_X_PLUS_DW                 0
+    lstSubVer     DIA_X_PLUS_DW                 0
+    lstMainVer    DIA_X_PLUS_DW                 0
+END
+
+MENU ID mnufrmSearch
+BEGIN
+	PULLDOWN "strEdit"
+	BEGIN
+		MENUITEM "strUndo" ID mnuUndoSearch           "strCmdUndo"
+		MENUITEM "strCut" ID mnuCutSearch             "strCmdCut"
+		MENUITEM "strCopy" ID mnuCopySearch           "strCmdCopy"
+		MENUITEM "strPaste" ID mnuPasteSearch         "strCmdPaste"
+		MENUITEM "strSelectAll" ID mnuSelectAllSearch "strCmdSelectAll"
+		MENUITEM SEPARATOR
+		MENUITEM "strKeyboard" ID mnuShowKeyboard "strCmdKeyBoard"
+	END
+END
+
+/* this is modal to avoid problems with codediver */
+FORM ID frmSearch AT (2 2 156 156)
+MENUID mnufrmSearch
+USABLE
+MODAL
+//HELPID strSearchFormHelp
+BEGIN
+	TITLE "strSearch"
+
+	BUTTON "" btnFormHelp AT (RIGHT@155 0 10 10) USABLE GRAPHICAL BITMAPID imgHelp SELECTEDBITMAPID imgHelpSelected
+
+	LIST "" lstSnapshot AT (RIGHT@158 1 90 154) NONUSABLE
+
+	LABEL "strFrom" lblSearchFrom AT (3 14) FONT 1
+	LABEL "strTo" lblSearchTo AT (80 PREVTOP) FONT 1
+	BUTTON "" ID btnSnapshot AT (RIGHT@155 PREVTOP-2 13 13) NOFRAME GRAPHICAL BITMAPID imgSnapshot SELECTEDBITMAPID imgSnapshotSelected
+
+	LIST "" lstFromBook AT (3 PREVBOTTOM+1 73 44) NONUSABLE
+	LIST "" lstToBook AT (80 PREVTOP 73 44) NONUSABLE
+
+	GADGET ggtShortBookLists AT (3 PREVTOP 150 PREVHEIGHT) NONUSABLE
+	GADGET ggtLongBookLists  AT (3 PREVTOP 150 PREVHEIGHT+12+3+23+7) NONUSABLE
+
+	LABEL "strChapter" lblChapter1 AT (3 PREVBOTTOM+3-(12+3+23+7)) NONUSABLE
+	LABEL "strChapter" lblChapter2 AT (80 PREVTOP) NONUSABLE
+
+	SCROLLBAR sclFromChap AT (3 PREVTOP+12 73 7) NONUSABLE VALUE 1 MIN 1 MAX 10 PAGESIZE 1
+	SCROLLBAR sclToChap AT (78 PREVTOP 73 7) NONUSABLE VALUE 1 MIN 1 MAX 10 PAGESIZE 1
+
+	LABEL "strVerse" lblVerse1 AT (3 PREVBOTTOM+2) NONUSABLE
+	FIELD fldFromVerse AT (PREVRIGHT+5 PREVTOP-1 15 13) MAXCHARS 3 UNDERLINED EDITABLE NUMERIC RIGHTALIGN NONUSABLE
+	FIELD fldFromChap AT (PREVLEFT PREVTOP-22 15 13) MAXCHARS 3 UNDERLINED EDITABLE NUMERIC RIGHTALIGN NONUSABLE
+
+	LABEL "strVerse" lblVerse2 AT (80 PREVTOP+23) NONUSABLE
+	FIELD fldToVerse AT (PREVRIGHT+5 PREVTOP-1 15 13) MAXCHARS 3 UNDERLINED EDITABLE NUMERIC RIGHTALIGN NONUSABLE
+	FIELD fldToChap AT (PREVLEFT PREVTOP-22 15 13) MAXCHARS 3 UNDERLINED EDITABLE NUMERIC RIGHTALIGN NONUSABLE
+
+	SCROLLBAR sclFromVerse AT (3 PREVBOTTOM+22 73 7) NONUSABLE VALUE 1 MIN 1 MAX 10 PAGESIZE 1
+	SCROLLBAR sclToVerse AT (78 PREVTOP 73 7) NONUSABLE VALUE 1 MIN 1 MAX 10 PAGESIZE 1
+
+	LIST "strSearchPhrase" "strSearchTerms" "strSearchAdvanced"
+		ID lstSearchType AT (3 PREVBOTTOM+3 AUTO AUTO) NONUSABLE VISIBLEITEMS 3
+	POPUPTRIGGER "strSearchPhrase" ID trgSearchType AT (0 PREVTOP AUTO AUTO) LEFTANCHOR
+	POPUPLIST trgSearchType lstSearchType
+
+	FIELD fldSearchText AT (RIGHT@154 PREVTOP 147-PREVRIGHT-3 22) MULTIPLELINES MAXCHARS 64 EDITABLE UNDERLINED
+	GRAFFITISTATEINDICATOR AT (PREVLEFT-10 PREVTOP+12)
+
+	BUTTON "strSearch" ID cmdSearch AT (3 140 AUTO 13)
+	BUTTON "strClose" ID cmdClose AT (PREVRIGHT+4 PREVTOP AUTO 13)
+	CHECKBOX "strCaseSensitive" ID chkSearchMode AT (PREVRIGHT+4 PREVTOP RIGHT@158 13)
+END
+
+NAVIGATION ID frmSearch
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID fldSearchText
+    JUMPOBJECTID cmdSearch
+    BOTTOMLEFTOBJECTID cmdClose
+    NAVIGATIONMAP
+      ROW btnSnapshot btnFormHelp
+      ROW lstFromBook lstToBook
+      ROW ggtShortBookLists ggtLongBookLists
+      ROW fldFromChap fldToChap
+      ROW fldFromVerse fldToVerse
+      ROW trgSearchType fldSearchText
+      ROW cmdSearch cmdClose chkSearchMode
+    END
+
+STRING ID strSearchFormHelp "strSearchFormHelp"
+
+WORDLIST ID frmSearch  // resize info
+BEGIN
+    DIA_FORM_USE_BIN   // formFlags
+    BIN_NEEDINPUT      // bin
+    DIA_STATE_MAX      // preferredState
+    // Object data
+    0              DIA_H_PLUS_DH+DIA_W_PLUS_DW          0 // the form itself
+    btnFormHelp    DIA_X_RIGHT                                                      0
+    btnSnapshot    DIA_X_RIGHT                                                      0
+    lstSnapshot    DIA_H_PLUS_DH+DIA_X_RIGHT                                        0
+    lblSearchFrom  0                                                                0
+    lblSearchTo    DIA_X_PLUS_1_2_DW                                                0
+    ggtShortBookLists DIA_H_PLUS_DH+DIA_W_PLUS_DW+DIA_H_GRANULAR                    0
+    ggtLongBookLists DIA_H_PLUS_DH+DIA_W_PLUS_DW+DIA_H_GRANULAR                     0
+    lstFromBook    DIA_H_PLUS_DH+DIA_W_PLUS_1_2_DW+DIA_H_GRANULAR                   0
+    lstToBook      DIA_H_PLUS_DH+DIA_W_PLUS_1_2_DW+DIA_X_PLUS_1_2_DW+DIA_H_GRANULAR 0
+    lblChapter1    DIA_Y_BOTTOM                                                     0
+    lblChapter2    DIA_Y_BOTTOM+DIA_X_PLUS_1_2_DW                                   0
+    sclFromChap    DIA_Y_BOTTOM+DIA_W_PLUS_1_2_DW                                   0
+    sclToChap      DIA_Y_BOTTOM+DIA_W_PLUS_1_2_DW+DIA_X_PLUS_1_2_DW                 0
+    lblVerse1      DIA_Y_BOTTOM                                                     0
+    lblVerse2      DIA_Y_BOTTOM+DIA_X_PLUS_1_2_DW                                   0
+    fldFromVerse   DIA_Y_BOTTOM                                                     0
+    fldFromChap    DIA_Y_BOTTOM                                                     0
+    fldToVerse     DIA_Y_BOTTOM+DIA_X_PLUS_1_2_DW                                   0
+    fldToChap      DIA_Y_BOTTOM+DIA_X_PLUS_1_2_DW                                   0
+    sclFromChap    DIA_Y_BOTTOM+DIA_W_PLUS_1_2_DW                                   0
+    sclToChap      DIA_Y_BOTTOM+DIA_W_PLUS_1_2_DW+DIA_X_PLUS_1_2_DW                 0
+    sclFromVerse   DIA_Y_BOTTOM+DIA_W_PLUS_1_2_DW                                   0
+    sclToVerse     DIA_Y_BOTTOM+DIA_W_PLUS_1_2_DW+DIA_X_PLUS_1_2_DW                 0
+    fldSearchText  DIA_Y_BOTTOM+DIA_W_PLUS_DW                                       0
+    lstSearchType  DIA_Y_BOTTOM                                                     0
+    trgSearchType  DIA_Y_BOTTOM                                                     0
+    chkSearchMode  DIA_Y_BOTTOM                                                     0
+//    trgSearchMode  DIA_Y_BOTTOM                                                     0
+    cmdSearch      DIA_Y_BOTTOM                                                     0
+    cmdClose       DIA_Y_BOTTOM                                                     0
+//    lstSearchMode  DIA_Y_BOTTOM+DIA_W_PLUS_1_4_DW                                   0
+    GSI_OBJECT_ID  DIA_Y_BOTTOM                                                     0
+END
+
+FORM frmSearchResult AT ( 2 2 156 156)
+MODAL USABLE
+HELPID strSearchResultFormHelp
+BEGIN
+        TITLE "strSearchResult"
+	GADGET ggtResult AT (5 12 146 126)
+
+	LABEL "strSearching" lblProgress AT (8 PREVBOTTOM-15) NONUSABLE
+	LABEL "strBlankBuffer" lblProgBookname AT (PREVRIGHT+1 PREVTOP) NONUSABLE
+
+	BUTTON "strContinueSearch" cmdNext AT (3 140 AUTO 13)
+	BUTTON "strNewSearch" cmdNew AT (PREVRIGHT+4 140 AUTO 13)
+	BUTTON "strClose" cmdClose AT (PREVRIGHT+4 140 AUTO 13)
+END
+
+NAVIGATION ID frmSearchResult
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID cmdNext
+    JUMPOBJECTID cmdNext
+    BOTTOMLEFTOBJECTID cmdNext
+    NAVIGATIONMAP
+      ROW ggtResult
+      ROW cmdNext cmdNew cmdClose
+    END
+
+STRING ID strSearchResultFormHelp "strSearchResultFormHelp"
+
+WORDLIST ID frmSearchResult  // resize info
+BEGIN
+    DIA_FORM_USE_BIN   // formFlags
+    BIN_FULLSCREEN     // bin
+    DIA_STATE_MAX      // preferredState
+    // Object data
+    0                DIA_H_PLUS_DH+DIA_W_PLUS_DW   0 // the form itself
+    ggtResult        DIA_H_PLUS_DH+DIA_W_PLUS_DW   0
+    lblProgress      DIA_Y_BOTTOM                  0
+    lblProgBookname  DIA_Y_BOTTOM                  0
+    cmdNext          DIA_Y_BOTTOM                  0
+    cmdNew           DIA_Y_BOTTOM                  0
+    cmdClose         DIA_Y_BOTTOM                  0
+END
+
+MENU mnufrmBookmark
+BEGIN
+	PULLDOWN "strEdit"
+	BEGIN
+		MENUITEM "strCopyAnnotation" ID mnuCopyAnnote "C"
+		MENUITEM "strPasteAnnotation" ID mnuPasteAnnote "P"
+		MENUITEM SEPARATOR
+		MENUITEM "strExportBookmarks" ID mnuExportBookmarks
+	END
+END
+
+FORM frmBookmark AT ( 0 0 160 160 )
+MENUID mnufrmBookmark
+NOFRAME
+USABLE
+BEGIN
+	TITLE "strBookmark"
+	BUTTON "" btnBookmarkFormHelp AT (2 2 10 10) USABLE GRAPHICAL BITMAPID imgHelp SELECTEDBITMAPID imgHelpSelected
+	POPUPTRIGGER "Untitled" ID trgSelector AT (78 1 80 11) RIGHTANCHOR
+	LIST "" lstSelector AT (78 1 80 77) NONUSABLE
+	LIST "" lstBookmark AT (2 18 156 121)
+	BUTTON "strNewBookmark" cmdNew AT (2 PREVBOTTOM+5 AUTO 13)
+	BUTTON "strDetails" cmdDetails AT (PREVRIGHT+4 PREVTOP AUTO 13)
+	BUTTON "strGo" cmdGo AT (PREVRIGHT+4 PREVTOP AUTO 13)
+	BUTTON "strClose" cmdClose AT (PREVRIGHT+4 PREVTOP AUTO 13)
+END
+
+NAVIGATION ID frmBookmark
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID lstBookmark
+    JUMPOBJECTID lstBookmark
+    BOTTOMLEFTOBJECTID cmdClose
+    NAVIGATIONMAP
+       ROW trgSelector btnBookmarkFormHelp
+       ROW lstBookmark
+       ROW cmdNew cmdDetails cmdGo cmdClose
+    END
+
+STRING ID strBookmarkFormHelp "strBookmarkFormHelp"
+
+WORDLIST ID frmBookmark  // resize info
+BEGIN
+    DIA_FORM_USE_BIN   // formFlags
+    BIN_FULLSCREEN     // bin
+    DIA_STATE_MIN      // preferredState
+    // Object data
+    0              DIA_W_PLUS_DW + DIA_H_PLUS_DH         0 // the form itself
+    trgSelector    DIA_X_RIGHT                           0
+    lstSelector    DIA_X_RIGHT + DIA_H_PLUS_DH           0
+    lstBookmark    DIA_W_PLUS_DW + DIA_H_PLUS_DH         0
+    cmdNew         DIA_Y_BOTTOM                          0
+    cmdDetails     DIA_Y_BOTTOM                          0
+    cmdGo          DIA_Y_BOTTOM                          0
+    cmdClose       DIA_Y_BOTTOM                          0
+END
+
+FORM frmAddBookmark AT ( 2 82 156 76)
+HELPID strAddBookmarkFormHelp
+MODAL
+USABLE
+BEGIN
+	TITLE "strAddEditBookmark"
+	LABEL "strCurrentVerse" lblCVLabel AT (5 18) FONT 1
+	LABEL "strBlankBuffer" lblCurrentLocation AT (PREVRIGHT+5 PREVTOP)
+	LABEL "strCategory" strA AT (5 PREVBOTTOM+4) FONT 1
+
+	// Reserve space for up to 64 byte long category, though currently athere is a 16 byte max.
+	POPUPTRIGGER "123456789ABCDEF 123456789ABCDEF 123456789ABCDEF 123456789ABCDEF "
+		ID trgAddBookmarkCategory AT (PREVRIGHT+6 PREVTOP 80 11)
+	LIST "" lstAddBookmarkCategory AT (PREVLEFT PREVTOP 80 77) NONUSABLE
+	BUTTON "strOK" ID cmdOK AT (3 BOTTOM@72 AUTO 13)
+	BUTTON "strCancel" cmdCancel AT (PREVRIGHT+3 PREVTOP AUTO 13)
+	BUTTON "strDelete" cmdDelete AT (PREVRIGHT+3 PREVTOP AUTO 13)
+	BUTTON "strNote" ID cmdNote AT (PREVRIGHT+3 PREVTOP AUTO 13)
+END
+
+STRING ID strAddBookmarkFormHelp "strAddBookmarkFormHelp"
+
+WORDLIST ID frmAddBookmark // resize info
+BEGIN
+    DIA_FORM_USE_BIN   // formFlags
+    BIN_FULLSCREEN     // bin
+    DIA_STATE_MIN      // preferredState
+    // Object data
+    0              0 0 // the form itself
+END
+
+FORM frmExportToMemo AT ( 2 86 156 72)
+HELPID strExportToMemoFormHelp
+MODAL
+USABLE
+BEGIN
+	TITLE "strExportToMemo"
+	LABEL "strCategory" AUTOID AT (14 18) FONT 1
+
+	// Reserve space for up to 64 byte long category, though currently athere is a 16 byte max.
+	POPUPTRIGGER "123456789ABCDEF 123456789ABCDEF 123456789ABCDEF 123456789ABCDEF "
+		ID trgSelector AT (68 17 49 12)
+	LIST "" lstExportToMemoCategory AT (PREVLEFT PREVTOP 80 77) NONUSABLE
+
+	LABEL "strPrivate" AUTOID  AT (4 33) FONT 1
+	CHECKBOX "" chkPrivate AT (70 32 19 14)
+
+	BUTTON "strOK" ID cmdOK AT (5 55 38 12)
+	BUTTON "strCancel" ID cmdCancel AT (49 55 AUTO 12)
+END
+
+STRING ID strExportToMemoFormHelp "strExportToMemoFormHelp"
+
+WORDLIST ID frmExportToMemo // resize info
+BEGIN
+    DIA_FORM_USE_BIN   // formFlags
+    BIN_FULLSCREEN     // bin
+    DIA_STATE_MIN      // preferredState
+    // Object data
+    0              0 0 // the form itself
+END
+
+
+FORM ID frmAbout AT (2 2 156 156)
+USABLE
+MODAL
+BEGIN
+	TITLE "strAboutReader"
+	FORMBITMAP AT (120 22) BITMAP imgPPBL
+	LABEL "strBibleReader" AUTOID AT (10 22) FONT 1
+	//LABEL __DATE__ AUTOID AT (10 PREVBOTTOM) FONT 1
+	//LABEL __TIME__ AUTOID AT (PREVRIGHT PREVTOP) FONT 1
+	LABEL "v." AUTOID AT (10 PREVBOTTOM) FONT 1
+	LABEL "strVersion" AUTOID AT (PREVRIGHT PREVTOP) FONT 1
+        FIELD ID fldGPL AT (3 PREVBOTTOM 147 66) USABLE MULTIPLELINES NONEDITABLE HASSCROLLBAR
+        SCROLLBAR ID sclGPL AT (PREVRIGHT PREVTOP 7 PREVHEIGHT) VALUE 0 MIN 0 MAX 0 PAGESIZE 0 USABLE
+
+	LABEL "palmbibleplus.sourceforge.net" ID lblURL AT (10 PREVBOTTOM+3)
+	BUTTON "strOK" ID cmdClose AT (CENTER 138 AUTO 13)
+END
+
+NAVIGATION ID frmAbout
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID fldGPL
+    JUMPOBJECTID cmdClose
+    BOTTOMLEFTOBJECTID cmdClose
+    NAVIGATIONMAP
+      ROW fldGPL
+      ROW cmdClose
+    END
+
+STRING ID strGPL "strGPL"
+
+WORDLIST ID frmAbout  // resize info
+BEGIN
+    DIA_FORM_KEEP_LAST   // formFlags
+    BIN_FULLSCREEN        // bin
+    DIA_STATE_MIN        // preferredState
+    // Object data
+    0                 DIA_H_PLUS_DH+DIA_W_PLUS_DW 0 // the form itself
+    fldGPL            DIA_W_PLUS_DW+DIA_H_PLUS_DH 0
+    sclGPL            DIA_X_RIGHT+DIA_H_PLUS_DH   0
+    lblURL            DIA_Y_PLUS_DH               0
+    cmdClose          DIA_Y_PLUS_DH               0
+END
+
+FORM frmPref AT ( 0 0 160 160 )
+USABLE
+BEGIN
+	TITLE "str------Preferences"
+	BUTTON "" btnPrefFormHelp AT (2 2 10 10) USABLE GRAPHICAL BITMAPID imgHelp SELECTEDBITMAPID imgHelpSelected
+
+	POPUPTRIGGER "Fonts" ID trgPrefSectionSelector AT (RIGHT@158 1 AUTO AUTO) RIGHTANCHOR
+
+	LIST "" ID lstPrefSectionSelector AT (RIGHT@158 0 65 AUTO) VISIBLEITEMS 4 NONUSABLE
+	POPUPLIST ID trgPrefSectionSelector lstPrefSectionSelector
+
+	/*
+	 * Fonts Section
+	 */
+
+	LABEL "strFontStyle" strA AT (5 16) FONT 1 NONUSABLE
+	LABEL "strBold" strB AT (RIGHT@144 PREVTOP+1) NONUSABLE
+
+	LABEL "strBook" strC AT (10 PREVBOTTOM-2) NONUSABLE
+	CHECKBOX "" chkBoldBook AT (RIGHT@148 PREVTOP 17 11) NONUSABLE
+	GADGET ggtBook AT (PREVLEFT-17 PREVTOP+3 6 6) NONUSABLE
+	GADGET ggtBookN AT (PREVLEFT+9 PREVTOP   6 6) NONUSABLE
+
+	LABEL "strTitle" strD AT (10 PREVBOTTOM+2) NONUSABLE
+	CHECKBOX "" chkBoldDesc AT (RIGHT@148 PREVTOP 17 11) NONUSABLE
+	GADGET ggtDesc AT (PREVLEFT-17 PREVTOP+3 6 6) NONUSABLE
+	GADGET ggtDescN AT (PREVLEFT+9 PREVTOP   6 6) NONUSABLE
+
+	LABEL "strChapNo" strE AT (10 PREVBOTTOM+2) NONUSABLE
+	CHECKBOX "" chkBoldChapter AT (RIGHT@148 PREVTOP 17 11) NONUSABLE
+	GADGET ggtChapter AT (PREVLEFT-17 PREVTOP+3 6 6) NONUSABLE
+	GADGET ggtChapterN AT (PREVLEFT+9 PREVTOP   6 6) NONUSABLE
+
+	LABEL "strVerseNo" strF AT (10 PREVBOTTOM+2) NONUSABLE
+	CHECKBOX "" chkBoldVerse AT (RIGHT@148 PREVTOP 17 11) NONUSABLE
+	GADGET ggtVerse AT (PREVLEFT-17 PREVTOP+3 6 6) NONUSABLE
+	GADGET ggtVerseN AT (PREVLEFT+9 PREVTOP   6 6) NONUSABLE
+
+	LABEL "strText" strG AT (10 PREVBOTTOM+2) NONUSABLE
+	CHECKBOX "" chkBoldText AT (RIGHT@148 PREVTOP 17 11) NONUSABLE
+	GADGET ggtText AT (PREVLEFT-17 PREVTOP+3 6 6) NONUSABLE
+	GADGET ggtTextN AT (PREVLEFT+9 PREVTOP   6 6) NONUSABLE
+
+	LABEL "strColorMarker" strH AT (10 PREVBOTTOM+2) NONUSABLE
+	GADGET ggtColor10 AT (114 PREVTOP+3 6 6) NONUSABLE
+	GADGET ggtColor11 AT (PREVLEFT+9 PREVTOP 6 6) NONUSABLE
+	GADGET ggtColor12 AT (PREVLEFT+9 PREVTOP 6 6) NONUSABLE
+
+	LABEL "strSplitWindowLine" strI AT (10 PREVBOTTOM+2) NONUSABLE
+	GADGET ggtSplitLine AT (114 PREVTOP+3 6 6) NONUSABLE
+
+	LABEL "strSplitWindowLineSelected" strQ AT (10 PREVBOTTOM+2) NONUSABLE
+	GADGET ggtSplitLineSelected AT (114 PREVTOP+3 6 6) NONUSABLE
+
+	CHECKBOX "strVBold" chkVBold AT (8 PREVBOTTOM+3 AUTO 11) NONUSABLE
+
+	LABEL "strFontSize" strN AT (5 PREVBOTTOM+2) FONT 1 NONUSABLE
+	PUSHBUTTON "strTiny" pbtFontTiny AT (PREVRIGHT+4 PREVTOP AUTO AUTO) GROUP 4 NONUSABLE
+	PUSHBUTTON "strNormal" pbtFontNormal AT (PREVRIGHT PREVTOP AUTO AUTO) GROUP 4 NONUSABLE
+	PUSHBUTTON "strLarge" pbtFontLarge AT (PREVRIGHT PREVTOP AUTO AUTO) GROUP 4 NONUSABLE
+
+	/*
+	 * Layout Section
+	 */
+	LABEL "strSpace" strJ AT (5 18) FONT 1 NONUSABLE
+	LABEL "strLine" strK AT (10 PREVBOTTOM+2) NONUSABLE
+	PUSHBUTTON  "" pbtLineLow AT (PREVRIGHT+4 PREVTOP 11 11) GRAPHICAL BITMAPID imgLineLow SELECTEDBITMAPID imgLineLow GROUP 1 NONUSABLE
+	PUSHBUTTON  "" pbtLineMid AT (PREVRIGHT+1 PREVTOP 11 11) GRAPHICAL BITMAPID imgLineMid SELECTEDBITMAPID imgLineMid GROUP 1 NONUSABLE
+	PUSHBUTTON  "" pbtLineHigh AT (PREVRIGHT+1 PREVTOP 11 11) GRAPHICAL BITMAPID imgLineHigh SELECTEDBITMAPID imgLineHigh GROUP 1 NONUSABLE
+
+	LABEL "strWord" strL AT (PREVRIGHT+6 PREVTOP) NONUSABLE
+	PUSHBUTTON  "" pbtWordLow AT (PREVRIGHT+4 PREVTOP 11 11) GRAPHICAL BITMAPID imgWordLow SELECTEDBITMAPID imgWordLow GROUP 2 NONUSABLE
+	PUSHBUTTON  "" pbtWordMid AT (PREVRIGHT+1 PREVTOP 11 11) GRAPHICAL BITMAPID imgWordMid SELECTEDBITMAPID imgWordMid GROUP 2 NONUSABLE
+	PUSHBUTTON  "" pbtWordHigh AT (PREVRIGHT+1 PREVTOP 11 11) GRAPHICAL BITMAPID imgWordHigh SELECTEDBITMAPID imgWordHigh GROUP 2 NONUSABLE
+	CHECKBOX "strEqualVsNumWd" chkEquiwdVsNum AT (8 PREVBOTTOM + 1 AUTO 11) NONUSABLE
+	CHECKBOX "strMinimizeAfterNum" chkMinimizeAfterNum AT (PREVLEFT PREVBOTTOM AUTO 11) NONUSABLE // arpruss: 04/03/04
+	CHECKBOX "strJustify" chkJustify AT (PREVLEFT PREVBOTTOM AUTO 11) NONUSABLE
+
+	LABEL "strNoBlank" strM AT (5 PREVBOTTOM+2) FONT 1 NONUSABLE
+	CHECKBOX "strNormView" chkNoBlankNormal AT (8 PREVBOTTOM AUTO 11) NONUSABLE
+	CHECKBOX "strDualView" chkNoBlankDual AT (8 PREVBOTTOM AUTO 11) NONUSABLE
+
+	LABEL "strHiddenFootnotes" strO AT (5 PREVBOTTOM+2) FONT 1 NONUSABLE
+	PUSHBUTTON "strNoFoot" pbtNoFootnotes AT (10 PREVBOTTOM+2 AUTO AUTO) GROUP 5 NONUSABLE
+	PUSHBUTTON "strAltFoot" pbtAltFootnotes AT (PREVRIGHT PREVTOP AUTO AUTO) GROUP 5 NONUSABLE
+	PUSHBUTTON "strStdFoot" pbtStdFootnotes AT (PREVRIGHT PREVTOP AUTO AUTO) GROUP 5 NONUSABLE
+
+	/*
+	 * Navigation Section
+	 */
+	LABEL "strSortBooknames" strP AT (5 19) FONT 1 NONUSABLE
+	PUSHBUTTON "strAlphabetically" pbtSortBooksAlphabetical AT (10 PREVBOTTOM+4 AUTO AUTO) GROUP 3 NONUSABLE
+	PUSHBUTTON "strCanonically" pbtSortBooksCanonical AT (PREVRIGHT PREVTOP AUTO AUTO) GROUP 3 NONUSABLE
+	CHECKBOX "strGotoAfterJump" chkGotoAfterJump AT (5 PREVBOTTOM+5 AUTO 11) NONUSABLE
+	CHECKBOX "strOldGoto" chkOldGoto AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE
+//	CHECKBOX "strHardKeys" chkHardKeys AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE // arpruss 04/03/04
+	CHECKBOX "strSaveHistory" chkSaveHistory AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE
+	CHECKBOX "strEnableXrefs" chkEnableXrefs AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE
+//	CHECKBOX "strVerseIncrement" chkVerseIncrement AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE // arpruss: 04/05/04: rolled into control config
+//	CHECKBOX "strTapAutoScroll" chkTapAutoScroll AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE
+
+	/*
+	 * Display Section
+	 */
+	CHECKBOX "strSwitchTitle" chkSwitchTitle AT (5 19 AUTO 11) NONUSABLE
+	CHECKBOX "strBusyTitle" chkBusyTitle AT (PREVLEFT PREVBOTTOM+1 AUTO 11) NONUSABLE
+	CHECKBOX "strHiresTitle" chkHiresTitle AT (PREVLEFT PREVBOTTOM+1 AUTO 11) NONUSABLE
+	CHECKBOX "strSmoothScroll" chkSmoothScroll AT (PREVLEFT PREVBOTTOM+1 AUTO 11) NONUSABLE
+	CHECKBOX "strEntireScreen" chkEntireScreen AT (PREVLEFT PREVBOTTOM+1 AUTO 11) NONUSABLE
+	CHECKBOX "strSmartQuote" chkSmartQuote AT (PREVLEFT PREVBOTTOM+1 AUTO 11) NONUSABLE
+	CHECKBOX "strSplitHorizontally" chkSplitHorizontally AT (PREVLEFT PREVBOTTOM+1 AUTO 11) NONUSABLE
+	CHECKBOX "strForceMaxDepth" chkForceMaxDepth AT (PREVLEFT PREVBOTTOM+1 AUTO 11) NONUSABLE
+	LABEL "strRatio" ID lblRatio AT (PREVLEFT PREVBOTTOM+2) NONUSABLE
+	LIST "1:4" "1:3" "1:2" "2:3" "1:1" "3:2" "2:1" "3:1" "4:1"
+		ID lstRatio AT (PREVRIGHT PREVTOP AUTO AUTO) NONUSABLE VISIBLEITEMS 9
+	POPUPTRIGGER "1:1" ID trgRatio AT (PREVLEFT PREVTOP AUTO AUTO) LEFTANCHOR NONUSABLE
+	POPUPLIST trgRatio lstRatio
+#ifdef OPT_ROTATE
+	LABEL "strRotate" ID lblRotate AT (5 PREVBOTTOM+2) NONUSABLE
+	LIST "strRotateNone" "strRotateCW" "strRotateCCW"
+		ID lstRotateType AT (PREVRIGHT PREVTOP AUTO AUTO) NONUSABLE VISIBLEITEMS 3
+	POPUPTRIGGER "strRotateNone" ID trgRotateType AT (PREVLEFT PREVTOP AUTO AUTO) LEFTANCHOR NONUSABLE
+	POPUPLIST trgRotateType lstRotateType
+#endif
+
+	/*
+	* Performance Section
+	*/
+	CHECKBOX "strFastSearch" chkFastSearch AT (5 19 AUTO 11) NONUSABLE
+	CHECKBOX "strCtnRedraw" chkCtnRedraw AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE
+	CHECKBOX "strNoFontHack" chkNoFontHack AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE
+	LABEL "strDmxVersionLimit" ID lblDmxVersionLimit AT (PREVLEFT PREVBOTTOM+3) NONUSABLE
+	LIST "12" "24" "48" "100" "150" "200" "500"
+		ID lstDmxVersionLimit AT (PREVRIGHT PREVTOP AUTO AUTO) NONUSABLE VISIBLEITEMS 7
+	POPUPTRIGGER "48" ID trgDmxVersionLimit AT (PREVLEFT PREVTOP AUTO AUTO) LEFTANCHOR NONUSABLE
+	POPUPLIST trgDmxVersionLimit lstDmxVersionLimit
+	LABEL "strAutoOff" ID lblAutoOff AT (5 PREVBOTTOM+2) NONUSABLE
+	LIST "strAutoOffDefault" "strAutoOffNever" "1 min" "2 min" "5 min" "10 min"
+		ID lstAutoOffType AT (PREVRIGHT PREVTOP AUTO AUTO) NONUSABLE VISIBLEITEMS 6
+	POPUPTRIGGER "strAutoOffDefault" ID trgAutoOffType AT (PREVLEFT PREVTOP AUTO AUTO) LEFTANCHOR NONUSABLE
+	POPUPLIST trgAutoOffType lstAutoOffType
+	CHECKBOX "strAutoOffInAutoScroll" ID chkAutoOffInAutoScroll AT (5 PREVBOTTOM+3 AUTO 11)
+            NONUSABLE
+        CHECKBOX "strAlwaysSearchLauncherDir" ID chkAlwaysSearchLauncherDir AT (PREVLEFT PREVBOTTOM+3 AUTO 11)
+            NONUSABLE
+
+	/*
+	 * Interface Section
+	 */
+    	CHECKBOX "strLookupInPPI" chkLookupInPPI AT (5 19 AUTO 11) NONUSABLE
+    	CHECKBOX "strXlitPPI" chkXlitPPI AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE
+    	CHECKBOX "strShowChapterVerseInSearch" chkShowChapterVerseInSearch AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE
+    	CHECKBOX "strShowPopupOptionInViewer" chkShowPopupOptionInViewer AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE
+    	CHECKBOX "strPopupXref" chkPopupXref AT (PREVLEFT PREVBOTTOM+3 AUTO 11) NONUSABLE
+
+#ifdef OPT_SPEAK
+	LABEL "strVolume" ID lblVolume AT (5 PREVBOTTOM+2) NONUSABLE
+	LIST "1" "2" "3" "4" "5" "6" "7"
+		ID lstVolume AT (PREVRIGHT PREVTOP AUTO AUTO) NONUSABLE VISIBLEITEMS 7
+	POPUPTRIGGER "3" ID trgVolume AT (PREVLEFT PREVTOP AUTO AUTO) LEFTANCHOR NONUSABLE
+	POPUPLIST trgVolume lstVolume
+#endif
+
+	/*
+	 * Bookmark Color Section
+	 */
+	GADGET ggtColor00 AT (5 19 12 12)                  NONUSABLE
+	GADGET ggtColor01 AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+	GADGET ggtColor02 AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+	GADGET ggtColor03 AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+	GADGET ggtColor04 AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+	GADGET ggtColor05 AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+	GADGET ggtColor06 AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+        GADGET ggtColor07 AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+
+	GADGET ggtColor08 AT (85 19 12 12) NONUSABLE
+	GADGET ggtColor09 AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+	GADGET ggtColor0a AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+	GADGET ggtColor0b AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+	GADGET ggtColor0c AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+	GADGET ggtColor0d AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+	GADGET ggtColor0e AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+	GADGET ggtColor0f AT (PREVLEFT PREVBOTTOM+3 12 12) NONUSABLE
+
+	/*
+	 * Always Displayed
+	 */
+	BUTTON "strOK" ID cmdOK AT (3 BOTTOM@157 AUTO 13)
+	BUTTON "strCancel" cmdCancel AT (PREVRIGHT+5 PREVTOP AUTO 13)
+END
+
+NAVIGATION ID frmPref
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID trgPrefSectionSelector
+    JUMPOBJECTID cmdOK
+    BOTTOMLEFTOBJECTID cmdClose
+    NAVIGATIONMAP
+	ROW cmdOK cmdCancel btnPrefFormHelp
+        ROW trgPrefSectionSelector
+
+	/*
+	 * Fonts Section
+	 */
+	ROW chkBoldBook ggtBook
+	ROW chkBoldDesc ggtDesc
+	ROW chkBoldChapter ggtChapter
+	ROW chkBoldVerse ggtVerse
+	ROW chkBoldText ggtText
+	ROW ggtColor10 ggtColor11 ggtColor12 ggtSplitLine
+	ROW ggtSplitLineSelected
+	ROW chkVBold
+	ROW pbtFontTiny pbtFontNormal pbtFontLarge
+
+	/*
+	 * Layout Section
+	 */
+	ROW pbtLineLow pbtLineMid pbtLineHigh pbtWordLow pbtWordMid pbtWordHigh
+	ROW chkEquiwdVsNum
+	ROW chkMinimizeAfterNum
+	ROW chkJustify
+	ROW chkNoBlankNormal
+	ROW chkNoBlankDual
+	ROW pbtNoFootnotes pbtAltFootnotes pbtStdFootnotes
+
+	/*
+	 * Navigation Section
+	 */
+	ROW pbtSortBooksAlphabetical pbtSortBooksCanonical
+	ROW chkGotoAfterJump
+	ROW chkOldGoto
+	ROW chkSaveHistory
+	ROW chkEnableXrefs
+
+	/*
+	 * Display Section
+	 */
+	ROW chkSwitchTitle
+	ROW chkBusyTitle
+	ROW chkHiresTitle
+	ROW chkSmoothScroll
+	ROW chkEntireScreen
+	ROW chkSmartQuote
+	ROW chkSplitHorizontally
+	ROW chkForceMaxDepth
+	ROW trgRatio
+#ifdef OPT_ROTATE
+	ROW trgRotateType
+#endif
+
+	/*
+	 * Performance Section
+	 */
+	ROW chkFastSearch
+	ROW chkCtnRedraw
+	ROW chkNoFontHack
+	ROW trgDmxVersionLimit
+	ROW trgAutoOffType
+	ROW chkAutoOffInAutoScroll
+        ROW chkAlwaysSearchLauncherDir
+
+	/*
+	 * Interface Section
+	 */
+    	ROW chkLookupInPPI
+    	ROW chkXlitPPI
+    	ROW chkShowChapterVerseInSearch
+#ifdef OPT_SPEAK
+	ROW trgVolume
+#endif
+	/*
+	 * Bookmark Color Section
+	 */
+	ROW ggtColor00 ggtColor08
+	ROW ggtColor01 ggtColor09
+	ROW ggtColor02 ggtColor0a
+	ROW ggtColor03 ggtColor0b
+	ROW ggtColor04 ggtColor0c
+	ROW ggtColor05 ggtColor0d
+	ROW ggtColor06 ggtColor0e
+        ROW ggtColor07 ggtColor0f
+
+	/*
+	 * Always Displayed
+	 */
+	ROW cmdOK cmdCancel
+    END
+
+WORDLIST ID frmPref  // resize info
+BEGIN
+    DIA_FORM_KEEP_LAST + DIA_FORM_USE_BIN // formFlags
+    BIN_FULLSCREEN     // bin
+    DIA_STATE_MIN      // preferredState
+    // Object data
+    0                         DIA_W_PLUS_DW + DIA_H_PLUS_DH 0
+    trgPrefSectionSelector    DIA_X_RIGHT                   0
+    lstPrefSectionSelector    DIA_X_RIGHT + DIA_H_PLUS_DH   0
+    cmdOK                     DIA_Y_BOTTOM                  0
+    cmdCancel                 DIA_Y_BOTTOM                  0
+END
+
+/* The items in the popup list of the different preferences sections (lstPrefSectionSelector)  */
+STRING ID strPrefsFonts "strPrefsFonts"
+STRING ID strPrefsLayout "strPrefsLayout"
+STRING ID strPrefsNavigation "strPrefsNavigation"
+STRING ID strPrefsDisplay "strPrefsDisplay"
+STRING ID strPrefsPerformance "strPrefsPerformance"
+STRING ID strPrefsInterface "strPrefsInterface"
+STRING ID strPrefsBookmarksColors "strPrefsBookmarksColors"
+/* Help strings for prefs */
+STRING ID strPrefsFontsHelp	 "strPrefsFontsHelp"
+STRING ID strPrefsLayoutHelp "strPrefsLayoutHelp"
+STRING ID strPrefsNavigationHelp "strPrefsNavigationHelp"
+STRING ID strPrefsDisplayHelp "strPrefsDisplayHelp"
+STRING ID strPrefsPerformanceHelp "strPrefsPerformanceHelp"
+STRING ID strPrefsInterfaceHelp "strPrefsInterfaceHelp"
+STRING ID strPrefsBookmarksColorsHelp "strPrefsBookmarksColorsHelp"
+
+MENU ID mnufrmMemoEdit
+BEGIN
+	PULLDOWN "strEdit"
+	BEGIN
+		MENUITEM "strUndo" ID mnuUndo    "strCmdUndo"
+		MENUITEM "strCut" ID mnuCut      "strCmdCut"
+		MENUITEM "strCopy" ID mnuCopy    "strCmdCopy"
+		MENUITEM "strPaste" ID mnuPaste   "strCmdPaste"
+		MENUITEM "strSelectAll" ID mnuSelectAll "strCmdSelectAll"
+		MENUITEM SEPARATOR
+		MENUITEM "strKeyboard" ID mnuShowKeyboard "strCmdKeyBoard"
+		MENUITEM "strExport" ID mnuExport "R"
+	END
+END
+
+STRING ID strMemoEditFormHelp "strMemoEditFormHelp"
+
+FORM frmMemoEdit AT (0 0 160 160)
+MENUID mnufrmMemoEdit
+USABLE
+BEGIN
+	TITLE "strNotes"
+	BUTTON "" btnMemoEditFormHelp AT (2 2 10 10) USABLE GRAPHICAL BITMAPID imgHelp SELECTEDBITMAPID imgHelpSelected
+
+	FIELD ID fldText  AT (0 15 153 143) MAXCHARS 4095 HASSCROLLBAR MULTIPLELINES EDITABLE UNDERLINED
+	SCROLLBAR ID sclText  AT (RIGHT@160 15 7 143) NONUSABLE VALUE 50 MIN 0 MAX 100 PAGESIZE 13
+	BUTTON "strClose" ID cmdClose AT (RIGHT@158 1 AUTO 11)
+	BUTTON "strExport" ID cmdOK AT (RIGHT@PREVLEFT-4 1 AUTO 11)
+	GRAFFITISTATEINDICATOR AT (PREVLEFT-15 1)
+END
+
+NAVIGATION ID frmMemoEdit
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID fldText
+    JUMPOBJECTID fldText
+    BOTTOMLEFTOBJECTID cmdClose
+    NAVIGATIONMAP
+       ROW btnMemoEditFormHelp cmdOK cmdClose
+       ROW fldText cmdClose
+    END
+
+WORDLIST ID frmMemoEdit  // resize info
+BEGIN
+    DIA_FORM_KEEP_LAST + DIA_FORM_USE_BIN // formFlags
+    BIN_NEEDINPUT      // bin
+    DIA_STATE_MIN      // preferredState
+    // Object data
+    0              DIA_W_PLUS_DW + DIA_H_PLUS_DH 0 // the form itself
+    fldText        DIA_W_PLUS_DW + DIA_H_PLUS_DH 0
+    sclText        DIA_H_PLUS_DH + DIA_X_RIGHT   0
+    cmdOK          DIA_X_RIGHT        0
+    cmdClose       DIA_X_RIGHT        0
+    GSI_OBJECT_ID  DIA_X_RIGHT        0
+END
+
+FORM frmAnnoteEdit AT (0 0 160 160)
+MENUID mnufrmMemoEdit
+USABLE
+BEGIN
+	TITLE "strAnnote"
+	BUTTON "" btnAnnoteEditFormHelp AT (2 2 10 10) USABLE GRAPHICAL BITMAPID imgHelp SELECTEDBITMAPID imgHelpSelected
+
+	FIELD ID fldText  AT (0 15 153 143) MAXCHARS 4095 HASSCROLLBAR MULTIPLELINES EDITABLE UNDERLINED
+	SCROLLBAR ID sclText  AT (RIGHT@160 15 7 143) NONUSABLE VALUE 50 MIN 0 MAX 100 PAGESIZE 13
+	BUTTON "strOK" ID cmdOK AT (RIGHT@158 1 AUTO 11)
+	BUTTON "strCancel" ID cmdCancel AT (RIGHT@PREVLEFT-4 1 AUTO 11)
+	GRAFFITISTATEINDICATOR AT (PREVLEFT-12 1)
+END
+
+NAVIGATION ID frmAnnoteEdit
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID fldText
+    JUMPOBJECTID fldText
+    BOTTOMLEFTOBJECTID cmdOK
+    NAVIGATIONMAP
+      ROW btnAnnoteEditFormHelp cmdOK cmdCancel
+      ROW fldText cmdOK
+    END
+
+STRING ID strAnnoteEditFormHelp "strAnnoteEditFormHelp"
+
+WORDLIST ID frmAnnoteEdit  // resize info
+BEGIN
+    DIA_FORM_KEEP_LAST + DIA_FORM_USE_BIN // formFlags
+    BIN_NEEDINPUT      // bin
+    DIA_STATE_MIN      // preferredState
+    // Object data
+    0              DIA_W_PLUS_DW + DIA_H_PLUS_DH 0 // the form itself
+    fldText        DIA_W_PLUS_DW + DIA_H_PLUS_DH 0
+    sclText        DIA_H_PLUS_DH + DIA_X_RIGHT   0
+    cmdOK          DIA_X_RIGHT     0
+    cmdCancel      DIA_X_RIGHT     0
+    GSI_OBJECT_ID  DIA_X_RIGHT     0
+END
+
+FORM frmDeleteVer AT ( 2 2 156 156)
+MODAL USABLE
+HELPID strDeleteVerFormHelp
+BEGIN
+	TITLE "strDelVer"
+
+	LIST "" lstVersion AT (5 20 146 110) VISIBLEITEMS 10
+	BUTTON "strClose" cmdClose   AT (5 138 AUTO 13)
+	BUTTON "strDelete" cmdDelete AT (PREVRIGHT+4 PREVTOP AUTO 13)
+END
+
+NAVIGATION ID frmDeleteVer
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID cmdClose
+    JUMPOBJECTID cmdDelete
+    BOTTOMLEFTOBJECTID cmdDelete
+    NAVIGATIONMAP
+      ROW lstVersion
+      ROW cmdClose cmdDelete
+    END
+
+STRING ID strDeleteVerFormHelp "strDeleteVerFormHelp"
+
+WORDLIST ID frmDeleteVer  // resize info
+BEGIN
+    DIA_FORM_KEEP_LAST + DIA_FORM_USE_BIN // formFlags
+    BIN_FULLSCREEN     // bin
+    DIA_STATE_MIN      // preferredState
+    // Object data
+    0              DIA_W_PLUS_DW + DIA_H_PLUS_DH 0
+    lstVersion     DIA_W_PLUS_DW + DIA_H_PLUS_DH 0
+    cmdDelete      DIA_Y_BOTTOM + DIA_X_RIGHT     0
+    cmdClose       DIA_Y_BOTTOM + DIA_X_RIGHT     0
+END
+
+FORM ID frmVersionInfo  AT ( 2 2 156 156 )
+MODAL
+HELPID strVersionInfoFormHelp
+BEGIN
+	TITLE "strVersionInfo"
+	FIELD ID fldVersionInfo  AT (12 20 132 111) MAXCHARS 2048 HASSCROLLBAR MULTIPLELINES NONEDITABLE DYNAMICSIZE
+	BUTTON "strOK" ID cmdClose AT (CENTER 138 AUTO 13)
+	SCROLLBAR ID sclVersionInfo  AT (144 20 7 111) NONUSABLE VALUE 50 MIN 0 MAX 100 PAGESIZE 10
+END
+
+NAVIGATION ID frmVersionInfo
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID fldVersionInfo
+    JUMPOBJECTID cmdClose
+    BOTTOMLEFTOBJECTID cmdClose
+    NAVIGATIONMAP
+      ROW fldVersionInfo
+      ROW cmdClose
+    END
+
+STRING ID strVersionInfoFormHelp "strVersionInfoFormHelp"
+
+WORDLIST ID frmVersionInfo  // resize info
+BEGIN
+    DIA_FORM_KEEP_LAST + DIA_FORM_USE_BIN // formFlags
+    BIN_FULLSCREEN     // bin
+    DIA_STATE_MIN      // preferredState
+    // Object data
+    0              DIA_W_PLUS_DW + DIA_H_PLUS_DH 0
+    fldVersionInfo DIA_W_PLUS_DW + DIA_H_PLUS_DH 0
+    cmdClose       DIA_Y_BOTTOM                       0
+    sclVersionInfo DIA_H_PLUS_DH + DIA_X_RIGHT   0
+END
+
+FORM ID frmSkinChooser AT (2 2 156 156)
+MODAL
+HELPID strSkinChooserFormHelp
+BEGIN
+	TITLE "strSkinChooser"
+	LABEL  "strEnabled"  strA        AT (5 17) FONT 1
+	BUTTON "strDisable"  cmdDisable  AT (RIGHT@151 PREVTOP-1 AUTO 13)
+	LIST   ""            lstEnabled  AT (5 PREVBOTTOM+4 146 44)
+	LABEL  "strDisabled" strB        AT (5 PREVBOTTOM+6) FONT 1
+	BUTTON "strEnable"   cmdEnable   AT (RIGHT@151 PREVTOP-1 AUTO 13)
+	BUTTON "strDelete"   cmdDelete   AT (RIGHT@PREVLEFT-4 PREVTOP AUTO 13)
+	LIST   ""            lstDisabled AT (5 PREVBOTTOM+4 146 33)
+	BUTTON "strClose"    cmdClose    AT (5 PREVBOTTOM+8 AUTO 13)
+END
+
+NAVIGATION ID frmSkinChooser
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID cmdClose
+    JUMPOBJECTID cmdClose
+    BOTTOMLEFTOBJECTID cmdClose
+    NAVIGATIONMAP
+      ROW cmdDisable
+      ROW lstEnabled
+      ROW cmdDelete cmdEnable
+      ROW lstDisabled
+      ROW cmdClose
+    END
+
+STRING ID strSkinChooserFormHelp "strSkinChooserFormHelp"
+
+WORDLIST ID frmSkinChooser  // resize info
+BEGIN
+    DIA_FORM_KEEP_LAST + DIA_FORM_USE_BIN // formFlags
+    BIN_FULLSCREEN     // bin
+    DIA_STATE_MIN      // preferredState
+    // Object data
+    0              DIA_W_PLUS_DW + DIA_H_PLUS_DH 0
+    strA           0                                          0
+    cmdDisable     DIA_X_RIGHT                           0
+    lstEnabled     DIA_H_PLUS_1_2_DH + DIA_W_PLUS_DW 0
+
+    strB           DIA_Y_PLUS_1_2_DH + DIA_W_PLUS_DW 0
+    cmdEnable      DIA_Y_PLUS_1_2_DH + DIA_X_RIGHT   0
+    cmdDelete      DIA_Y_PLUS_1_2_DH + DIA_X_RIGHT   0
+    lstDisabled    DIA_Y_PLUS_1_2_DH + DIA_H_PLUS_1_2_DH + DIA_W_PLUS_DW   0
+    cmdClose       DIA_Y_BOTTOM                            0
+END
+
+FORM frmVersionOrder AT ( 0 0 160 160 )
+HELPID strVersionOrderFormHelp
+MODAL
+USABLE
+BEGIN
+	TITLE "strBookmark"
+
+	TABLE tblBook AT (0 18 153 121) ROWS 11 COLUMNS 1 COLUMNWIDTHS 153
+	SCROLLBAR ID sclText  AT (153 18 7 121) VALUE 50 MIN 0 MAX 100 PAGESIZE 11
+
+	BUTTON "strOK" ID cmdOK AT (1 147 AUTO 12)
+	BUTTON "strDetails" cmdDetails AT (PREVRIGHT+4 PREVTOP AUTO 12)
+	BUTTON "strGo" cmdGo AT (PREVRIGHT+4 PREVTOP AUTO 12)
+	BUTTON "strClose" cmdClose AT (PREVRIGHT+4 PREVTOP AUTO 12)
+END
+
+STRING ID strVersionOrderFormHelp "strVersionOrderFormHelp"
+
+NAVIGATION ID frmVersionOrder
+    INITIALSTATE kFrmNavHeaderFlagsObjectFocusStartState
+    INITIALOBJECTID tblBook
+    JUMPOBJECTID cmdOK
+    BOTTOMLEFTOBJECTID cmdClose
+    NAVIGATIONMAP
+      ROW tblBook
+      ROW cmdOK cmdDetails cmdGo cmdClose
+    END
+
+WORDLIST ID frmVersionOrder // resize info
+BEGIN
+    DIA_FORM_USE_BIN   // formFlags
+    BIN_FULLSCREEN     // bin
+    DIA_STATE_MIN      // preferredState
+    // Object data
+    0              0 0 // the form itself
+END
+
+ALERT altNoVersion
+INFORMATION
+BEGIN
+	TITLE "strNoVer"
+	MESSAGE "strNoVerMsg"
+	BUTTONS "strClose"
+END
+
+ALERT altDelete
+CONFIRMATION
+BEGIN
+	TITLE "strDelCfm"
+	MESSAGE "strDelCfmMsg"
+	BUTTONS "strOK" "strCancel"
+END
+
+ALERT altLastVersion
+INFORMATION
+BEGIN
+	TITLE "strLastVer"
+	MESSAGE "strLastVerMsg"
+	BUTTONS "strClose"
+END
+
+ALERT altExit
+INFORMATION
+BEGIN
+	TITLE "strExit"
+	MESSAGE "strExitMsg"
+	BUTTONS "strClose"
+END
+
+ALERT altSnapshotName
+CONFIRMATION
+BEGIN
+	TITLE "strSnapshotName"
+	MESSAGE "strSnapshotNameMsg"
+	BUTTONS "strOK" "strCancel"
+END
+
+ALERT altNoMemory
+ERROR
+BEGIN
+	TITLE "strOutOfMemory"
+	MESSAGE "strOutOfMemoryX"
+	BUTTONS "strReset"
+END
+
+ALERT altNoMemZLib
+ERROR
+BEGIN
+	TITLE "strOutOfMemoryZLib"
+	MESSAGE "strOutOfMemoryZLibX"
+	BUTTONS "strReset"
+END
+
+ALERT altNoZLib
+ERROR
+BEGIN
+        TITLE "strNoZLib"
+        MESSAGE "strNoZLibX"
+        BUTTONS "strReset"
+END
+
+ALERT altErrZLib
+ERROR
+BEGIN
+        TITLE "strErrZLib"
+        MESSAGE "strErrZLibX"
+        BUTTONS "strReset"
+END
+
+ALERT altErrorParsing
+ERROR
+BEGIN
+        TITLE "strErrorParsing"
+        MESSAGE "strErrorParsingX"
+        BUTTONS "strOK"
+END
+
+ALERT altNoItemSelected
+INFORMATION
+BEGIN
+	TITLE "strSelectItem"
+	MESSAGE "strSelectItemMsg"
+	BUTTONS "strOK"
+END
+
+ALERT altDebug
+INFORMATION
+BEGIN
+        TITLE "Debug message"
+        MESSAGE "Report to developer: ^1"
+        BUTTONS "strOK"
+END
+
+STRING ID strBookNotFound    "strBookNotFound"
+STRING ID strCannotReadBible "strCannotReadBible"
+STRING ID strCurrBook        "strCurrentBook"
+STRING ID strAddSnapshot     "strTakeSnapshot"
+STRING ID strDelSnapshot     "strDeleteSnapshot"
+STRING ID strCaseSensitive   "strCaseSensitive"
+STRING ID strCaseInsensitive "strCaseInsensitive"
+STRING ID strStartup         "strStartup"
+STRING ID strSearchNotFound  "strSearchNotFound"
+
+STRING ID strBookmark   "strBookmark"
+STRING ID strCopyVerse  "strCopyVerse"
+STRING ID strSearch     "strSearch"
+STRING ID strLang     "strLang"
+
+CATEGORIES ID catBookmarks   "strUnfiled"
+
+FONT ID fntGreek FONTID 131 "Helbetike.pfn"
+FONT ID fntHebrew FONTID 132 "EnGedi.pfn"

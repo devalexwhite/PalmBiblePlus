@@ -1,0 +1,501 @@
+/*
+    $Id: fr.txt,v 1.1 2008/12/27 01:09:42 rramirez Exp $
+
+    Contributor =
+    Email =
+
+    Language = "French"
+    Encoding = "iso-8859-1"
+*/
+
+TRANSLATION "FR"
+BEGIN
+
+    /* New entries for 3.1.x */
+    "strLang" = "fr"
+    "strAlwaysSearchLauncherDir" = "Toujours chercher /PALM/Lanceur"
+    "strVolume" = "Volume voix"
+
+/* arpruss: renamed, as these have different labels on new models */
+"$$KEY: HARD1"                      =   "Bouton 1"
+"$$KEY: HARD2"                      =   "Bouton 2"
+"$$KEY: HARD3"                      =   "Bouton 3"
+"$$KEY: HARD4"                      =   "Bouton 4"
+
+    "FAKE_KEY_TAP" = "Cliquer écran"
+    "strSpeaking" = "Dire verset"
+    "strWaitForEndOfVerse" = "Svp, attendez la fin du verset."
+
+    "SPEAK_VERSE" = "Dire verset"
+    "SPEAK_LABELED_VERSE" = "Dire verset+réf"
+    "SPEAK_TEXT"  = "Début/fin dire"
+    "strShowChapterVerseInSearch" = "Sélect. chapitres/versets dans recherche"
+    "strErrorParsing"   = "Erreur analyse"
+    "strErrorParsingX"  = "Erreur analyse recherche avancée.  Cliquez sur l’icône ‘information’ pour l’aide."
+    "strSearchFormHelp" = "• Utilisez les champs ‘De’ (à gauche) et ‘à’ (à droite) pour fixer le début et la fin de votre recherche. Par défaut vous sélectionnez seulement par livre.  Si vous voulez faire une recherche allant au niveau verset/chapitre, sélectionnez la recherche pour verset/chapitre dans Options | Préférences | Interface.\n\n"\
+                          "• Vous pouvez choisir si la recherche est sensible à la casse (ignoré pour le grec et l’hébreu qui sont toujours insensibles à la casse).\n\n"\
+                          "• Utiliser l’icône « Instantané » pour sauvegarder vos critères de recherche pour une recherche ultérieure. Le livre courant affiché sur l’écran principal est un des instantanés inclus d’office.\n\n"\
+                          "• Utilisez la recherche ‘Phrase’ pour rechercher une phrase complète et la recherche 'Mots' pour la recherche de termes multiples dans n’importe quel ordre dans un verset.\n\n"\
+                          "• La recherche 'Av[ancée]' permet de faire une recherche complexe qui utilise des combinaisons logiques variées de ‘termes simples’ "\
+                          "Un ‘terme simple’ est un mot complet, précédé et/ou suivi par des jockers ‘?’ pour assortir aucune ou plusieurs lettres, ou une phrase entre guillemets doubles ou simples, avec la possibilité d’utiliser ‘?’ comme premier et/ou dernier caractère dans les guillemets "\
+                          "Les opérateurs sont NOT, .., AND et OR, ceci étant l’ordre des opérations, ainsi que leur combinaisons. Ces opérateurs sont utilisés pour former des ‘termes complexes’. Les opérateurs NOT, AND et OR se comprennent d’eux-mêmes. L’opérateur .. peut relier deux termes simples et indique que le premier terme doit être trouvé dans le verset avant le second. "\
+                          "Mais, 'abc..ghi' (sans les guillemets) correspond à 'abc def ghi', mais pas à 'ghi def abc'.  L’opérateur '..' peut aussi être utilisé pour des recherches plus sophistiquées dans le format 's..c' et 'c..s' où s est un terme simple et c un terme complexe. "\
+                          "L’expression 's..c' signifie que si s apparaît, la partie du verset immédiatement à droite correspond à c."\
+                          "Tandis que ‘c..s’ signifie que si s apparaît, la partie du verset immédiatement à gauche correspond à c.  Les casses 'AND', 'OR' et 'NOT' ne sont pas significatives : vous pouvez mettre 'and', 'oR' et 'nOt' si vous voulez.  Des formes courtes sont aussi disponibles.  Vous pouvez ignorer le 'and' du clavier et utiliser '&'.  Il y a d’autres variantes : '/' et '|' pour 'or', ainsi que '-' et '~' pour 'not', et '...' pour '..'.\n\n"\
+                          "• Dans la recherche de versets, des espaces sont ajoutés de chaque côté de la ponctuation du verset, pour des raisons techniques.  Mais, les ponctuations dans les phrases doivent avoir des espaces de chaque côté : 'Après cela , il' doit être utilisé au lieu de 'Après cela, il'.  Cela s’applique dans le mode 'Phrase' et 'Avancé'.\n\n"\
+                          "• Les textes en caractères hébreux et grecs sont automatiquement translittérés en caractères roman. Les points voyelles de l’hébreu et les accents du grec sont entièrement omis et tous les caractères sont en minuscule avant la recherche.\n\n"\
+                          "Translittération du grec :\n"\
+                          "a\talpha\n"\
+                          "b\tbeta\n"\
+                          "g\tgamma\n"\
+                          "d\tdelta\n"\
+                          "e\tepsilon\n"\
+                          "h\teta\n"\
+                          "y\ttheta\n"\
+                          "i\tiota\n"\
+                          "k\tkappa\n"\
+                          "l\tlambda\n"\
+                          "m\tmu\n"\
+                          "m\tnu\n"\
+                          "x\txi\n"\
+                          "o\tomicron\n"\
+                          "p\tpi\n"\
+                          "r\trho\n"\
+                          "s\tsigma\n"\
+                          "t\ttau\n"\
+                          "u\tupsilon\n"\
+                          "f\tphi\n"\
+                          "c\tchi\n"\
+                          "q\tpsi\n"\
+                          "w\tomega\n\n"\
+                          "Translittération de l’hébreu:\n"\
+                          "a\talef\n"\
+                          "b\tbet\n"\
+                          "g\tgimel\n"\
+                          "d\tdalet\n"\
+                          "h\the\n"\
+                          "w\tvav\n"\
+                          "z\tzayin\n"\
+                          "x\tkhet\n"\
+                          "j\ttet\n"\
+                          "y\tyod\n"\
+                          "k\tkaf\n"\
+                          "l\tlamed\n"\
+                          "m\tmem\n"\
+                          "n\tnun\n"\
+                          "c\tsamek\n"\
+                          "e\t`ayin\n"\
+                          "p\tpe\n"\
+                          "u\ttsade\n"\
+                          "q\tqof\n"\
+                          "r\tresh\n"\
+                          "s\tshin/sin\n"\
+                          "t\ttav"
+    "strSearchAdvanced" = "Avancé"
+    "strAutoOffInAutoScroll" = "Auto off impossible dans le mode défilement automatique"
+    "PREVIOUS_BOOK"      = "Livre préc."
+    "NEXT_BOOK"          = "Livre suiv."
+    "strOutOfMemoryZLib" = "Pas de mémoire pour données zlib"
+    "strOutOfMemoryZLibX" = "Vous n’avez pas assez de mémoire pour cette opération zlib."
+    "strErrZLib" = "Erreur zlib"
+    "strErrZLibX" = "Erreur dézippage enregistrement"
+    "strNoZLib" = "zlib pas installé"
+    "strNoZLibX" = "La base de données que vous chargez nécessite syszlib.prc."
+    "strTapAutoScroll" = "Utilisez tap pour défil. Autom."
+    "strKeyboard" = "Clavier"
+    "strCmdUndo" = "U"
+    "strCmdCut" = "X"
+    "strCmdCopy" = "C"
+    "strCmdPaste" = "P"
+    "strCmdSelectAll" = "S"
+    "strCmdKeyBoard" = "K"
+
+    "strDmxVersionLimit" = "Nombre maxi de Bibles"
+    "strPrefsBookmarksColors" = "Couleur signets"
+    "strColorMarker" = "Marqueur couleur"
+    "strForceMaxDepth" = "Forcer nombre de couleurs maxi"
+
+    /* New entries for 3.1.0 */
+
+    "strJustify" = "Justifier texte"
+    "strXlitPPI" = "Translittérer avant PPI"
+
+
+    /* NOTE: Keep the version numbers at 0.99 and they'll be auto-replaced */
+
+
+    "strVersion" = "0.99"
+
+    /* splash screen will change with each version */
+
+    "strStartup" = "Bible+ 0.99\nTu aimeras l'Éternel ton Dieu de tout\nton cœur, de toute ton âme et de toute\n ta force [Deut 6.5] Tu aimeras\n ton prochain comme toi-même. [Lév 19.18]\n\nhttp://palmbibleplus.sourceforge.net/\nBible+ est un logiciel libre sous licence (GNU GPL)."
+
+
+    "strSplitHorizontally" = "Fenêtres côte à côte"
+    "strRotate"     = "Tourner : "
+    "strRotateNone" = "Sans"
+    "strRotateCW"   = "Aig. montre"
+    "strRotateCCW"  = "Contr. Aig. montre"
+
+    "strRatio"      = "Ratio taille fenêtre : "
+
+    "strAutoOff"        = "Auto arrêt"
+    "strAutoOffDefault" = "Défaut"
+    "strAutoOffNever"   = "Jamais"
+
+    "strMinimizeAfterNum" = "Espace mini après nombres"
+    "strPrefsFonts" = "Fontes & couleurs"
+    "strPrefsLayout" = "Layout"
+    "strPrefsNavigation" = "Navigation"
+    "strPrefsDisplay" = "Affichage"
+    "strPrefsPerformance" = "Performance"
+    "strPrefsInterface" = "Interface"
+
+    /* I couldn't get the shift-right-of-title code to work
+       properly on the prefs form (help icon would start out hidden until clicked) so,
+       have to do it here instead with a string with leading spaces*/
+    "str------Preferences" = "      Préférences"
+    "strSplitWindowLine" = "Séparateur, côté inactif"
+    "strSplitWindowLineSelected" = "Séparateur, côté actif"
+    "strEnableXrefs" = "Activer références croisées"
+    "strAlphabetically" = "Ordre alphab."
+    "strCanonically" = "Ordre canon"
+
+    "strKeyboardMenu" = "Réglages..."
+
+    "NONE"              = "sans"
+    "FULL_PAGE_UP"      = "page haut"
+    "FULL_PAGE_DOWN"    = "page bas"
+    "PREVIOUS_CHAPTER"  = "chap. préc"
+    "NEXT_CHAPTER"      = "chap. suiv"
+    "PREVIOUS_VERSE"    = "vers. Préc"
+    "NEXT_VERSE"        = "vers. suiv"
+    "GO_BACK"              = "retour"
+    "GO_FORWARD"           = "avant"
+    "DELETE_VERSION_FORM"    = "effacer réf. version"
+    "SHOW_BOOK_FORM"       = "aller livre"
+    "SHOW_GOTO_FORM"       = "aller verset"
+    "SHOW_BOOKMARKS_FORM"  = "montrer signet"
+    "ADD_BOOKMARK"         = "ajouter signet"
+    "SHOW_PERSONAL_NOTE_FORM" = "éditer notes perso"
+    "SHOW_FIND_FORM"          = "trouver"
+    "TOGGLE_FOOTNOTES"        = "basc. notes"
+    "SPLIT_UNSPLIT_WINDOW"    = "basc. séparateur"
+    "SWAP_SPLIT_WINDOWS"      = "supp. séparateur"
+    "COPY_SCREEN"             = "copier écran"
+    "COPY_VERSE"              = "copier verset"
+    "SHOW_PREFERENCES_FORM"   = "préférences"
+    "SHOW_CONTROLS_FORM"      = "Réglages"
+    "SHOW_SNAPSHOT_NAVIGATE_POPUP"    = "naviguer instantanés"
+    "SHOW_SELECT_BIBLE_POPUP"         = "Choisir Bible"
+    "SHOW_SKINS_FORM"                 = "Choisir habill."
+    "SHOW_ABOUT_BIBLES_FORM"          = "Les vers. de Bible"
+    "COMMAND_STROKE"                  = "tracer commande"
+    "MENU"                            = "aller à menu"
+    "BRIGHTNESS_ADJUST"               = "ajuster luminosité"
+    "TOGGLE_BACKLIGHT"                = "basc. éclairage"
+
+
+    "CONTRAST_ADJUST"                 = "ajuster contraste"
+    "NEXT_SEARCH_RESULT"              = "résultat suivant"
+    "PREVIOUS_SEARCH_RESULT"          = "résultat précédent"
+    "CROSSREFERENCE"                  = "Réf. croisées"
+    "VERSE_SEPARATOR"                 = "séparateur verset (:)"
+    "COPY_VERSE_REFERENCE"            = "copier réf. verset"
+    "TOGGLE_SONY_STATUS_BAR"          = "basc. Barre état"
+    "ROTATE_CW"                       = "tourner sens aiguille"
+    "ROTATE_CCW"                      = "tourner sens contr. aig."
+    "SWAP_SPLIT_TYPE"                 = "basc. Direct. séparateur"
+    "WINDOW_DECREASE"                 = "diminue prem. fenêtre"
+    "WINDOW_INCREASE"                 = "augmente prem. fenêtre"
+    "CHANGE_ACTIVE"                   = "change fenêtre active"
+
+"$$KEYBOARD: SET KEYBOARD / GRAFFITI"        =   "Réglages"
+"$$KEYBOARD: KEYBOARD OR GRAFFITI"         =   "clavier/graffiti"
+"$$KEYBOARD: SPECIAL KEYS"          =   "Special /réglages"
+"$$KEYBOARD: OK"                    =   "Oui"
+"$$KEYBOARD: CANCEL"                =   "Abandon"
+"$$KEYBOARD: DEFAULT"               =   "Défaut"
+"$$KEYBOARD: CLEAR"                 =   "Efface"
+"$$KEYBOARD: INTERFERENCE MSG1"     =   "certains réglages peuvent être incompatibles"
+"$$KEYBOARD: INTERFERENCE MSG2"     =   "avec signe et/ou Graffiti 2."
+"$$KEYBOARD: HELP"                  =
+    "• Vous pouvez utiliser PalmBible+ avec un clavier, jog dial ou une navigateur 5D. "\
+    "Vous pouvez aussi utiliser PalmBible+ en utilisant Graffiti pour écrire "\
+    "certains caractères."\
+    "\n\n"\
+    "• Les caractères imprimables tels que 'a' ou '$' peuvent être tapés ou "\
+    "écrits avec Graffiti directement dans la zone correspondante "\
+    "puis vous pouvez sélectionner la conduite appropriée."\
+    "\n\n"\
+    "• Les contrôles spéciaux tels que 'Retour', 'Jog haut' ou les flèches "\
+    "doivent être choisies à partir de du menu déroulante"\
+    "puis vous pouvez choisir l’action appropriée."\
+    "\n\n"\
+    "• Certains caractères ne fonctionnent pas si vous avez actionné "\
+    "certains tracés dans les préférences."\
+    "\n\n"\
+    "• Certains caractères sont incompatibles avec Graffiti 2."\
+    "Si vous voulez utiliser PalmBible+ avec Graffiti 2 avec cette option "\
+    "de personnalisation, n’assignez pas d’action à des caractèress "\
+    "à tracé multiple. De plus, utiliser Graffiti 2 avec des caractères "\
+    " multi-tracés avec PalmBible+ pour une action assignée "\
+    "au l, espace, guillemet simple, moins ou retour "\
+    "peut avoir des conséquences imprévisibles."
+
+"$$KEY: RETURN"                     =   "Retour"
+"$$KEY: TAB"                        =   "Tab"
+"$$KEY: UP"                         =   "haut"
+"$$KEY: DOWN"                       =   "Bas"
+"$$KEY: LEFT"                       =   "Gauche"
+"$$KEY: RIGHT"                      =   "Droit"
+"$$KEY: BACKSPACE"                  =   "Ret. Arr."
+"$$KEY: PAGE UP"                    =   "Page haut"
+"$$KEY: PAGE DOWN"                  =   "Page bas"
+"FAKE_KEY_NAV_UP"                   =   "Nav haut"
+"FAKE_KEY_NAV_DOWN"                 =   "Nav bas"
+"FAKE_KEY_NAV_LEFT"                 =   "Nav gauche"
+"FAKE_KEY_NAV_RIGHT"                =   "Nav droit"
+"FAKE_KEY_NAV_PRESS"                =   "Nav sélec"
+"vchrJogUp"                         =   "Jog haut"
+"vchrJogDown"                       =   "Jog bas"
+"vchrJogPush"                       =   "Jog sélec"
+"vchrJogPushedUp"                   =   "Jog sélec haut"
+"vchrJogPushedDown"                 =   "Jog sélec bas"
+"vchrJogBack"                       =   "Jog arr."
+"FAKE_KEY_GESTURE_LEFT"             =   "Tracé gauche"
+"FAKE_KEY_GESTURE_RIGHT"            =   "Tracé droit"
+"FAKE_KEY_GESTURE_DIAGONAL_LEFT"    =   "Tracé SW"
+"FAKE_KEY_GESTURE_DIAGONAL_RIGHT"   =   "Tracé SE"
+"FAKE_KEY_DIVIDER_TAP"              =   "séparateur ap"
+"FAKE_KEY_BTN_SWAPVER"              =   "Icône 1"
+"FAKE_KEY_BTN_SETVER"               =   "Icône 2"
+
+"FAKE_KEY_BTN_GOTO"                 =   "Icône 3"
+"FAKE_KEY_BTN_SEARCH"               =   "Icône 4"
+"FAKE_KEY_BTN_BOOKMARK"             =   "Icône 5"
+"FAKE_KEY_BTN_SNAPSHOT"             =   "Icône 6"
+"FAKE_KEY_BTN_TOGGLE_DUAL"          =   "Icône 7"
+"TW_FUNCTION"                 =   "TW Function"
+"TW_TRIGGER_LEFT"             =   "TW Décl. gauche"
+"TW_TRIGGER_RIGHT"            =   "TW Décl. droit"
+"TW_ACTION_UP"                =   "TW vers haut"
+"TW_ACTION_RIGHT"             =   "TW vers droite"
+"TW_ACTION_DOWN"              =   "TW vers bas"
+"TW_ACTION_LEFT"              =   "TW vers gauche"
+
+    "strNewBookmark" = "Nouveau"
+
+    "strFastGotoFormHelp" = "• Cliquer le numéro du chapitre ou du verset où vous voulez aller. Le haut de l’écran montre le livre, ou le livre et le chapitre, actuellement sélectionné(s).\n\n• Si vous saisissez le faux chapitre, cliquer le bouton 'Retour' à l’écran de sélection des version pour retourner à l’écran de sélection des chapitres.\n\n• Pour les livres (ou chapitres) ayant trop de chapitres (ou de versets) pour tenir à l’écran, cliquer le bouton 'Avant' pour voir sur le prochain écran la suite des chapitres (versets)."
+    "strVerseIncrement"  = "Activer Verset +/- Tracés"	//Josh Little, 03-29-2004: ajouté l’option incrementation/decrémentation des versets
+    "strSearchFormHelp" = "• Utiliser les champs 'De' (à gauche) et 'à' (à droite) pour fixer le début et la fin de la recherche.\n\n• La boite de dialogue (popup) en bas à droite permet de restreindre la recherche pour la rendre sensible à la casse, ou d’utiliser la translittération de l’hébreu ou du grec\n\n• Utiliser l’icône « instantané » pour sauvegarder vos critères de recherche pour une recherche ultérieure. Le livre courant affiché à l’écran principal est un des instantanés inclus d’office.\n\n"\
+                          "• Utilisez la recherche 'Phrase' pour rechercher une phrase complète et la recherche 'Mots' pour la recherche de termes multiples  dans n’importe quel ordre dans un verset.\n\n"
+
+
+    /* New from Robert O'Connor */
+    "strNotesMenu" = "Notes personnelles..."
+    "strSplitUnsplitWindow" = "Sépar/Assemb. fenêtre"
+    "strSwapSplitWindows" = "Echap. fenêtre Bible"
+    "strNewSearch" = "Nouv. recherche"
+    "strFontStyle" = "Fontes et Couleurs:"
+    "strView" = "Vue"
+    "strAddEditBookmark" = "Ajout/édit. signet"
+    "strAddBookmarkMenu" = "Ajout signet..."
+    "strSearchResultFormHelp" = "• Les résultats de la recherche sont affichés par série de 10 à la fois. Cliquer 'Trouver plus' pour effacer les résultats et continuer à chercher les 10 prochains résultats.\n\n• Cliquer sur un verset dans la liste de versets pour aller à ce verset.\n\n• Cliquer 'Nouv. recherche' pour aller à « trouver » pour démarrer une recherche différente.\n\n• Cliquer 'Fermer' pour fermer l’écran « résultats de la recherche » et retourner à l’écran principal. "
+    "strAddBookmarkFormHelp" = "• 'Emplacement' est le verset pointé par le signet: c’est le verset au haut de l’écran principal.\n\n• Cliquer 'Catégorie' (popup) pour classer vos signets. Si vous ajouter un nouveau signet, la catégorie suggérée est celle qui est à l’écran des signets.\n\n• Cliquer 'Note' pour ajouter une note à votre signet."
+    "strBookmarkFormHelp" = "• Cliquer 'Nouveau' pour ajouter un nouveau signet au verset qui est actuellement au haut de l’écran principal.\n\n• Choisissez un signet dans la liste et cliquer 'Détails...' pour spécifier la catégorie du signet et faire une annotation.\n\n• Choisissez un signet dans la liste et cliquez 'Aller' pour aller à ce signet. Vous pouvez aussi aller à un signet en faisant un double – clic sur l’élément dans la liste.\n\n• Vous pouvez voir vos signets par catégorie en utilisant le sélecteur (popup) en haut à droite."
+    "strGotoFormHelp" = "• Vous pouvez choisir la Bible que vous souhaitez en utilisant le sélecteur (popup) au haut de l’écran.\n\n• En cochant 'Séparer fenêtre' un deuxième sélecteur (popup) apparaîtra au haut de la fenêtre pour choisir deux bibles qui seront visibles dans la fenêtre divisée."
+    "strGotoYCHFormHelp" = "• Cliquer sur un livre de la Bible de la liste pour aller à ce livre.\n\n• Vous pouvez aussi sélectionner un livre en entrant l’abréviation listée pour ce livre.\n\n• Vous pouvez choisir le livre en utilisant le sélecteur (popup) au haut de l’écran.\n\n• En cochant « diviser fenêtre » un deuxième sélecteur (popup) apparaîtra au haut de l’écran pour choisir deux Bibles à afficher dans la fenêtre divisée. "
+    "strDeleteVerFormHelp" =  "• Pour effacer une Bible, choisissez-là dans la liste et cliquer le bouton « effacer ».\n\n• Vous ne pouvez pas effacer la dernière Bible."
+    "strVersionInfoFormHelp" =  "• Affiche les informations pour les bibles installées : copyright, source, traduction et auteur."
+    "strMemoEditFormHelp" = "• Cliquer le bouton 'Export' exporte la note courante dans les mémos."
+    "strAnnoteEditFormHelp" = "• Entrez une note personnelle pour les signets et cliquez 'Oui' pour l’enregistrer.\n\n• Si vous fermez cette boite de dialogue vous retournerez soit à l’écran principal, soit à l’écran de la liste des signets."
+    "strSkinChooserFormHelp" = "• La boite de dialogue du haut montre les habillages et les ajouts qui sont actuellement sélectionnés.\n\n• Choisissez un élément dans la liste du haut et cliquez « Désactiver » pour le désactiver.\n\n• La liste du bas montre les éléments actuellement désactivés.\n\n• Sélectionnez un élément dans la liste du bas et cliquez « Activer » pour l’activer, ou « Effacer » pour l’effacer de l’appareil."
+    "strPrefsFontsHelp" = "• 'Style de fonte' peut être réglé individuellement pour un livre, titre, numéro de verset et de chapitre, et le texte. Chacun peut être rendu en gras, et en couleur pour les appareils appropriés.\n\n• 'Surligner' spécifie la couleur de l’arrière-plan des versets mis en signets.\n\n• 'Ligne du séparateur de fenêtre' marque la couleur de la ligne qui sépare la fenêtre en deux dans la vue en fenêtre séparée.\n\n• 'Utiliser fonte grasse virtuelle' force l’usage de la fonte grasse virtuelle pour les appareils qui n’ont pas de fonte grasse.\n\n• 'Taille fonte' spécifie la taille de fonte utilisée pour l’écran principal. L’usage de certaines fontes, telle que la fonte fine, nécessite que le bon ajout de la fonte soit installé et activé."
+    "strPrefsLayoutHelp" = "• 'Espacer ligne' fixe l’espace entre les lignes.\n\n• 'Espacer mots' fixe l’espace entre les mots.\n\n• 'Numéro de verset  même largeur' justifie les numéros de verset d’un même nombre de pixels, ce qui rend l’indentation des versets identique.\n\n• 'Enlever lignes vides' supprime les lignes vides pour avoir plus de texte à l’écran.\n\n• 'Marque les notes comprimées en tant que' spécifie comment signifier la présence de notes, soit sans marque, un astérisque, ou un cercle. Les notes peuvent être montrées  et comprimées avec la commande du menu “Montrer>basculer note” de l’écran principal."
+    "strPrefsNavigationHelp" = "• 'Liste livres' permet d’afficher les livres dans l’ordre canonique ou alphabétique dans la boite de dialogue “Aller au livre”.\n\n• 'Demander verset après choix livre' fait apparaître la boite de dialogue « Aller à » après le choix d’un livre dans “Aller au livre”.\n\n• 'Navigation avec boutons matériels' active le fait d’utiliser les boutons de l’appareil pour se déplacer.\n\n• 'Enregist. historique' garde l’historique des pages consultées entre les sessions.\n\n• 'Active référ. croisées' vous permet par un double-clic sur le numéro du verset d’obtenir une liste (popup) de versets en rapport. Cela nécessite l’installation d’une base de données de références croisées telle que 'Treasury of Scripture Knowledge'. Elle peut être téléchargée sur le site de Bible+."
+    "strPrefsDisplayHelp" = "• 'Basculer titre de/à verset' permet en cliquant de basculer entre l’affichage du verset actif et du nom de l’application.\n\n• 'Inclure Bible dans barre de titre' monte la bible active dans la barre de titre. Si vous utilisez une fenêtre divisée, vous verrez la version du haut suivie d’un séparateur, puis la version du bas.\n\n• 'Titre Hires' affiche le titre par une fonte haute résolution.\n\n• 'Défilement doux' fait défiler le texte d’un écran rempli au prochain écran rempli.\n\n• 'Défiler écran entier' permet aux boutons matériels de faire défiler l’entier de l’écran plutôt que de laisser une ligne du contexte.\n\n\225 'Bon espacement des guillemets' élimine les espaces excessifs autour des guillemets.\n\n\225 'Fenêtres côtes à côtes' sépare la fenêtre divisée verticalement plutôt qu’horizontalement.\n\n\225 'Ratio fenêtre' fixe la proportion entre la fenêtre du haut et celle du bas dans le mode fenêtre divisée.\n\n\225 'Tourner' permet au texte d’être tourné de 90 degrés soit dans le sens des aiguilles d’une montre, soit en sens contraire."
+    "strPrefsPerformanceHelp" = "• 'Recherche plus rapide' active l’algorithme de recherche rapide ARM.\n\n• 'Rafraîchissement continu' rafraîchit continuellement l’écran. Ce n’est pas encore au point, comme par exemple le rafraîchissement des menus, etc.\n\n• 'Ne pas mapper les fontes pour FontHack' permet de meilleures performances pour les appareils n’utilisant pas FontHack. FontHack peut seulement être utilisé pour des appareils antérieurs à Palm OS 5."
+    "strPrefsInterfaceHelp" = "• 'Double clic PPI' permet d’utiliser l’interface Plucker pour rechercher le mot que vous avez sélectionné dans un dictionnaire externe."\
+                              " \n\n"\
+			      "• 'Translittérer le grec avant PPI' va translittérer un mot en utilisant la table de translittération pour le grec avant de la transférer à PPI"
+
+    "strSplitWindowLine" = "ligne séparation fenêtre"
+    "strEnableXrefs" = "Activer références croisées"
+    "strCategory" = "Categorie:"
+    "strDetails" = "Détails..."
+
+    "strNote" = "Note"
+    "strGo" = "Aller"
+    "strSelectItem" = "Choisir élément"
+    "strSelectItemMsg" = "vous devez choisir un enregistrement pour utiliser cette commande. Pour choisir un enregistrement, cliquer sur sa description."
+
+    /* 2.48 */
+    "strSearchPhrase" = "Phrase"
+
+    "strSearchTerms"  = "Mot"
+    "strSmartQuote"  = "Espacement fin des guillemets"
+    "strOldGoto"     = "sélécteur ancien Chapitre/Verset"
+    "strLookupInPPI" = "Double clic recherche PPI"
+    "strGotoMenu"    = "Aller chapitre/verset..."
+    "strJumpMenu"    = "Sauter au livre..."
+
+    /* 2.46 */
+    "strHiddenFootnotes" = "Cacher les notes par :"
+    "strNoFoot" = "(caché)"
+    "strAltFoot" = "*"
+    "strStdFoot" = "°"
+
+    /* 2.45 */
+    "strNoFontHack" = "Ne pas mapper les fontes pour FontHack"
+    "strSaveHistory" = "Enregeistrer historique (pas au point)"
+    "strCtnRedraw" = "Raffraichissement continu (pas au point)"
+    "strNoVerMsg" = "Svp, synchronisez Bible\nversions et réessayez.\nVous pouvez trouver de l’aide dans \nreadme.txt ou http://palmbibleplus.\nsourceforge.net/bibles.html"
+    "strUI" = "UI" /* User Interface */
+    "strFontSize" = "Taille fonte:"
+    "strLarge" = "Grande"
+    "strNormal" = "Normale"
+    "strTiny" = "Mince"
+
+    /* 2.39 */
+    "strHiresTitle" = "Titre HiRes"
+
+    /* 2.31 */
+    "strSkinChooser" = "Habillage & Ajouts"
+    "strSkinChooserMenu" = "Habillage & Ajouts..."
+    "strEnabled" = "Activer:"
+    "strEnable" = "Activé"
+    "strDisable" = "Désactivé"
+    "strDisabled" = "Désactiver:"
+    "strBusyTitle" = "Inclure Bible dans barre de titre"
+    "strAnnote" = "Annotation"
+
+    /* 2.3 */
+    "strNoVerMsg" = " Svp, synchronisez Bible\nversions et réessayez.\nVous pouvez trouver de l’aide dans \nreadme.txt"
+    "strDisabledSkins" = "Désactiver habillage:"
+    "strEnabledSkins" = "Activer habillage:"
+    "strDisableXref" = "Désactiver Références Croisées"
+    "strEnableHiRes" = "Activer HiRes+"
+
+    "strMisc2" = "Divers (2)"
+    "strNoFootnotes" = "Notes cachées invisibles"
+    "strLargeFont" = "Mode grande fonte"
+    "strEqualVsNumWd" = "Numéro verset même largeur"
+
+    /* 2.2 */
+    "strViewer" = "Visionneur"
+    "strAltFootnotes" = "Notes cachées par *"
+    "strMisc" = "Divers"
+    "strGotoAfterJump" = "Demander verset après choix livre "
+    "strEntireScreen" =  "Défiler écran entier"
+    "strSwitchTitle" =   "Basc. Titre à/de verset "
+    "strSortBooknames" = "Trier livre selon alphabet"
+    "strContinueSearch" = "Trouver plus"
+    "strSpaceTab"       = "Espacement"
+    "strCaseSensitive" = "Sensible à la casse"
+    "strCaseInsensitive" = "Insensible à la casse"
+    "strGreekTranslit" = "Translit grecque"
+    "strHebrewTranslit" = "Translit hébreu"
+
+    /* 2.1 */
+    "strSelectAll" = "Select tout"
+    "strOutOfMemory" = "Out of Memory"
+    "strOutOfMemoryX" = "Out of Memory (^1)"
+    "strCannotReadBible" = "Ne peut pas légalement lire Bible 17USC1201"
+    "strReset" = "Réinitialise"
+
+    /* 1.0-2.01 */
+    "strHardKeys" = "Navigation par boutons matériels"
+    "strSmoothScroll" = "Défilement doux"
+    "strFastSearch" = "Recherche plus rapide"
+    "strToggleFootnotes" = "Basculer notes"
+    "strJump" = "Livre"
+    "strJumpMenu" = "Au livre de la Bible..."
+    "strUnfiled" = "Non classé"
+    "strExport" = "Exporter"
+    "strImport" = "Importer"
+    "strCopy" = "Copier"
+    "strCut" = "Couper"
+    "strPaste" = "Coller"
+    "strNotes" = "Notes"
+    "strUndo" = "Défaire"
+    "strCopyAnnotation" = "Copier Annotation"
+    "strPasteAnnotation" = "Coller Annotation"
+    "strSnapshots" = "Instantanés"
+    "strCurrentBook" = "Livre courant"
+    "strTakeSnapshot" = "Prendre instantané"
+    "strDeleteSnapshot" = "Effacer instantané"
+    "strSnapshotName" = "Nom instantané"
+    "strSnapshotNameMsg" = "Nommer svp l’instantané:"
+    "strExportBookmarks" = "Exporter signets"
+    "strImportBookmarks" = "Importer signets"
+
+    "strBibleReader" = "Bible+"
+    "strEdit" = "Editer"
+    "strSearch" = "Trouver"
+    "strSearchNotFound" = "Pas trouvé!"
+    "strSearching" = "Je cherche ...."
+    "strSearchResult" = "Résultats recherche"
+    "strNavigate" = "Aller"
+    "strForward" = "Avant"
+    "strBack" = "Retour"
+    "strGoto" = "Aller à verset Bible"
+    "strBookmark" = "Signets"
+    "strSearchMenu" = "Trouver..."
+    "strCopyScreen" = "Copier écran"
+    "strCopyVerse" = "Copier verset"
+    "strGotoMenu" = "Vers verset Bible..."
+    "strBookmarkMenu" = "Vers signet..."
+    "strOptions" = "Options"
+    "strFontsMenu" = "Fontes..."
+    "strPreferencesMenu" = "Préférences..."
+    "strAboutReader" = "A propos Bible+"
+    "strNext" = "Prochain"
+    "strNew" = "Nouveau"
+    "strClose" = "Fermer"
+    "strPreferences" = "Préférences"
+    "strText" = "Texte"
+    "strBook" = "Livre"
+    "strChapNo" = "Chapitre #"
+
+
+    "strVerseNo" = "Verset #"
+    "strTitle" = "Titre"
+    "strBold" = "Gras:"
+    "strSpace" = "Espace:"
+    "strLine" = "Ligne:"
+    "strWord" = "Mot:"
+    "strVBold" = "Utiliser grosse police virtuelle"
+    "strNoBlank" = "Enlever ligne vide en:"
+    "strNormView" = "Vue fenêtre unique"
+    "strDualView" = "Diviser vue fenêtre"
+    "strSearchText" = "trouver texte:"
+    "strOK" = "Oui"
+    "strCancel" = "Abandon"
+    "strAdd" = "Ajout"
+    "strDelete" = "Effacer..."
+    "strDeleteVerMenu" = "Effacer Bibles..."
+    "strCurrentVerse" = "Emplacement:"
+    "strChapter" = "Chapitre"
+    "strVerse" = "Verset  "
+    "strFrom" = "De:"
+    "strTo" = "A:"
+    "strDualVer" = "Diviser fenêtre"
+    "strNoVer" = "Pas de version de Bible"
+    "strFreeWare" = "GRATICIEL"
+    "strGnuLicense"  = "Sous licence GNU GPL"
+    "strCopyright"  = "Copyright appartenant à"
+    "strCopyrightOwner"  = "Programmeurs participants"
+    "strDelVer" = "Effacer Bibles"
+    "strDelCfm" = "Confirmation effacer"
+    "strDelCfmMsg" = "Êtes vous sûr de vouloir effacer cette bible?\n\n[Vous pouvez réinstaller cette bible plus tard par une HotSync.]"
+    "strLastVer" = "Dernière version Bible"
+    "strLastVerMsg" = "Vous ne pouvez pas effacer \nla dernière Bible!"
+    "strExit" = "Sortir de PalmBible+"
+    "strExitMsg" = "Vous avez fait des modifications nécessitant que PalmBible+ redémarre pour qu’elles soient effectives.\n\nVous ne pouvez pas quitter PalmBible+."
+    "strBookNotFound" = "Livre pas trouvé"
+    "strVersionInfo" = "A propos des Bibles installées"
+    "strVersionInfoMenu" = "A propos des Bibles installées"
+    "strBlankBuffer" = "                                                            "
+END
+

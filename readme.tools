@@ -1,0 +1,173 @@
+This is a more detailed readme file for the tools in this distribution.
+All the software in this package is GPL; you are free to distribute it, but
+you must include the source code. Please see the file LICENSE for more details.
+
+You can download par from
+	http://www.djw.org/product/palm/par/
+
+You can download perl from
+	http://www.perl.com/pub/a/language/info/software.html#binary
+
+You also need cygwin1.dll. You can just install cygwin; there's probably
+an easier way as well.
+	http://www.cygwin.com/
+
+============================== fixrec0 ==============================
+Here's how I'd fix the booknames in asv_eng.pdb. First, I'd make a directory
+(folder) called asv. I'd save the file below as booknames.txt in that folder. 
+Then I'd copy asv_eng.pdb, par.exe, and fixrec0.exe into the folder, and run
+	par x asv_eng.pdb
+	type booknames.txt | fixrec0
+	par c -a 'backup|newer' myASV.pdb ASV bibl PPBL *.pdr
+	del *.pdr
+ 
+If you don't want to hassle with booknames.txt, you can just run
+	fixrec0
+in step 2; it will simply prompt you for each book name.
+
+-------------begin booknames.txt-------------
+Gen
+Ex
+Lev
+Num
+Dtn
+Jos
+Jdg
+Rut
+1Sam
+2Sam
+1Ki
+2Ki
+1Chr
+2Chr
+Ezr
+Neh
+Est
+Job
+Ps
+Prv
+Ecc
+Song
+Isa
+Jer
+Lam
+Eze
+Dan
+Hos
+Joel
+Am
+Obd
+Jon
+Mi
+Nah
+Hab
+Zep
+Hag
+Zec
+Mal
+Mt
+Mk
+Lk
+John
+Act
+Rom
+1Cor
+2Cor
+Gal
+Eph
+Phil
+Col
+1Thess
+2Thess
+1Tim
+2Tim
+Tit
+Phlm
+Heb
+Jam
+1Pet
+2Pet
+1Jo
+2Jo
+3Jo
+Jude
+Rev
+--------------end booknames.txt--------------
+
+============================== tsk2pdr ===============================
+tsk2pdr takes a file that looks something like this:
+--- begin ---
+* 10:1:4
+0:0:10
+12
+18
+250:2:13
+11:7
+* 10:1:5
+0:8:2
+230:19:2
+---- end ----
+This creates a crossref file for Gen 1:4,5. The * 10:1:4 represents the start
+of a list of crossrefs for Gen 1:4, since Gen is book 10. 0:0:10 represents
+Gen 1:10, since a 0 represents the same book/chapter as is being 
+crossreferenced. 12 and 18 represent Gen 1:12,18; they take their book and
+chapter from the previous entry. 250:2:13 represents Ecc 2:13, since 250 is
+Ecclesiastes. The following 11:7 takes the book from the previous entry, so it
+represents Ecc 11:7. * 10:1:5 represents the start of crossrefs for Gen 1:5.
+0:8:2 represents Gen 8:2, and 230:19:2 represents Ps 19:2 (Ps is book 230).
+
+To run tsk.pdr, save the above into a file, say TSKsm.txt. Then run
+	tsk2pdr TSKsm.txt
+	par c -a 'backup' TSKsm.pdb TSKsm xref PBLP *.pdr
+	del *.pdr
+
+Please note that you can only use one xref at a time, and if you have more than
+one installed, Bible+ chooses one (it's not a user pref).
+
+Just another note: sometimes the program will be picky about whether you end
+a line with \r\n (DOS style) or with \n (UNIX style). If you run into this,
+you'll need to strip the \r s from your input. One way to do this, if you have
+emacs installed, is to open the file in emacs (run "emacs TSK.txt"), and type
+	ESC x replace-string ^Q ^M Enter Enter ^X ^S ^X ^C
+where ESC is the escape key, ^Q and is Control-Q, and Enter is the return key.
+There are probably easier/better/other ways.
+
+============================== parsetsk.pl ===============================
+This took an intermediate hand-edited form of the TSK and turned it into
+something that tsk2pdr was happy digesting. Basically it understands that
+abbreviated booknames are references, and a long bookname is a verse for 
+which books are being listed. This is for the most part pretty 
+straightforward, except for the books that have the same short and long
+name. That's why the file needs to be hand-edited.
+
+============================== readlrfont ===============================
+Readlrfont makes a half-size hires OS5 font from a full-size pre-OS4 font.
+
+If you have a raw Palm Fontv1 file (not a .pdb; you want the record 
+inside the pdb), this makes a half-sized Fontv2 file with a bogus lowres
+version (so it won't work on a single-density OS5 device). For example
+	./readlrfont nonfree/cilicia.pft nfnt0000.bin
+converts nonfree/cilicia.pft and puts the resulting font in nfnt0000.bin.
+
+OS5 is pretty picky about the format; if 
+	./readlrfont nonfree/cilicia.pft nfnt0000.bin
+doesn't work, then try
+	./readlrfont nonfree/cilicia.pft nfnt0000.bin x
+
+============================== mklrfont ===============================
+If you have a hires font for Clie HiRes/FontHack, mklrfont makes a dummy
+empty font to use as the lowres version.
+
+For example, I build the cilicia and sirach fonts as follows:
+	./mklrfont.exe nonfree/cilicia.pft build/ciliciaLR.pft
+	./mklrfont.exe nonfree/sirach.pft  build/sirachLR.pft
+	par c build/cilicia.pdb   Cilicia   Font Font build/ciliciaLR.pft nonfree/cilicia.pft
+	par c build/sirach.pdb    Sirach    Font Font build/sirachLR.pft  nonfree/sirach.pft
+
+This makes the lowres version font (0) in the file, and the hires font (1).
+Again, the lowres font is just a "dummy" font; that is, it's completely 
+blank.
+
+============================== fix_sdk.pl ===============================
+Modifies the Sony SDK so it will build with prc-tools. Run this on any
+headers you need to include. Taken from Plucker.

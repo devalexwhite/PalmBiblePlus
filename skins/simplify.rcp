@@ -1,0 +1,44 @@
+/*****************************************************************************
+
+    Bible Reader for Palm
+    Copyright (C) 2001  Poetry H.C. Poon
+    Modifications (C) 2003 Yih-Chun Hu
+    
+    This program is free software; you can redistribute it and/or
+    modify it under the terms of the GNU General Public License
+    as published by the Free Software Foundation; either version 2
+    of the License, or (at your option) any later version.
+    
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+    
+    You should have received a copy of the GNU General Public License
+    along with this program; if not, write to the Free Software
+    Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.
+    
+    You may contact Poetry H.C. Poon at poetry@hongkong.com
+
+*****************************************************************************/
+
+#include "Palmbible_Res.h"
+
+FORM ID frmMain AT (0 0 160 160)
+USABLE
+MENUID mnufrmMain
+BEGIN
+	TITLE "strBibleReader"
+
+/* where these buttons are affect maxTitleWidth in PalmBible.h */
+	
+	BUTTON "" ID btnGoto AT (147 0 13 13) NOFRAME GRAPHICAL BITMAPID imgGoto
+	BUTTON "" ID btnSetVer AT (PREVLEFT-11 0 11 13) NOFRAME GRAPHICAL BITMAPID imgSetVer
+
+	BUTTON "" ID btnToggleDual AT (PREVLEFT-23 0 13 13) NOFRAME GRAPHICAL BITMAPID imgToggleDual
+	BUTTON "" ID btnSwapVer AT (PREVLEFT-11 0 11 13) NOFRAME GRAPHICAL BITMAPID imgSwapVer
+	BUTTON "" ID btnBack AT (65 0 13 13) NOFRAME GRAPHICAL BITMAPID imgBack NONUSABLE
+	BUTTON "" ID btnForward AT (PREVRIGHT 0 13 13) NOFRAME GRAPHICAL BITMAPID imgForward NONUSABLE
+	GADGET ggtView AT (0 16 160 144)
+	LIST "" lstMainVer AT (80 11 80 110) VISIBLEITEMS 10 NONUSABLE
+END

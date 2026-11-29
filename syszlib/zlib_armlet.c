@@ -1,0 +1,265 @@
+/* zlib_armlet.c - functions for Palm OS armlet port
+ * first version by J.Clark (jclark@copera.com) 11/11/02
+ */
+
+#include "PceNativeCall.h"
+#include "endianutils.h"
+#include "zlib.h"
+#include "zlib_armlet.h"
+#include "zutil.h"
+
+
+/* IDs of the various traps we'll want to call from inside the ARMlet */
+#define sysTrapMemPtrNew 0xA013 // from CoreTraps.h
+#define sysTrapMemChunkFree 0xA012
+
+
+/* Structure of data needed to call Palm OS functions through PACE */
+typedef struct pace_info_s
+{
+  void * emulStateP;
+  Call68KFuncType * call68KFuncP;
+
+} pace_info;
+
+
+/* Function prototypes */
+void setr10(void*);
+void copy_zstream_to_armlet (z_streamp _s1, z_streamp s2);
+void copy_zstream_to_68k (z_streamp s2, z_streamp _s1);
+
+
+/* Prototype for the dispatch function. Different for x86 vs. ARM */
+#ifdef WINDLL
+/* x86 version */
+__declspec(dllexport) unsigned long zlib_armlet_dispatch (
+  const void *emulStateP, void *userData68KP, Call68KFuncType *call68KFuncP);
+#else
+/* ARM version */
+unsigned long zlib_armlet_dispatch (const void *emulStateP, 
+  void *userData68KP, Call68KFuncType *call68KFuncP);
+#endif
+
+
+/* ===========================================================================
+ * Extract parameters and call the various ZLib functions
+ */
+unsigned long zlib_armlet_dispatch (const void *emulStateP, 
+  void *userData68KP, Call68KFuncType *call68KFuncP)
+{
+  long * gotP = 0;
+  z_streamp s_68k;
+  z_stream s_arm;
+  int flush;
+  zlib_armlet_params * params = (zlib_armlet_params *)userData68KP;
+  unsigned long function = ReadUnaligned32(&(params->function));
+  unsigned long rval = 0;
+  long level;
+  long method;
+  long windowBits;
+  long memLevel;
+  long strategy;
+  char * version;
+  pace_info pi;
+
+#ifndef WINDLL
+  /* Byte-swap and set the got pointer */
+  gotP = (long *) ByteSwap32(params->gotP);
+  setr10((void *) gotP);
+#endif
+
+  /* Make a local ARM-aligned copy of the zstream structure */
+  s_68k = (z_streamp)ReadUnaligned32(&(params->strm));
+  copy_zstream_to_armlet (s_68k, &s_arm);
+
+  /* Store data needed to call Palm OS functions */
+  pi.emulStateP = (void *)emulStateP;
+  pi.call68KFuncP = call68KFuncP;
+  
+  s_arm.zalloc = zcalloc;
+  s_arm.zfree = zcfree;
+  s_arm.opaque = (voidpf)&pi;
+
+  /* Setup params and call the various ZLib functions */
+  switch (function)
+  {
+  case ZLAF_DEFLATEINIT2:
+    level = ReadUnaligned32(&(params->level));
+    method = ReadUnaligned32(&(params->method));
+    windowBits = ReadUnaligned32(&(params->windowBits));
+    memLevel = ReadUnaligned32(&(params->memLevel));
+    strategy = ReadUnaligned32(&(params->strategy));
+    version = (char *)ReadUnaligned32(&(params->version));
+    rval = deflateInit2_(0, &s_arm, level, method, windowBits, memLevel, 
+			 strategy, version, sizeof(z_stream));
+    break;
+
+  case ZLAF_DEFLATE:
+    flush = ReadUnaligned32(&(params->flush));
+    rval = deflate (0, &s_arm, flush);
+    break;
+
+  case ZLAF_DEFLATEEND:
+    rval = deflateEnd (0, &s_arm);
+    break;
+
+  case ZLAF_INFLATEINIT2:
+    windowBits = ReadUnaligned32(&(params->windowBits));
+    version = (char *)ReadUnaligned32(&(params->version));
+    rval = inflateInit2_(0, &s_arm, windowBits, version, sizeof(z_stream));
+    break;
+
+  case ZLAF_INFLATE:
+    flush = ReadUnaligned32(&(params->flush));
+    rval = inflate (0, &s_arm, flush);
+    break;
+    
+  case ZLAF_INFLATEEND:
+    rval = inflateEnd (0, &s_arm);
+    break;
+  }
+
+  copy_zstream_to_68k (&s_arm, s_68k);
+
+  return rval;
+}
+
+
+/* ===========================================================================
+ * Call MemPtrNew to allocate some memory.
+ */
+voidpf zcalloc (opaque, items, size)
+    voidpf opaque;
+    unsigned items;
+    unsigned size;
+{
+  unsigned long sizeLE, sizeBE;
+  pace_info * pi = (pace_info *)opaque;
+  
+  if (opaque) items += size - size; /* make compiler happy */
+
+  sizeLE = items * size;
+  sizeBE = ByteSwap32(sizeLE);
+
+  return ((voidpf)((pi->call68KFuncP)(
+				    pi->emulStateP,
+				    PceNativeTrapNo(sysTrapMemPtrNew),
+				    &sizeBE,
+				    4 | kPceNativeWantA0)));
+}
+
+
+/* ===========================================================================
+ * Call MemPtrFree to free some memory.
+ */
+void  zcfree (opaque, ptr)
+    voidpf opaque;
+    voidpf ptr;
+{
+  unsigned long ptrBE;
+  pace_info * pi = (pace_info *)opaque;
+  
+  ptrBE = ByteSwap32(ptr);
+  (pi->call68KFuncP)(pi->emulStateP, PceNativeTrapNo(sysTrapMemChunkFree), 
+		     &ptrBE, 4);
+  if (opaque) return; /* make compiler happy */
+}
+
+
+#define ReadUnaligned16(addr)  \
+( ((((unsigned char *)(addr))[0]) << 8) | \
+  ((((unsigned char *)(addr))[1])) )
+
+#define WriteUnaligned16(addr, value) \
+( ((unsigned char *)(addr))[0] = (unsigned char)((unsigned long)(value) >> 8),\
+  ((unsigned char *)(addr))[1] = (unsigned char)((unsigned long)(value)) )
+
+
+/* Offsets of the various members of the zstream structure, as generated by
+ * whoever compiled the 68K SysZLib.PRC code (ie m68k-palmos-gcc)
+ */
+#define ZSTREAM_SIZE 50
+#define OFS_NEXT_IN   0
+#define OFS_AVAIL_IN  4
+#define OFS_TOTAL_IN  6
+#define OFS_NEXT_OUT  10
+#define OFS_AVAIL_OUT 14
+#define OFS_TOTAL_OUT 16
+#define OFS_MSG       20
+#define OFS_STATE     24
+#define OFS_ZALLOC    28
+#define OFS_ZFREE     32
+#define OFS_OPAQUE    36
+#define OFS_DATA_TYPE 40
+#define OFS_ADLER     42
+#define OFS_RESERVED  46
+
+
+/* ===========================================================================
+ * Copy a 68K zstream structure into an ARM-aligned one.
+ */
+void copy_zstream_to_armlet (z_streamp _s1, z_streamp s2)
+{
+  unsigned char * s1 = (unsigned char *)_s1;
+  s2->next_in =  (Bytef *)ReadUnaligned32(s1+OFS_NEXT_IN);
+  s2->avail_in =          ReadUnaligned16(s1+OFS_AVAIL_IN);
+  s2->total_in =          ReadUnaligned32(s1+OFS_TOTAL_IN);
+  s2->next_out = (Bytef *)ReadUnaligned32(s1+OFS_NEXT_OUT);
+  s2->avail_out =         ReadUnaligned16(s1+OFS_AVAIL_OUT);
+  s2->total_out =         ReadUnaligned32(s1+OFS_TOTAL_OUT);
+  s2->msg =       (char *)ReadUnaligned32(s1+OFS_MSG);
+  s2->state = (struct internal_state FAR *)ReadUnaligned32(s1+OFS_STATE);
+  s2->zalloc = (alloc_func)ReadUnaligned32(s1+OFS_ZALLOC);
+  s2->zfree =  (free_func)ReadUnaligned32(s1+OFS_ZFREE);
+  s2->opaque =    (voidpf)ReadUnaligned32(s1+OFS_OPAQUE);
+  s2->data_type =         ReadUnaligned16(s1+OFS_DATA_TYPE);
+  s2->adler =             ReadUnaligned32(s1+OFS_ADLER);
+  s2->reserved =          ReadUnaligned32(s1+OFS_RESERVED);
+}
+
+
+/* ===========================================================================
+ * Copy an ARM zstream structure back into 68K
+ */
+void copy_zstream_to_68k (z_streamp s2, z_streamp _s1)
+{  
+  unsigned char * s1 = (unsigned char *)_s1;
+  WriteUnaligned32(s1+OFS_NEXT_IN, s2->next_in);
+  WriteUnaligned16(s1+OFS_AVAIL_IN, s2->avail_in);
+  WriteUnaligned32(s1+OFS_TOTAL_IN, s2->total_in);
+  WriteUnaligned32(s1+OFS_NEXT_OUT, s2->next_out);
+  WriteUnaligned16(s1+OFS_AVAIL_OUT, s2->avail_out);
+  WriteUnaligned32(s1+OFS_TOTAL_OUT, s2->total_out);
+  WriteUnaligned32(s1+OFS_MSG, s2->msg);
+  WriteUnaligned32(s1+OFS_STATE, s2->state);
+  WriteUnaligned32(s1+OFS_ZALLOC, s2->zalloc);
+  WriteUnaligned32(s1+OFS_ZFREE, s2->zfree);
+  WriteUnaligned32(s1+OFS_OPAQUE, s2->opaque);
+  WriteUnaligned16(s1+OFS_DATA_TYPE, s2->data_type);
+  WriteUnaligned32(s1+OFS_ADLER, s2->adler);
+  WriteUnaligned32(s1+OFS_RESERVED, s2->reserved);  
+}
+
+
+/* ===========================================================================
+ * Main function for x86 DLL
+ */
+#ifdef WINDLL
+int __cdecl DllMain( void * hModule,
+		     unsigned long ul_reason_for_call,
+		     unsigned long lpReserved)
+{
+  return 1;
+}
+#endif
+
+
+/* ===========================================================================
+ * Function to set the r10 register to the GOT
+ */
+#ifndef WINDLL
+void setr10(void* gotP)
+{
+  asm ("mov r10, r0");
+}
+#endif

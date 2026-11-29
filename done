@@ -1,0 +1,10 @@
+frmMain.c
+frmVersionInfo.c
+frmSkinChooser.c
+frmAbout.c
+frmBookmark.c
+frmAddBookmark.c
+frmSearchResult.c //buggy
+frmSearch.c       //display imperfect
+frmDeleteVer.c
+

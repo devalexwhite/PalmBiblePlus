@@ -1,0 +1,5 @@
+You can use ucc2greekkeys (in the Public Domain) to convert Unicode Greek (UTF-
+16LE) that uses pre- composed Unicode characters to GreekKeys encoding for
+PalmBible+ and other uses.
+
+

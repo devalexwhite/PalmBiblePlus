@@ -1,0 +1,18 @@
+#!/bin/sh
+make
+mv prc/*.prc ..
+cp readme.txt ..
+cd ..
+zip -9f PalmBiblePlus
+echo Copying...
+NEWNAME=`perl unstable/copy_to_version.pl unstable/PalmBible.rcp PalmBiblePlus.zip`
+echo Connecting to ftp server.
+ftp -n upload.sf.net << END_FTP
+quote USER anonymous
+quote PASS ap85@georgetown.edu
+cd incoming
+bin
+put $NEWNAME
+quit
+END_FTP
+

@@ -1,0 +1,527 @@
+/*
+    $Id: gb.txt,v 1.21 2008/12/27 01:09:42 rramirez Exp $
+
+    Contributor =
+    Email =
+
+    Language = ""
+    Encoding = ""
+*/
+
+TRANSLATION "GB"
+BEGIN
+
+    /* NOTE: Keep the version numbers at 0.99 and they'll be auto-replaced */
+
+    "strVersion" = "0.99"
+
+    /* splash screen will change with each version */
+    "strStartup" =
+        "Bible+ 0.99\n你要尽心、尽性、尽力\n爱耶和华你的上帝。[申 6:5]\n"\
+	"要爱人如己。[利 19:18]\n\n"\
+	"http://palmbibleplus.sourceforge.net/\n"\
+	"Bible+ 已注册为 GNU GPL 的免费软体。"
+
+
+    /* New entries for 3.1.x */
+
+    "strLang" = "gb"
+    "strKeyboard" = "Teclado"
+    "strCmdUndo" = "Z"
+    "strCmdCut" = "X"
+    "strCmdCopy" = "C"
+    "strCmdPaste" = "V"
+    "strCmdSelectAll" = "E"
+    "strCmdKeyBoard" = "T"
+    "strSplitHorizontally" = "双版本并列视窗"
+    "strRotate"     = "旋转屏幕："
+    "strRotateNone" = "不旋转"
+    "strRotateCW"   = "顺时针"
+    "strRotateCCW"  = "逆时针"
+
+    "strRatio"      = "双版本视窗比例："
+
+    "strMinimizeAfterNum" = "减少节数后的空位"
+    "strPrefsFonts" = "字型颜色"
+    "strPrefsLayout" = "版面编排"
+    "strPrefsNavigation" = "浏览设定"
+    "strPrefsDisplay" = "显示喜好"
+    "strPrefsPerformance" = "效率设定"
+    "strPrefsInterface" = "用户介面"
+
+    /* I couldn't get the shift-right-of-title code to work
+       properly on the prefs form (help icon would start out hidden until clicked) so,
+       have to do it here instead with a string with leading spaces*/
+    "str------Preferences" = "      喜好设定"
+    "strSplitWindowLine" = "非现行视窗的分隔线"
+    "strSplitWindowLineSelected" = "现行视窗的分隔线"
+    "strEnableXrefs" = "使用交互参照"
+    "strAlphabetically" = "内码序"
+    "strCanonically" = "书卷序"
+
+    "strKeyboardMenu" = "操控设定..."
+
+    "NONE"              = "没有"
+    "FULL_PAGE_UP"      = "向上卷动"
+    "FULL_PAGE_DOWN"    = "向下卷动"
+    "PREVIOUS_CHAPTER"  = "上一章"
+    "NEXT_CHAPTER"      = "下一章"
+    "PREVIOUS_VERSE"    = "上一节"
+    "NEXT_VERSE"        = "下一节"
+    "GO_BACK"              = "上一页"
+    "GO_FORWARD"           = "下一页"
+    "DELETE_VERSION_FORM"    = "删除圣经"
+    "SHOW_BOOK_FORM"       = "跳选书卷"
+    "SHOW_GOTO_FORM"       = "选取章节"
+    "SHOW_BOOKMARKS_FORM"  = "检视书签"
+    "ADD_BOOKMARK"         = "新增书签"
+    "SHOW_PERSONAL_NOTE_FORM" = "编写个人笔记"
+    "SHOW_FIND_FORM"          = "搜寻"
+    "TOGGLE_FOOTNOTES"        = "注脚开关"
+    "SPLIT_UNSPLIT_WINDOW"    = "双版本显示开关"
+    "SWAP_SPLIT_WINDOWS"      = "双版本视窗对换"
+    "COPY_SCREEN"             = "复制屏幕"
+    "COPY_VERSE"              = "复制经节"
+    "SHOW_PREFERENCES_FORM"   = "喜好设定"
+    "SHOW_CONTROLS_FORM"      = "操控设定"
+    "SHOW_SNAPSHOT_NAVIGATE_POPUP"    = "浏览快照"
+    "SHOW_SELECT_BIBLE_POPUP"         = "选择圣经"
+    "SHOW_SKINS_FORM"                 = "外观设换"
+    "SHOW_ABOUT_BIBLES_FORM"          = "圣经版本资料"
+    "COMMAND_STROKE"                  = "显示指令列"
+    "MENU"                            = "显示选单"
+    "BRIGHTNESS_ADJUST"               = "亮度调整"
+    "TOGGLE_BACKLIGHT"                = "背光开关"
+    "CONTRAST_ADJUST"                 = "光暗对比调整"
+    "NEXT_SEARCH_RESULT"              = "下一笔搜寻结果"
+    "PREVIOUS_SEARCH_RESULT"          = "上一笔搜寻结果"
+    "CROSSREFERENCE"                  = "交互参照"
+    "VERSE_SEPARATOR"                 = "章节分隔符号"
+    "COPY_VERSE_REFERENCE"            = "复制章节编号"
+    "TOGGLE_SONY_STATUS_BAR"          = "Sony/PalmOne工作列开关"
+    "ROTATE_CW"                       = "顺时针旋转屏幕"
+    "ROTATE_CCW"                      = "逆时针旋转屏幕"
+    "SWAP_SPLIT_TYPE"                 = "转换双版本显示方式"
+    "WINDOW_DECREASE"                 = "缩小第一个视窗"
+    "WINDOW_INCREASE"                 = "增大第一个视窗"
+    "CHANGE_ACTIVE"                   = "另选现行视窗"
+
+"$$KEYBOARD: SET KEYBOARD / GRAFFITI"        =   "操控设定"
+"$$KEYBOARD: KEYBOARD OR GRAFFITI"         =   "自定捷径"
+"$$KEYBOARD: SPECIAL KEYS"          =   "键钮设置"
+"$$KEYBOARD: OK"                    =   "确定"
+"$$KEYBOARD: CANCEL"                =   "取消"
+"$$KEYBOARD: DEFAULT"               =   "预设"
+"$$KEYBOARD: CLEAR"                 =   "清除"
+"$$KEYBOARD: INTERFERENCE MSG1"     =   "部份操控未能配合某些笔触手势"
+"$$KEYBOARD: INTERFERENCE MSG2"     =   "或第二代英文手写(Graffiti 2)"
+"$$KEYBOARD: HELP"                  =
+	"．你可利用按键、小旋风(Sony 的 Jog-Dial)或五向导航钮"\
+	"(Palm 的 Five-Way Navigator)来操控本电子圣经。亦可以"\
+	"用英文手写(Graffiti)或以键盘输入的字符作捷径启动多项功能。"\
+	"\n\n"\
+	"．设定捷径，请先在“自定捷径”的输入栏中以英文手写或"\
+	"键盘输入任意一个英文字符，例如‘a’或‘$’等。"\
+	"然后从旁边的下拉式选单中选择相应的功能。"\
+    	"\n\n"\
+	"．要把键、钮与 Bible+ 的功能挂钩，请在“键钮设置”中的"\
+	"第一个下拉式选单中先选定一控键，例如“输入”、"\
+	"“小旋风 上”或“导航钮 右”等键。然后从旁边的第二个"\
+	"下拉式选单中选择其相应的功能。"\
+	"\n\n"\
+	"．有一些捷径会不能生效，因有机会被另一些笔触手势所取代。"\
+	"\n\n"\
+	"．因未能与部份第二代英文手写输入(Graffiti 2)的字符配合，"\
+	"如使用第二代英文手写输入时请不要选用多笔触的字符作捷径。"\
+	"捷径使用了多笔触的第二代英文手写字符时会导致预测不到的后果。"
+"$$KEY: RETURN"                     =   "输入"
+"$$KEY: TAB"                        =   "标号"
+"$$KEY: UP"                         =   "上"
+"$$KEY: DOWN"                       =   "下"
+"$$KEY: LEFT"                       =   "左"
+"$$KEY: RIGHT"                      =   "右"
+"$$KEY: BACKSPACE"                  =   "退格"
+"$$KEY: PAGE UP"                    =   "上一页"
+"$$KEY: PAGE DOWN"                  =   "下一页"
+"$$KEY: HARD1"                      =   "行事历"
+"$$KEY: HARD2"                      =   "地址薄"
+"$$KEY: HARD3"                      =   "待办事项"
+"$$KEY: HARD4"                      =   "记事薄"
+"FAKE_KEY_NAV_UP"                   =   "导航钮 上"
+"FAKE_KEY_NAV_DOWN"                 =   "导航钮 下"
+"FAKE_KEY_NAV_LEFT"                 =   "导航钮 左"
+"FAKE_KEY_NAV_RIGHT"                =   "导航钮 右"
+"FAKE_KEY_NAV_PRESS"                =   "导航钮 按"
+"vchrJogUp"                         =   "小旋风 上"
+"vchrJogDown"                       =   "小旋风 下"
+"vchrJogPush"                       =   "小旋风 按"
+"vchrJogPushedUp"                   =   "小旋风 按上"
+"vchrJogPushedDown"                 =   "小旋风 按下"
+"vchrJogBack"                       =   "小旋风 退回"
+"FAKE_KEY_GESTURE_LEFT"             =   "笔触 左"
+"FAKE_KEY_GESTURE_RIGHT"            =   "笔触 右"
+"FAKE_KEY_GESTURE_DIAGONAL_LEFT"    =   "笔触 ↙"
+"FAKE_KEY_GESTURE_DIAGONAL_RIGHT"   =   "笔触 ↘"
+"FAKE_KEY_DIVIDER_TAP"              =   "分隔点击"
+"FAKE_KEY_BTN_SWAPVER"              =   "第一个图标"
+"FAKE_KEY_BTN_SETVER"               =   "第二个图标"
+"FAKE_KEY_BTN_GOTO"                 =   "第三个图标"
+"FAKE_KEY_BTN_SEARCH"               =   "第四个图标"
+"FAKE_KEY_BTN_BOOKMARK"             =   "第五个图标"
+"FAKE_KEY_BTN_SNAPSHOT"             =   "第六个图标"
+"FAKE_KEY_BTN_TOGGLE_DUAL"          =   "第七个图标"
+
+    "strNewBookmark" = "新增"
+
+    "strFastGotoFormHelp" =
+	"．点击希望跳往的章节数字。在最顶的标题中会显示目前"\
+	"已选取的书卷名称或及其章数。\n\n"\
+	"．如选择了错误的章数，请点击“上一页”按钮以返回"\
+	"章数选择表。\n\n"\
+	"．如章数或节数太多而不能尽在一个版面上显示时，请"\
+	"点击“下一页”按钮到下一版面继续选取。"
+
+    "strVerseIncrement"  = "启动节数加减捷径"	//Josh Little, 03-29-2004: added to make new verse increment/decrement feature optional
+
+    "strSearchFormHelp" =
+	"．在“从”（左边书卷列）及“到”（右边书卷列）来设定需要搜寻的范围。\n\n．在此表格的右下角可找到一下拉式选单，用以选取“大小阶视为不同”、“大小阶视为相同”、“视为希腊文字母”或“视为希伯来文字母”等不同型式的搜寻。如搜寻中文或以多位元为内码的文字时，选“大小阶视为不同”比较恰当。\n\n．可以利用“快照图标”把目前的搜寻条件储存起作将来使用。而其中一个内置了的快照搜寻范围为整卷目前正在观看的书卷。\n\n"\
+	"．以“词汇”搜寻来寻找一句片语，可以包涵空白格。也适用于搜寻中文字或非以空白格作分格符号的文字。\n\n．搜寻中文，请设定为“大小阶视为不同”及“词汇”搜寻。以“单字”搜寻来寻找一个或多个文字，只适用于以空白格作字词分隔的语言。不适用于搜寻中文。"
+
+    /* New from Robert O'Connor */
+    "strNotesMenu" = "前往个人笔记…"
+    "strSplitUnsplitWindow" = "双版本显示开关"
+    "strSwapSplitWindows" = "双版本视窗对换"
+    "strNewSearch" = "重新搜寻"
+    "strFontStyle" = "字型与颜色："
+    "strView" = "检视"
+    "strAddEditBookmark" = "新增／编辑书签"
+    "strAddBookmarkMenu" = "新增书签…"
+    "strSearchResultFormHelp" =
+	"．搜寻的报告表每页显示十个搜寻结果。点击“继续搜寻”"\
+	"便会清除现时的结果，并继续搜寻另外十个结果。\n\n"\
+	"．点击其中一个结果便会立刻跳往该章节。\n\n"\
+	"．点击“重新搜寻”便会返回搜寻的对话闸，用户可重新订定搜寻条件。\n\n"\
+	"．点击“关闭”便会返回阅读画面。"
+
+    "strAddBookmarkFormHelp" =
+	"．“目前位置”所显示的章节是将会被加入到书签的章节："\
+	"即是位于阅读版面最顶的章节。\n\n"\
+	"．点击“类别”把你的书签分类。如果是新增的书签，初步提议的"\
+	"类别便是目前在书签版面所示的。\n\n"\
+	"．点击“笔记”便可输入书签的注释。"
+
+    "strBookmarkFormHelp" =
+	"．点击“新增”按钮，把在阅读版面最顶行的章节加入书签。\n\n"\
+	"．要把书签记录分类，先在书签表中选取该项书签记录，"\
+	"然后点击“细节”按钮来选定该书签的类别及输入注释。\n\n"\
+	"．要阅读定了书签的章节，请先选择该书签记录，"\
+	"然后点击“前往”按钮来进入阅读版面阅读。"\
+	"而另一方法是双击该书签记录，亦可直接前往该章节。\n\n"\
+	"．你可以利用右上角的下拉式选单跟据类别来检视各书签记录。"
+
+    "strGotoFormHelp" =
+	"．请以屏幕最顶的下拉式选单来选取所需的圣经。\n\n"\
+	"．当选用了“双版本显示”时，第二个的下拉式选单"\
+	"便会在屏幕顶出现，让用户可以选择检视另一个圣经版本。"
+
+    "strGotoYCHFormHelp" =
+	"．从这表格上点击相应的书卷名称便可前往该书卷。\n\n"\
+	"．另外，如书卷的简称是以英文字母或数字来表达的话，"\
+	"你便可以直接以英文手写输入来筛选所需的书卷。\n\n"\
+	"．以屏幕最顶的下拉式选单来选取所需的圣经。\n\n"\
+	"．如选用了“双版本显示”时，第二个的下拉式选单"\
+	"便会在屏顶出现，这时用户便可以选择检视另一个圣经版本。"
+
+    "strSelectColorFormHelp" = "．点击方格来选取喜爱的颜色。"
+
+    "strDeleteVerFormHelp" =
+	"．要删除圣经，请点击已列出的版本作选取。"\
+	"然后点击“删除”按钮。\n\n"\
+	"．注意∶剩下只有一个的圣经版本时是不准删除。"
+
+    "strVersionInfoFormHelp" =
+	"．这里提供各已载入的圣经的资料，例如其版权、"\
+	"译本来源、翻译功劳、或作者资料等。"
+
+    "strMemoEditFormHelp" =
+	"．点击“汇出”按钮可把目前的笔记汇出到“备忘录”中。"
+
+    "strAnnoteEditFormHelp" =
+	"．输入了个人的书签注译后，点击“确定”按钮来储存所有更改。\n\n"\
+	"．当关闭这表格时，便可会返回主阅读版面，或会到书签选取列中。"
+
+    "strSkinChooserFormHelp" =
+	"．上层列出所有现时启动了的外观及附加功能。\n\n"\
+	"．要停止使用任何一个外观或附加功能，先从上层选取该"\
+	"外观或附加功能，然后按“暂停使用”钮。\n\n"\
+	"．下层列出所有现时未被启动的项目。\n\n"\
+	"．要启用任意一个项目，请先从下层选取该项目，"\
+	"然后点击“使用”钮。如选取项目后点击了“删除”钮，"\
+	"该项外观或附加功能便会完全从这手机中除掉。"
+
+    "strPrefsFontsHelp" =
+	"．可以跟据书卷、标题、章数、节数、经文等项目来"\
+	"设定字型样式。每一项可以选择是否以粗体显示。如在彩色的"\
+	"机款中时更可选择其文字颜色。\n\n"\
+	"．“提示”一栏是用来选择定了书纤的经文之背景颜色。\n\n"\
+	"．“双版本分隔线”用以选定双版本显示时的两个视窗"\
+	"之间的分隔线的颜色。\n\n"\
+	"．“模拟粗体”会以程式模拟的方法强行粗化字体。"\
+	"由其适用于没有粗体字型的机款。"\
+	"但不适用于大部份中文系统。\n\n"\
+	"．“字型大小”用来选择在主阅读版面中的字体大小。"\
+	"有些选项会需要相应的外观或附加功能配合，"\
+	"例如“细”字字体。"
+
+    "strPrefsLayoutHelp" =
+	"．“行距”用来设定行与行之间的距离。\n\n"\
+	"．“字距”用来设定字与字之间的距离。\n\n"\
+	"．如用了“以相同阔度来显示节数”后，"\
+	"便会预留相同阔度作节数表示，并以相同阔度把经节缩排。\n\n"\
+	"．在“以下情况不隔行”中设定那些时候可多检视几行文字。\n\n"\
+	"．在“注脚标记”中选择以那一个符号标记着注脚的存在。"\
+	"要检视或隐藏注脚，可从主阅读版面的选单中选“检视”，"\
+	"然后选“注脚开关”来开启或关闭注脚。\n\n"\
+	"．在中文系统中请以“*”作注脚标记，因“。”符号会与一些"\
+	"中文内码出现冲突。"
+
+    "strPrefsNavigationHelp" =
+	"．“书卷次序”是用来选定在跳选书卷表中以“内码序”或以"\
+	"“书卷序”来排列书卷的名称。\n\n"\
+	"．如选了“选取书卷后选择章节”，在选择了书卷后便会"\
+	"弹出章节选取表来让用户选取期望阅读的章节。\n\n"\
+	"．如选了“旧式章节选取表”，便会以滑竿方式来选取章节。\n\n"\
+	"．如选择了“储存浏览历史”便会记存之前开启 Bible+ 时"\
+	"的浏览历史\n\n"\
+	"．如选取了“使用交互参照”，便会容许在节数以双击来"\
+	"弹出与该节数有关之章节项目。再点击项目便可阅读相应"\
+	"的经文。这项功能需要先装有一个交互参照数据库才能生效。"\
+	"例如可在 Bible+ 网页下载到的 Treasury of Scripture Knowledge "\
+	"(TSP)交互参照数据库。"
+
+    "strPrefsDisplayHelp" =
+	"．选用了“交替显示标题与章节”后，当点击阅读视窗时，"\
+	"标题会显示目前的书卷及章节资料。当点击工具例时，"\
+	"标题则显示本程式的名称。\n\n"\
+	"．如选了“在标题中显示圣经版本”，目前使用中的版本"\
+	"名称会在标题中显示。如采用了双版本模式，标题中便会"\
+	"倚序显示各版本名称并以“/”分隔。\n\n"\
+	"．“高解标题”以高解像度的字体作标题显示。\n\n"\
+	"．“平滑卷动”会以动画效果来卷动文本。\n\n"\
+	"．选了“卷动整页”后，当以机身键来作卷动时，"\
+	"会一整页的卷动，而不会留下最后一行于顶页。\n\n"\
+	"．“醒目引号空格”在引号的或前或后加入适当的空白格"\
+	"使引号内的文字更为特出。\n\n"\
+	"．“并列视窗”使双版本视窗以并排的形式显示，"\
+	"不是以预定的上下层方式。\n\n"\
+	"．“双版本视窗比例：”用以设定双版本显示时的视窗比例。\n\n"\
+	"．“旋转屏幕”用来定是否把屏幕旋转90度或设定其旋转方向。"\
+	"“不旋转”不把屏幕作任何方向旋转。"\
+	"“顺时针”把屏幕以顺时针方向旋转90度。"\
+	"“逆时针”把屏幕以逆时针方向旋转90度。"
+
+    "strPrefsPerformanceHelp" =
+	"．“快速搜寻”启动 ARM 独有的快速搜寻程序。\n\n"\
+	"．“不断重刷屏幕”令系统不断把屏幕重新绘画。"\
+	"有很多错误未能妥善处理，例如在重刷时会把工具列"\
+	"也一起刷掉等等情况。\n\n"\
+	"．“不使用 FontHack 字型”给没有使用 FontHack 的用户"\
+	"提升效能的机会。FontHack 只适用于 Palm OS 5 以前的机种。"
+
+    "strPrefsInterfaceHelp" =
+	"．如选用了“双击以 Plucker 作查阅”后，当双击一字词时便可以"\
+	"利用Plucker的介面来翻查外设的字典。"\
+	"但在中文圣经里或非以空格作分隔符号的文字体系中使用这项功能时，"\
+	"会出现界定字词的困难。\n\n"\
+	"．如选用了“视作希腊字母来查阅 Plucker”时，所有字母会先被"\
+	"转换成希腊字母后，才以Plucker的介面来翻查。"
+
+    "strSplitWindowLine" = "双版本分隔线"
+    "strEnableXrefs" = "启动交互参照"
+    "strCategory" = "类别："
+    "strDetails" = "细节"
+    "strNote" = "笔记"
+    "strGo" = "前往"
+    "strSelectItem" = "选取项目"
+    "strSelectItemMsg" =
+	"请先选取一项记录才应用这指令。要选取记录，点击该笔项目。"
+
+    /* 2.48 */
+    "strSearchPhrase" = "词汇"
+    "strSearchTerms"  = "单字"
+    "strSmartQuote"  = "醒目引号空格"
+    "strOldGoto"     = "旧式章节选取表"
+    "strLookupInPPI" = "双击以 Plucker 作查阅 "
+    "strXlitPPI"     = "视作希腊字母来查阅 Plucker"
+    "strGotoMenu"    = "前往章节…"
+    "strJumpMenu"    = "跳选书卷…"
+
+    /* 2.46 */
+    "strHiddenFootnotes" = "注脚标记"
+    "strNoFoot" = "无"
+    "strAltFoot" = "*"
+    "strStdFoot" = "。"
+
+    /* 2.45 */
+    "strNoFontHack" = "不使用 FontHack 字型"
+    "strSaveHistory" = "储存浏览历史（除错未毕）"
+    "strCtnRedraw" = "不断重刷屏幕（除错未毕）"
+    "strNoVerMsg" =
+	"．请把任何一个圣经版本同步安装后再试一次。\n"\
+	"．尝试阅读 readme.txt 或\n"\
+	"　http://palmbibleplus.\n"\
+	"　sourcefore.net/bibles.html"\
+	"，可以帮到你的。"
+    "strUI" = "用户介面" /* User Interface */
+    "strFontSize" = "字型大小："
+    "strLarge" = "大"
+    "strNormal" = "一般"
+    "strTiny" = "细"
+
+    /* 2.39 */
+    "strHiresTitle" = "高解标题"
+
+    /* 2.31 */
+    "strSkinChooser" = "外观设换"
+    "strSkinChooserMenu" = "外观设换..."
+    "strEnabled" = "使用中"
+    "strEnable" = "使用"
+    "strDisable" = "暂停使用"
+    "strDisabled" = "没有使用"
+    "strBusyTitle" = "在标题中显示圣经版本"
+    "strAnnote" = "注解"
+
+    /* 2.3 */
+    "strNoVerMsg" =
+	"请把圣经版本同步安装\n"\
+	"后再试一次。尝试阅读\n"\
+	"readme.txt，或许会帮\n"\
+	"到你的。"
+    "strDisabledSkins" = "没有使用的外观:"
+    "strEnabledSkins" = "使用中的外观:"
+    "strDisableXref" = "不使用交互参照"
+    "strEnableHiRes" = "使用320x480高解"
+
+    "strMisc2" = "杂项 (2)"
+    "strNoFootnotes" = "不显示注脚标记"
+    "strLargeFont" = "大字型模式"
+    "strEqualVsNumWd" = "以相同阔度来显示节数"
+
+    /* 2.2 */
+    "strViewer" = "阅读器"
+    "strAltFootnotes" = "把注脚标记改为 *"
+    "strMisc" = "杂项"
+    "strGotoAfterJump" = "选取书卷后选择章节"
+    "strEntireScreen" =  "卷动整页"
+    "strSwitchTitle" =   "交替显示标题与章节"
+    "strSortBooknames" = "书卷次序"
+    "strContinueSearch" = "继续搜寻"
+    "strSpaceTab"       = "空间"
+    "strCaseSensitive" = "大小阶视为不同"
+    "strCaseInsensitive" = "大小阶视为相同"
+    "strGreekTranslit" =  "视为希腊文字母"
+    "strHebrewTranslit" = "视为希伯来文字母"
+
+    /* 2.1 */
+    "strSelectAll" = "全选"
+    "strOutOfMemory" = "记忆体不足"
+    "strOutOfMemoryX" = "记忆体不足 (^1)"
+    "strCannotReadBible" = "不能合法地阅读该圣经 17USC1201"
+    "strReset" = "重置"
+
+    /* 1.0-2.01 */
+    "strHighlight" = "提示"
+    "strHardKeys" = "可用机身键"
+    "strSmoothScroll" = "平滑卷动"
+    "strFastSearch" = "快速搜寻"
+    "strToggleFootnotes" = "注脚开关"
+    "strJump" = "跳选"
+    "strJumpMenu" = "跳选书卷…"
+    "strUnfiled" = "未分类"
+    "strExport" = "汇出"
+    "strImport" = "汇入"
+    "strCopy" = "复制"
+    "strCut" = "剪下"
+    "strPaste" = "贴上"
+    "strNotes" = "笔记"
+    "strUndo" = "复原"
+    "strCopyAnnotation" = "复制注解"
+    "strPasteAnnotation" = "贴上注解"
+    "strSnapshots" = "快照"
+    "strCurrentBook" = "目前书卷"
+    "strTakeSnapshot" = "记录快照"
+    "strDeleteSnapshot" = "删除快照"
+    "strSnapshotName" = "快照名称"
+    "strSnapshotNameMsg" = "请为快照提名："
+    "strExportBookmarks" = "汇出书签"
+    "strImportBookmarks" = "汇入书签"
+
+    "strBibleReader" = "Bible+"
+    "strEdit" = "编辑"
+    "strSearch" = "搜寻"
+    "strSearching" = "搜寻中 ...."
+    "strSearchResult" = "搜寻结果"
+    "strNavigate" = "前往"
+    "strForward" = "下一页"
+    "strBack" = "上一页"
+    "strGoto" = "前往"
+    "strBookmark" = "书签"
+    "strSearchMenu" = "搜寻…"
+    "strCopyScreen" = "复制版面"
+    "strCopyVerse" = "复制经文"
+    "strGotoMenu" = "前往…"
+    "strBookmarkMenu" = "书签…"
+    "strOptions" = "选项"
+    "strFontsMenu" = "字型…"
+    "strPreferencesMenu" = "个人喜好设定…"
+    "strAboutReader" = "关于 Bible+"
+    "strNext" = "下一步"
+    "strNew" = "新增"
+    "strClose" = "关闭"
+    "strPreferences" = "个人喜好设定"
+    "strText" = "文字"
+    "strBook" = "书卷"
+    "strChapNo" = "章数"
+    "strVerseNo" = "节数"
+    "strTitle" = "标题"
+    "strBold" = "粗体"
+    "strSpace" = "空间"
+    "strLine" = "行距"
+    "strWord" = "字距"
+    "strVBold" = "模拟粗体"
+    "strNoBlank" = "以下情况不隔行："
+    "strNormView" = "单版本"
+    "strDualView" = "双版本"
+    "strSelectColor" = "选取颜色"
+    "strSearchText" = "搜寻文字："
+    "strOK" = "确定"
+    "strCancel" = "取消"
+    "strAdd" = "新增"
+    "strDelete" = "删除"
+    "strDeleteVerMenu" = "删除圣经版本…"
+    "strCurrentVerse" = "目前位置"
+    "strChapter" = "章"
+    "strVerse" = "节  "
+    "strFrom" = "从"
+    "strTo" = "到"
+    "strDualVer" = "双版本显示"
+    "strNoVer" = "没有任何圣经版本"
+    "strFreeWare" = "免费软体"
+    "strGnuLicense"  = "授与使用者 GNU GPL 使用权"
+    "strCopyright"  = "版权由"
+    "strCopyrightOwner"  = "所有参与编程者拥有"
+    "strDelVer" = "把圣经版本删除"
+    "strDelCfm" = "确定删除"
+    "strDelCfmMsg" = "是否确定删除这圣经版本？\n\n"\
+		"（可以在需要时再把这版本同步安装。）"
+    "strLastVer" = "剩余只有一个圣经版本"
+    "strLastVerMsg" = "只剩余一个圣经版本，不得删除！"
+    "strExit" = "关闭 Bible+"
+    "strExitMsg" = "Bible+ 要重启动后才可使这设定生效。\n\n"\
+		"现正关闭 Bible+"
+    "strBookNotFound" = "找不到所需书卷"
+    "strVersionInfo" = "版本资讯"
+    "strVersionInfoMenu" = "版本资讯…"
+    "strBlankBuffer" = "                                                            "
+END
+

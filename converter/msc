@@ -1,0 +1,2 @@
+cl -DWINDOWS zipDB.c kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib ws2_32.lib static32/zlibstat.lib
+cl -DWINDOWS ziprecord.c kernel32.lib user32.lib gdi32.lib ws2_32.lib static32/zlibstat.lib

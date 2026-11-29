@@ -1,0 +1,35 @@
+For more information, read Tom Zerucha's PALMREAD.me document.
+
+INTRODUCTION
+
+I have started with Tom's Palm OS shared library port of zlib and
+upgraded it to include ARM versions of the major zlib functions,
+deflate and inflate. These functions will be called when SysZLib.PRC
+is running on an ARM device, instead of their 68K equivalents. A
+matching x86 DLL is also compiled for testing on the Simulator. I have
+not modified the original SysZLib interface, besides adding some new
+error codes to SysZLib.h that can be returned by zlib_open, so
+existing apps that used SysZLib should still work (but run much faster
+on ARM devices!).
+
+-Justin Clark
+Copera, Inc.
+jclark@copera.com
+
+
+HISTORY
+
+03.07.2003 Added some code so that old apps that still call
+ZLSetup will still work, by manually calling zlib_open
+when necessary.
+
+02.07.2003 Removed the ZLSetup and ZLTeardown macros and replaced
+them with some inline functions. The old macros were failing to 
+call the zlib_open function. Also removed #include of zconf.h from 
+SysZLib.h. (114armlet-3.dif)
+
+01.15.2003 Updated compress2 and uncompress functions, added macros
+for compress and uncompress, changed defines for MAX_MEM_LEVEL and
+MAX_WBITS. (114armlet-2.dif)
+
+01.09.2003 Initial patch released. (114armlet-1.dif)

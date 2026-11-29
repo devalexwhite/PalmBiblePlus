@@ -1,0 +1,5 @@
+#!/bin/sh
+./togray.exe -#1000 nfnt0620 $1 GU34 GL34
+./toprc.exe $2.prc "$3" Font Plkr *.bin
+rm *.bin
+

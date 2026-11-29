@@ -1,0 +1,7 @@
+#define vchrJogUp				(0x1700)
+#define vchrJogDown				(0x1701)
+#define vchrJogPush				(0x1705)
+#define vchrJogRelease          (0x1706)
+#define vchrJogBack             (0x1707)
+#define vchrJogPushedUp         (0x1703)
+#define vchrJogPushedDown       (0x1704)

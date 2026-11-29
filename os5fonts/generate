@@ -1,0 +1,6 @@
+for x in 16 17 18 19 20 21 ; do ./greek Greek$x.txt PBGreek$x "PB Greek $x" ; done
+for x in 16 17 18 19 20 21 22 24 ; do ./hebrew Hebrew$x.txt PBHebrew$x "PB Hebrew $x" ; done
+for x in 16 17 18 19 20 21 22 24 ; do ./hebrew HebrewSans$x.txt PBHebrewSans$x "PB Hebrew Sans $x" ; done
+for x in 16 17 18 ; do ./standard BibleRoman$x.txt PBBibleRoman$x "BibleRoman $x" ; done
+for x in 16 17 18 19 20 21 22 23 24 ; do ./greek Canonica$x GreekCanonica$x "GreekCanonica $x" ; done
+for x in 16 17 18 19 20 21 22 23 24 ; do ./greek CanonicaItal$x GreekCanonicaItal$x "GreekCanonicaItal $x" ; done

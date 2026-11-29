@@ -1,0 +1,64 @@
+Return-path: <tracy.adam@handera.com>
+Received: from uis-gumail-7-stage2.georgetown.edu
+ (ext-postoffice-2.georgetown.edu [141.161.88.212])
+ by GUMail.georgetown.edu (iPlanet Messaging Server 5.2 HotFix 1.21 (built Sep
+ 8 2003)) with ESMTPS id <0HX0009ZQ2YINI@GUMail.georgetown.edu> for
+ ap85@imap.georgetown.edu; Fri, 30 Apr 2004 16:15:55 -0400 (EDT)
+Received: from uis-gumail-7.georgetown.edu
+ (ext-postoffice-2.georgetown.edu [141.161.88.212])
+	by uis-gumail-7-stage2.georgetown.edu (8.12.10/8.12.10)
+ with ESMTP id i3UKFq33029279	for <ap85@imap.georgetown.edu>; Fri,
+ 30 Apr 2004 16:15:52 -0400 (EDT)
+Received: from COMM.home.trgnet.com ([209.234.68.217])
+	by uis-gumail-7.georgetown.edu (8.12.10/8.12.10) with ESMTP id i3UKFbH5029113
+	for <ap85@georgetown.edu>; Fri, 30 Apr 2004 16:15:39 -0400 (EDT)
+Received: by comm.home.handera.com with Internet Mail Service (5.5.2653.19)
+	id <JB35LYP4>; Fri, 30 Apr 2004 15:15:17 -0500
+Content-return: allowed
+Date: Fri, 30 Apr 2004 15:15:11 -0500
+From: Support-Reply <support-reply@handera.com>
+Subject: RE: Web submitted comment
+Sender: Tracy Adam <tracy.adam@handera.com>
+To: "'ap85@georgetown.edu'" <ap85@georgetown.edu>
+Message-id: <227D3B834FD3844AB517E71337C2561502159C17@comm.home.handera.com>
+MIME-version: 1.0
+X-Mailer: Internet Mail Service (5.5.2653.19)
+Content-type: text/plain; charset=iso-8859-1
+X-GU-FilterVersion: 1.25
+X-Scanned-By: MIMEDefang 2.39
+Original-recipient: rfc822;ap85@imap.georgetown.edu
+
+I spoke with our engineers and he said that it would not be a problem if you
+want to distribute your copy or post it. If you have any other questions
+please let me know.
+
+Thank you,
+
+Hand Era, Inc. Support Team
+2859 104th Street
+Des Moines, IA 50322
+515-252-7522 x393
+support-reply@handera.com 
+
+
+
+
+-----Original Message-----
+From: HandEra Website - No Reply [mailto:noreply@handera.com]
+Sent: Friday, April 30, 2004 12:49 PM
+To: tracy.adam@handera.com
+Subject: Web submitted comment
+
+
+From: Alexander Pruss
+E-mail: ap85@georgetown.edu
+
+Comment: The Handera SDK seems no longer to be downloadable.  Is there
+anywhere one can download it from?  If not, can I make available the copy I
+have for developers to download?  If not, can I at least email copies to
+other members of the dev team I am on (PalmBible+: palmbibleplus.sf.net).
+
+Thanks!
+Dr. Alexander R. Pruss
+Department of Philosophy
+Georgetown University

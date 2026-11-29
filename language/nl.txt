@@ -1,0 +1,526 @@
+/*
+    $Id: nl.txt,v 1.3 2009/01/12 02:00:22 rramirez Exp $
+
+    Contributor = "Anton Rolfes / Maurits Obbink"
+    Email = "palmbible@rolfes.nl / Palmbibleplus@obbink.org"
+
+    Language = "Dutch"
+    Encoding = "iso-8859-1"
+*/
+
+TRANSLATION "NL"
+BEGIN
+    "strVersion" = "0.99"
+
+    /* splash screen will change with each version */
+    "strStartup" = "Bible+ 0.99\nGij zult de HERE, uw God, liefhebben\nmet geheel uw hart en met geheel uw ziel\nen met geheel uw kracht. [Deut 6:5]\nHeb uw naaste lief als uzelf.\n[Lev 19:18]\npalmbibleplus.sourceforge.net\nBible+  heeft de GNU GPL licentie."
+
+    /* New or changed entries for 3.3.x */
+    "strLang" = "nl"
+    "TOGGLE_NIGHTMODE"  = "Nacht mode aan/uit"
+    "NIGHT_MODE"        = "Nacht mode"
+    "TOGGLE_AUTOSCROLL" = "Autoscroll aan/uit"
+    "strBackward" = "terug"
+    "strPrivate"  = "         Prive:"
+    "strExportToMemo" = "Export naar Memos"
+    "strExportToMemoFormHelp" = "• Selecteer de Memo categorie waar je deze note naar wil exporteren \n\nÃ¯ Kruis aan als U de memo prive wil hebben."
+    "strVersionOrderFormHelp" = ""
+
+    "strAutoOff"        = "Auto off"
+    "strAutoOffDefault" = "Default"
+    "strAutoOffNever"   = "Never"
+    "strSearchNotFound" = "Not Found!"
+
+    /* New or changed entries for 3.1.x */
+   "strPrefsLayoutHelp" = "• 'Regel afstand' bepaald de hoeveelheid witruimte tussen regels.\n\n• 'Woord afstand' bepaald de ruimte tussen verschillende woorden.\n\n• 'Gelijke-breedte Vers Nummers' Lijnt de versnummers altijd uit tot de zelfde pixel breedte, zodat alle verzen evenver ingesprongen zijn.\n\n• 'Minimaliseer Ruimte Na Nummer' probeert zo min mogelijk ruimte achter een vers nummer te plaatsen.\n\n• 'Tekst uitlijnen' lijnt tekst uit zowel met de linker als de rechter marge, spreidt spaties uit indien nodig. Zet Woord afstand minimaal met deze optie.\n\n• 'Verwijder Lege Regels bij gebruik van' verwijdert lege regels zodat meer tekst weergegeven word op het scherm.\n\n• 'Markeer ingeklapte voetnoten Als' Specificeerd hoe de aanwezigheid van voetnoten wordt weergegeven: met of geen markering, een sterretje of een rondje. Voetnoten kunnen verborgen of getoond worden door 'Beeld>Voetnoot aan/uit' commando in het hoofdmenu."
+
+    "strPrefsBookmarksColorsHelp" = "Tik op het gekleurde vierkant achter een categorie naam om de bladwijzerkleur te veranderen."
+
+    /* The translator of any non-English version should be listed in the following copyright message. */
+    "strGPL"       = "Bible+ is GRATIS software en kent geen garantie "\
+                     "NL vertaling: "\
+		     		 "Anton Rolfes en Maurits Obbink "\
+		     	   	 "Bible+ Copyright © 1995-2005 Poetry H.C. Poon, "\
+                     "Yih-Chun Hu, Alexander Pruss, Robert O'Connor, Josh Little, "\
+                     "Ricardo Ramirez, Jean-loup Gailly, Mark Adler, Tom Zerucha "\
+                     "and Justin Clark.\n"\
+                     "for details zie het bestand license.txt dat bij dit "\
+                     "dit programma verspreidt is. "\
+                     "U wordt uitgenodigd om het te redistribueren "\
+                     "onder de regels van de GNU "\
+                     "General Public License (license.txt).\n"\
+                     "LowRes Fonts copyright © 2002 Michael Neuhold. "\
+                     "HiRes Fonts copyright © 2002 J. S. Park, ALEEN VOOR NIET-COMMERCIEEL GEBRUIK. "\
+                     "De fonts zijn ALEEN VOOR NIET-COMMERCIEEL GEBRUIK; "\
+                     "als U een volledige GPL versie wilt, gebruik de _xxlite, _xlite or _lite version. b.v., "\
+                     "PalmBible_eng_xlite.prc en PalmBible_eng_lite.prc is volledg-GPL; "\
+                     "PalmBible_eng.prc en PalmBible_eng_big.prc zijn voor niet commercieel gebruik "\
+                     "tenminste in landen waar copyright op bitmapped fonts geldig is."
+
+    "strAlwaysSearchLauncherDir" = "Doorzoek altijd /PALM/Launcher"
+    "strVolume" = "Spraak volume"
+
+/* arpruss: renamed, as these have different labels on new models */
+"$$KEY: HARD1"                      =   "Toets 1"
+"$$KEY: HARD2"                      =   "Toets 2"
+"$$KEY: HARD3"                      =   "Toets 3"
+"$$KEY: HARD4"                      =   "Toets 4"
+
+    "FAKE_KEY_TAP" = "Tik op scherm"
+    "strSpeaking" = "Spreek vers"
+    "strWaitForEndOfVerse" = "Wacht S.V.P. op einde vers."
+
+    "SPEAK_VERSE" = "Spreek vers"
+    "SPEAK_LABELED_VERSE" = "Spreek vers+ref"
+    "SPEAK_TEXT"  = "Start/stop spreken"
+    "strShowChapterVerseInSearch" = "Kies hoofdstukken/versen in zoekopdracht"
+    "strErrorParsing"   = "Fout bij parsen"
+    "strErrorParsingX"  = "Fout bij interpreteren geavanceerde zoekopdracht.  Tik op het informatie ikoon voor hulp."
+    "strSearchFormHelp" = "• Gebruik het 'Van' veld (links) en 'Tot' veld (rechts) om het start en eindpunt van Uw zoekopdracht te bepalen. Standaard selecteerd U slechts boeken. Als U wil zoeken in boeken/verzen gedeelten, zet dan zoek vers/hoofdstuk aan onder Opties | Voorkeuren | Interface.\n\n"\
+                          "• U kunt kiezen of een zoekopdracht HOOFD/kleine letter gevoelig is (Hebreeuws en Griek worden altijd als kleine letters behandeld).\n\n"\
+                          "• Gebruik het snapshot ikoon om Uw zoekopdracht op te slaan voor toekomstige zoekopdrachten. Een van de ingebouwde snapshots is het huidige boek dat word bekeken in het hoofdscherm.\n\n"\
+                          "• Gebruik de 'Zin' zoekoptie om te zoeken naar een complete zin en de 'Termen' zoekoptie om te zoeken voor meerdere termen in willekeurige volgorde binnen Ã©Ã©n vers.\n\n"\
+                          "• The 'Adv[anced]' search allows you to enter a complex search command which consists of multiple 'simple terms', combined in various logical "\
+                          "ways.  A 'simple term' is a complete word, possibly preceded and/or succeeded by the wildcard character '?' to match zero or more letters, or a phrase within double or single quotation marks, with '?' possibly used as the first/last character within the quotation marks.  The connectives "\
+                          "are NOT, .., AND and OR, with this being the order of operations, as well as combinations of ( and ), and these connectives are used to form 'complex terms'.  The NOT, AND and OR connectives are self-explanatory.  The .. connective can connect two simple terms, and indicates that the first term must be found before the second in the verse. "\
+                          "Thus, 'abc..ghi' (without the quotation marks) matches 'abc def ghi' but not 'ghi def abc'.  The '..' operator can also be used for more sophisticated searches in the format 's..c' and 'c..s' where s is a simple term and c is a complex term. "\
+                          "De expressie 's..c' betekend dat s voorkomt en dat het gedeelte van het vers onmiddelijk rechts van het eerste vooorkomen van s overeenstemd met c, terwijl 'c..s' "\
+                          "betekend dat s voorkomt en dat het gedeelte van het vers onmiddelijk links van het laatste voorkomen van s overeenkomt met c. HOOFD/kleine letter gebruik voor 'AND', 'OR' en 'NOT' is irrelevant: U kunt 'and', 'oR' en 'nOt' gebruiken als U wilt. Er zijn ook afkortingen beschikbaar.  Het woord 'and' kan helemaal overgeslagen worden, of '&' kan gebruikt worden. Andere varianten zijn '/' en '|' voor 'or', als ook '-' en '~' voor 'not', en '...' voor '..'.\n\n"\
+                          "• I.v.m. technische redenen, worden spaties toegevoegd aan de bijde zijden van interpucties in het vers als een vers is doorzocht. Zo, behoeven zinnen met interpunctie spaties aan beide zijden: 'Nadat , hij' moet gebruikt worden i.p.v. 'Nadat, hij'. Dit geldt voor zinnen in de 'zinnen' en 'geavanceerd' modes.\n\n"\
+                          "•Teksten in het Griekse of Hebreeuwe alphabet worden automatisch getranslitereerd naar  Latijnse tekens.  Hebreeuwse klinkertekens en Griekse accenten worden volledig achterwege gelaten en alle tekens worden als kleine letters beschouwd voor een zoekopdracht.\n\n"\
+                          "Griekse transliteratie:\n"\
+                          "a\talpha\n"\
+                          "b\tbeta\n"\
+                          "g\tgamma\n"\
+                          "d\tdelta\n"\
+                          "e\tepsilon\n"\
+                          "h\teta\n"\
+                          "y\ttheta\n"\
+                          "i\tiota\n"\
+                          "k\tkappa\n"\
+                          "l\tlambda\n"\
+                          "m\tmu\n"\
+                          "m\tnu\n"\
+                          "x\txi\n"\
+                          "o\tomicron\n"\
+                          "p\tpi\n"\
+                          "r\trho\n"\
+                          "s\tsigma\n"\
+                          "t\ttau\n"\
+                          "u\tupsilon\n"\
+                          "f\tphi\n"\
+                          "c\tchi\n"\
+                          "q\tpsi\n"\
+                          "w\tomega\n\n"\
+                          "Hebreeuwse transliteratie:\n"\
+                          "a\talef\n"\
+                          "b\tbet\n"\
+                          "g\tgimel\n"\
+                          "d\tdalet\n"\
+                          "h\the\n"\
+                          "w\tvav\n"\
+                          "z\tzayin\n"\
+                          "x\tkhet\n"\
+                          "j\ttet\n"\
+                          "y\tyod\n"\
+                          "k\tkaf\n"\
+                          "l\tlamed\n"\
+                          "m\tmem\n"\
+                          "n\tnun\n"\
+                          "c\tsamek\n"\
+                          "e\t`ayin\n"\
+                          "p\tpe\n"\
+                          "u\ttsade\n"\
+                          "q\tqof\n"\
+                          "r\tresh\n"\
+                          "s\tshin/sin\n"\
+                          "t\ttav"
+    "strSearchAdvanced" = "Geavanceerd"
+    "strAutoOffInAutoScroll" = "auto uit in autoscroll mode"
+    "PREVIOUS_BOOK"      = "vorig boek"
+    "NEXT_BOOK"          = "volgend boek"
+    "strOutOfMemoryZLib" = "Geen geheugen voor zlib data"
+    "strOutOfMemoryZLibX" = "Onvoldoende geheugen aanwezig voor deze zlib actie."
+    "strErrZLib" = "zlib error"
+    "strErrZLibX" = "Error bij unzippen record"
+    "strNoZLib" = "zlib niet geÃƒÂ¯nstalleerd"
+    "strNoZLibX" = "De database die U gebruikt vereist syszlib.prc."
+    "strTapAutoScroll" = "Tik op het scherm om automatisch te scrollen."
+    "strKeyboard" = "Keyboard"
+    "strCmdUndo" = "U"
+    "strCmdCut" = "X"
+    "strCmdCopy" = "C"
+    "strCmdPaste" = "P"
+    "strCmdSelectAll" = "S"
+    "strCmdKeyBoard" = "K"
+
+    "strDmxVersionLimit" = "Maximum aantal Bijbels"
+    "strPrefsBookmarksColors" = "Kleuren bladwijzers"
+    "strColorMarker" = "Kleur marker"
+    "strForceMaxDepth" = "Gebruik maximaal aantal kleuren"
+
+
+    /* New entries for 3.1.0 */
+
+    "strJustify" = "tekst rechtzetten"
+    "strXlitPPI" = "tekst omzetten voor PPI"
+
+
+    /* NOTE: Keep the version numbers at 0.99 and they'll be auto-replaced */
+
+    "strVersion" = "0.99"
+
+    /* splash screen will change with each version */
+
+    "strStartup" = "Bible+ 0.99\nGij zult de HERE, uw God,\nliefhebben met geheel uw hart\nen met geheel uw ziel\nen met geheel uw kracht. [Deut 6:5]\nHeb uw naaste lief als uzelf.\n[Lev 19:18]\n\nhttp://palmbibleplus.sourceforge.net/\nBible+  valt onder de GNU GPL licentie."
+
+    "strSplitHorizontally" = "Splits scherm horizontaal"
+    "strRotate"     = "Roteer: "
+    "strRotateNone" = "Geen"
+    "strRotateCW"   = "met klok mee"
+    "strRotateCCW"  = "tegen klok in"
+
+    "strRatio"      = "Schermgrootte: "
+
+    "strMinimizeAfterNum" = "Minimale ruimte na versnummer"
+    "strPrefsFonts" = "Lettertypen en kleuren"
+    "strPrefsLayout" = "Layout"
+    "strPrefsNavigation" = "Navigatie"
+    "strPrefsDisplay" = "Display"
+    "strPrefsPerformance" = "Performance"
+    "strPrefsInterface" = "Interface"
+
+    /* I couldn't get the shift-right-of-title code to work
+       properly on the prefs form (help icon would start out hidden until clicked) so,
+       have to do it here instead with a string with leading spaces*/
+    "str------Preferences" = "         Voorkeuren"
+    "strSplitWindowLine" = "Divider, inactieve kant"
+    "strSplitWindowLineSelected" = "Divider, actieve kant"
+    "strEnableXrefs" = "Activeer Kruisverwijzingen"
+    "strAlphabetically" = "Alfabetisch"
+    "strCanonically" = "Canonisch"
+
+    "strKeyboardMenu" = "Set Controls..."
+
+    "NONE"              = "none"
+    "FULL_PAGE_UP"      = "voll. pagina op"
+    "FULL_PAGE_DOWN"    = "voll. pagina neer"
+    "PREVIOUS_CHAPTER"  = "vorig hoofdstuk"
+    "NEXT_CHAPTER"      = "volg. hoofdstuk"
+    "PREVIOUS_VERSE"    = "vorig vers"
+    "NEXT_VERSE"        = "volg. vers"
+    "GO_BACK"              = "terug"
+    "GO_FORWARD"           = "volgende"
+    "DELETE_VERSION_FORM"    = "versie onderhoud"
+    "SHOW_BOOK_FORM"       = "naar boek"
+    "SHOW_GOTO_FORM"       = "naar vers"
+    "SHOW_BOOKMARKS_FORM"  = "bladwijzers"
+    "ADD_BOOKMARK"         = "bladwijzer toevoegen"
+    "SHOW_PERSONAL_NOTE_FORM" = "wijzig aantekeningen"
+    "SHOW_FIND_FORM"          = "vind"
+    "TOGGLE_FOOTNOTES"        = "voetnoot aan/uit"
+    "SPLIT_UNSPLIT_WINDOW"    = "split aan/uit"
+    "SWAP_SPLIT_WINDOWS"      = "swap split windows"
+    "COPY_SCREEN"             = "kopieer scherm"
+    "COPY_VERSE"              = "kopieer vers"
+    "SHOW_PREFERENCES_FORM"   = "voorkeuren"
+    "SHOW_CONTROLS_FORM"      = "controls"
+    "SHOW_SNAPSHOT_NAVIGATE_POPUP"    = "navigate snapshots"
+    "SHOW_SELECT_BIBLE_POPUP"         = "selecteer bijbel"
+    "SHOW_SKINS_FORM"                 = "selecteer layout"
+    "SHOW_ABOUT_BIBLES_FORM"          = "info over Bijbel versies"
+    "COMMAND_STROKE"                  = "emit command stroke"
+    "MENU"                            = "Naar menu"
+    "BRIGHTNESS_ADJUST"               = "helderheid"
+    "TOGGLE_BACKLIGHT"                = "backlight aan/uit"
+    "CONTRAST_ADJUST"                 = "contrast"
+    "NEXT_SEARCH_RESULT"              = "volgend zoek result."
+    "PREVIOUS_SEARCH_RESULT"          = "vorig zoek result."
+    "CROSSREFERENCE"                  = "kruisverwijzing"
+    "VERSE_SEPARATOR"                 = "vers scheidingsteken (:)"
+    "COPY_VERSE_REFERENCE"            = "kopieer versreferentie"
+    "TOGGLE_SONY_STATUS_BAR"          = "toggle status bar"
+    "ROTATE_CW"                       = "draai met klok mee"
+    "ROTATE_CCW"                      = "draai tegen klok in"
+    "SWAP_SPLIT_TYPE"                 = "toggle split direction"
+    "WINDOW_DECREASE"                 = "shrink first window"
+    "WINDOW_INCREASE"                 = "grow first window"
+    "CHANGE_ACTIVE"                   = "change active window"
+
+"$$KEYBOARD: SET KEYBOARD / GRAFFITI" =   "Set controls"
+"$$KEYBOARD: KEYBOARD OR GRAFFITI"    =   "Keyboard/graffiti"
+"$$KEYBOARD: SPECIAL KEYS"            =   "Special keys/controls"
+"$$KEYBOARD: OK"                      =   "OK"
+"$$KEYBOARD: CANCEL"                  =   "Cancel"
+"$$KEYBOARD: DEFAULT"                 =   "Default"
+"$$KEYBOARD: CLEAR"                   =   "Clear"
+"$$KEYBOARD: INTERFERENCE MSG1"       =   "Some controls can be incompatible"
+"$$KEYBOARD: INTERFERENCE MSG2"       =   "with gestures and/or Graffiti 2."
+"$$KEYBOARD: HELP"                    =
+    "• PalmBible+ kan bedient worden met een keyboard, jog dial of een five-way navigator. "\
+    "Verder is PalmBible+ te bedienen door bepaalde Graffiti karakters "\
+    "\n\n"\
+    "• Printbare karakters zoals 'a' of '$' kunnen getypt of via "\
+    "Graffiti rechtstreeks getekend worden in het eigen aanpassingen gedeelte "\
+    "waar dan ook de gewenste actie gekozen kan worden."\
+    "\n\n"\
+    "• Speciale toetsen of ingaves zoals 'Return', 'Jog Up' of pijltjes toetsen moeten "\
+    "geselecteerd worden uit de menulijst, waarna de gewenste actie gekozen word"\
+    "\n\n"\
+    "• Enkel karakters/toetsen werken niet als U gestures "\
+    "geactiveerd hebt in de voorkeuren."\
+    "\n\n"\
+    "• Some characters are incompatible with Graffiti 2 input.  If "\
+    "you wish to control PalmBible+ with Graffiti 2 input through this "\
+    "customization option, do not assign "\
+    "actions to multistroke characters.  Also, entering a Graffiti 2 "\
+    "multistroke character into PalmBible+ while an action is assigned "\
+    "to the l, space, single quote, minus or backspace characters "\
+    "will lead to unexpected results."
+
+"$$KEY: RETURN"                     =   "Return"
+"$$KEY: TAB"                        =   "Tab"
+"$$KEY: UP"                         =   "Up"
+"$$KEY: DOWN"                       =   "Down"
+"$$KEY: LEFT"                       =   "Left"
+"$$KEY: RIGHT"                      =   "Right"
+"$$KEY: BACKSPACE"                  =   "Backspace"
+"$$KEY: PAGE UP"                    =   "Page Up"
+"$$KEY: PAGE DOWN"                  =   "Page Down"
+"$$KEY: HARD1"                      =   "Calendar"
+"$$KEY: HARD2"                      =   "Address"
+"$$KEY: HARD3"                      =   "To Do"
+"$$KEY: HARD4"                      =   "Notepad"
+"FAKE_KEY_NAV_UP"                   =   "Nav Up"
+"FAKE_KEY_NAV_DOWN"                 =   "Nav Down"
+"FAKE_KEY_NAV_LEFT"                 =   "Nav Left"
+"FAKE_KEY_NAV_RIGHT"                =   "Nav Right"
+"FAKE_KEY_NAV_PRESS"                =   "Nav Push"
+"vchrJogUp"                         =   "Jog Up"
+"vchrJogDown"                       =   "Jog Down"
+"vchrJogPush"                       =   "Jog Push"
+"vchrJogPushedUp"                   =   "Jog Push Up"
+"vchrJogPushedDown"                 =   "Jog Push Down"
+"vchrJogBack"                       =   "Jog Back"
+"FAKE_KEY_GESTURE_LEFT"             =   "Gesture Left"
+"FAKE_KEY_GESTURE_RIGHT"            =   "Gesture Right"
+"FAKE_KEY_GESTURE_DIAGONAL_LEFT"    =   "Gesture SW"
+"FAKE_KEY_GESTURE_DIAGONAL_RIGHT"   =   "Gesture SE"
+"FAKE_KEY_DIVIDER_TAP"              =   "Divider Tap"
+"FAKE_KEY_BTN_SWAPVER"              =   "Icon 1"
+"FAKE_KEY_BTN_SETVER"               =   "Icon 2"
+"FAKE_KEY_BTN_GOTO"                 =   "Icon 3"
+"FAKE_KEY_BTN_SEARCH"               =   "Icon 4"
+"FAKE_KEY_BTN_BOOKMARK"             =   "Icon 5"
+"FAKE_KEY_BTN_SNAPSHOT"             =   "Icon 6"
+"FAKE_KEY_BTN_TOGGLE_DUAL"          =   "Icon 7"
+
+    "strNewBookmark" = "Nieuw"
+
+    "strFastGotoFormHelp" = "• Tap the number of the chapter or verse you wish to go to.  The top of the screen shows the currently selected book or book and chapter.\n\n• If you pick the wrong chapter, tap the 'Back' button on the verse selection screen to go back to the chapter selection screen.\n\n• For books (or chapters) having too many chapters (or verses) to fit on one screen, tap the 'Forward' button to see the next screen worth of chapters (or verses)."
+    "strVerseIncrement"  = "Activeer vers/ Gestures?"
+    "strSearchFormHelp" = "• Use the 'From' fields (on the left) and 'To' fields (on the right) to set the start and end points of your search.\n\n• A popup selector in the lower right can restrict a search to a case-sensitive search, or to use Greek or Hebrew transliteration.\n\n• Use the snapshot icon to save your search criteria for future searches. One of the built-in snapshots is the current book that is being viewed on the main screen.\n\n"\
+                          "• Use the 'Phrase' search to search for a complete phrase and the 'Terms' search to search for multiple terms in any order in a verse."
+
+    /* New from Robert O'Connor */
+    "strNotesMenu" = "Aantekeningen..."
+    "strSplitUnsplitWindow" = "Split/Unsplit Window"
+    "strSwapSplitWindows" = "Wissel Bijbel Schermen"
+    "strNewSearch" = "Zoek opnieuw"
+    "strFontStyle" = "lettertypen/kleuren:"
+    "strView" = "View"
+    "strAddEditBookmark" = "Bladwijzer toevoegen/ bewerken"
+    "strAddBookmarkMenu" = "Bladwijzer toevoegen..."
+    "strSearchResultFormHelp" = "• The Search Results form returns a set of 10 results at a time. Tap the 'Find More' to clear the results and continue finding the next 10 more results.\n\n• Tap on a verse in the result listings to go to that verse.\n\n• Tap 'New Search' to go to the Find dialog to start a different search.\n\n• Tap 'Close' to close the Search Results dialog and return to the main screen. "
+    "strAddBookmarkFormHelp" = "• 'Location' is the verse to which the bookmark points: it is the verse at the top of the main screen window.\n\n• Tap the 'Category' popup to categorize your bladwijzer. If adding a new bladwijzer, the initial suggested category is the category that is displayed in the Bladwijzer screen.\n\n• Tap 'Note' to enter an annotation for your bladwijzer."
+    "strBookmarkFormHelp" = "• Tap 'New' to add a new bladwijzer to the verse that is currently at the top of the main screen.\n\n• Select a bladwijzer in the list and tap 'Details...' to specify the Bladwijzer categorie and enter an annotation.\n\n• Select a bladwijzer in the list and tap 'Go' to go to that bladwijzer. Alternatively, you can go to a bladwijzer by double-tapping the item in the list.\n\n• You can view your bladwijzer by category using the popup selector in the upper right."
+    "strGotoFormHelp" = "• You can select the desired Bible using the popup selector at the top of the screen.\n\n• By checkmarking 'Split Window' a second popup selector will appear at the top of the screen to choose two bibles to appear in a split window."
+    "strGotoYCHFormHelp" = "• Tap a book of the Bible from the list to go to that book.\n\n• Alternatively, you can select a book by entering the listed abbreviation of the book.\n\n• You can select the desired Bible using the popup selector at the top of the screen.\n\n• By checkmarking 'Split Window' a second popup selector will appear at the top of the screen to choose two bibles to appear in a split window."
+    "strDeleteVerFormHelp" =  "• To delete a Bible, select it in the list and tap the 'Delete' button.\n\n• You cannot delete the last Bible."
+    "strVersionInfoFormHelp" =  "• This displays information about installed Bibles, such as copyright, origin, translation credits, and authorship."
+    "strMemoEditFormHelp" = "• Tapping the 'Export' button exports the current note to Memo Pad."
+    "strAnnoteEditFormHelp" = "• Enter a personal annotation for the bladwijzer, and tap 'OK' to save.\n\n• When you close this form, you will return to either the main screen, or to the bladwijzer list screen."
+    "strSkinChooserFormHelp" = "• The upper list box shows skins and plugins which are currently enabled.\n\n• Select an item in the upper list and press 'Disable' to disable it.\n\n• The lower list box shows currently disabled items.\n\n• Select an item in the lower list and tap 'Enable' to enable it, or 'Delete' to delete it from the device."
+    "strPrefsFontsHelp" = "• 'Font Style' can be set individually for book, title, chapter verse number, and text. Each can be made bold, and colorized on color-capable devices.\n\n• 'Highlighting' specifies the background color of bladwijzer verses.\n\n• 'Split window line' sets the color of the line dividing the two windows in split window view.\n\n• 'Use simulated bold font' forces the use of a simulated bold font for devices which don't have a bold font.\n\n• 'Font size' specifies the font size used on the main screen. Using some fonts, such as the Narrow font, require that the proper font plugin be installed and enabled."
+    "strPrefsNavigationHelp" = "• 'Boeken Weergave' bepaald of de boeken alfabetisch of Kanoniek in het Ga Naar Boek menu worden weergegeven.\n\n• 'Ask verse After Choose Book' makes the Go To Verse dialog appear after choosing a book on the Go To Book dialog.\n\n• 'Use Hard Keys for Navigation' enables tapping the device buttons to navigate.\n\n• 'Bewaar Historie' Bewaart de pagina geschiedenis tijdens sessies.\n\n• 'Aanzetten Kruisverwijzingen' Geeft bij dubbeltikken op het versnummer een popup lijst met gerelateerde versen. Dit vereist installatie van een kruisverwijzingen database zoals 'Treasury of Scripture Knowledge' die gedownload kan worden van de Bible+ website."
+    "strPrefsDisplayHelp" = "• 'Wijzig Titel van/naar Vers' enables tapping of toggle between showing active verse or showing application name.\n\n• 'Include Bible in Title Bar' shows the active bible in the title bar. If using a split window, the top version is shown, followed by a slash, then the bottom version\n\n• 'Hires Title' draws the title bar in a HiRes font.\n\n• 'Smooth scroll' animates the text content scrolling to the next screenful of text.\n\n• 'Scroll entire screen' causes the hardkeys to scroll the entire screen, rather than leaving one line of context.\n\n\225 'Smart Quotation Mark Spacing' eliminates some excess spacing around quotation marks.\n\n\225 'Windows are side-by-side' places the split screen vertically rather than horizontally.\n\n\225 'Window size ratio' sets the ratio between the top window and the bottom window in split screen mode.\n\n\225 'Rotate' allows the text to be rotated 90 degrees either clockwise or counter-clockwise."
+    "strPrefsPerformanceHelp" = "• 'Faster Search' enables the fast ARM search algorithm.\n\n• 'Continuous Redraw' continuously redraws the display. It is a bit buggy yet, such as drawing onto menus, etc.\n\n• 'Don't map Fonts for FontHack' offers a performance increase for devices which aren't using FontHack. FontHack can only be used on devices prior to Palm OS 5."
+    "strPrefsInterfaceHelp" = "• 'Double Tap PPI' allows you to use the Plucker interface to search in an external dictonary the word that you tapped."\
+                              " \n\n"\
+			  "• 'Translitereer Grieks voor PPI'"
+
+
+    "strSplitWindowLine" = "Splits Schermregel"
+    "strEnableXrefs" = "Activeer kruisverwijzingen"
+    "strCategory" = "Categorie:"
+    "strDetails" = "Details"
+    "strNote" = "Note"
+    "strGo" = "Go"
+    "strSelectItem" = "Selecteer Item"
+    "strSelectItemMsg" = "U moet een record selecteren om deze actie te kunnen uitvoeren. Om een record te selecteren tapt u de omschrijving van het item."
+
+    /* 2.48 */
+    "strSearchPhrase" = "Zin"
+    "strSearchTerms"  = "Zoek arg."
+    "strSmartQuote"  = "Smart Quotation Mark Spacing"
+    "strOldGoto"     = "Ooud hfst./Vers Selector"
+    "strLookupInPPI" = "Double Tap PPI Lookup"
+    "strGotoMenu"    = "Naar hfts./vers..."
+    "strJumpMenu"    = "Naar boek..."
+
+    /* 2.46 */
+    "strHiddenFootnotes" = "Verberg voetnoot als:"
+    "strNoFoot" = "(Verborgen)"
+    "strAltFoot" = "*"
+    "strStdFoot" = "°"
+
+    /* 2.45 */
+    "strNoFontHack" = "Lettertypes voor FontHack niet indelen"
+    "strSaveHistory" = "Historie opslaan (Buggy)"
+    "strCtnRedraw" = "Continue herschrijven (Buggy)"
+    "strNoVerMsg" = "HotSync Bijbel\nversies en probeer het opnieuw a.u.b.\nLees verder het bestand\nreadme.txt of http://palmbibleplus.\nsourceforge.net/bibles.html"
+    "strUI" = "UI" /* User Interface */
+    "strFontSize" = "Lettergrootte"
+    "strLarge" = "Groot"
+    "strNormal" = "Normaal"
+    "strTiny" = "Klein"
+
+    /* 2.39 */
+    "strHiresTitle" = "HiRes Titel"
+
+    /* 2.31 */
+    "strSkinChooser" = "Layout kiezer"
+    "strSkinChooserMenu" = "Layout kiezer..."
+    "strEnabled" = "Aan"
+    "strEnable" = "Inschakelen"
+    "strDisable" = "Uitschakelen"
+    "strDisabled" = "Uit"
+    "strBusyTitle" = "Neem versie op in titel balk"
+    "strAnnote" = "Aantekening"
+
+    /* 2.3 */
+    "strNoVerMsg" = "HotSync Bijbel\nversies en probeer het opnieuw a.u.b.\nLees verder het bestand\nreadme.txt"
+    "strDisabledSkins" = "Niet-beschikbare layouts:"
+    "strEnabledSkins" = "Beschikbare layouts:"
+    "strDisableXref" = "Kruisverwijzingen niet gebruiken"
+    "strEnableHiRes" = "HiRes+ toestaan"
+
+    "strMisc2" = "Overig (2)"
+    "strNoFootnotes" = "Verborgen voetnoten verbergen"
+    "strLargeFont" = "Grote letter uitvoering"
+    "strEqualVsNumWd" = "Alle versnummers even lang"
+
+    /* 2.2 */
+    "strViewer" = "Beeld"
+    "strAltFootnotes" = "Verborgen voetnoten als *"
+    "strMisc" = "Overig"
+    "strGotoAfterJump" = "Hoofdstuk/Vers na boek"
+    "strEntireScreen" = "Per scherm verplaatsen"
+    "strSwitchTitle" = "Titel aanpassen aan vers"
+    "strSortBooknames" = "Boeken alfabetisch sorteren"
+    "strContinueSearch" = "Doorgaan"
+    "strSpaceTab" = "Spatie"
+    "strCaseSensitive" = "Hoofdl gevoelig"
+    "strCaseInsensitive" = "Hoofdl ongevoelig"
+    "strGreekTranslit" = "Zet Grieks om"
+    "strHebrewTranslit" = "Zet Hebr om"
+
+    /* 2.1 */
+    "strSelectAll" = "Selecteer alles"
+    "strOutOfMemory" = "Geheugen vol"
+    "strOutOfMemoryX" = "Geheugen vol (^1)"
+    "strCannotReadBible" = "Kan bijbel 17USC1201 niet legaal lezen"
+    "strReset" = "Reset"
+
+    /* 1.0-2.01 */
+    "strHighlight" = "Accentueren"
+    "strHardKeys" = "Gebruik vaste toetsen"
+    "strSmoothScroll" = "Vloeiend verplaatsen"
+    "strFastSearch" = "Snelzoeken"
+    "strToggleFootnotes" = "Voetnoten aan/uit"
+    "strJump" = "Boek"
+    "strJumpMenu" = "Boek..."
+    "strUnfiled" = "niet opgeslagen"
+    "strExport" = "Export"
+    "strImport" = "Import"
+    "strCopy" = "Kopieren"
+    "strCut" = "Knippen"
+    "strPaste" = "Plakken"
+    "strNotes" = "Notities"
+    "strUndo" = "Ongedaan maken"
+    "strCopyAnnotation" = "Kopieer aantekening"
+    "strPasteAnnotation" = "Plak aantekening"
+    "strSnapshots" = "Snapshots"
+    "strCurrentBook" = "Huidige boek"
+    "strTakeSnapshot" = "Neem snapshot"
+    "strDeleteSnapshot" = "Verwijder snapshot"
+    "strSnapshotName" = "Naam snapshot"
+    "strSnapshotNameMsg" = "Naam van het snapshot:"
+    "strExportBookmarks" = "Bladwijzers exporteren"
+    "strImportBookmarks" = "Bladwijzers importeren"
+
+    "strBibleReader" = "Bible+"
+    "strEdit" = "Wijzig"
+    "strSearch" = "Zoek"
+    "strSearching" = "Zoeken ...."
+    "strSearchResult" = "Zoek result."
+    "strNavigate" = "Navigeren"
+    "strForward" = "Vooruit"
+    "strBack" = "Terug"
+    "strGoto" = "Ga naar"
+    "strBookmark" = "Bladwijzer"
+    "strSearchMenu" = "Zoek..."
+    "strCopyScreen" = "Kopieer scherm"
+    "strCopyVerse" = "Kopieer vers"
+    "strGotoMenu" = "Ga naar..."
+    "strBookmarkMenu" = "Bladwijzer..."
+    "strOptions" = "Opties"
+    "strFontsMenu" = "Lettertypen..."
+    "strPreferencesMenu" = "Voorkeuren..."
+    "strAboutReader" = "Info PalmBible+"
+    "strNext" = "Volgende"
+    "strNew" = "Nieuw"
+    "strClose" = "Sluiten"
+    "strPreferences" = "Voorkeuren"
+    "strText" = "Tekst"
+    "strBook" = "Boek"
+    "strChapNo" = "Hoofdstuk"
+    "strVerseNo" = "Vers"
+    "strTitle" = "Titel"
+    "strBold" = "Vet"
+    "strSpace" = "Spatie"
+    "strLine" = "Regel"
+    "strWord" = "Woord"
+    "strVBold" = "Virtueel vet"
+    "strNoBlank" = "Geen blanco regel"
+    "strNormView" = "Normaal"
+    "strDualView" = "Dubbel"
+    "strSearchText" = "Zoek tekst"
+    "strOK" = "OK"
+    "strCancel" = "Annuleer"
+    "strAdd" = "Toevoegen"
+    "strDelete" = "Verwijder"
+    "strDeleteVerMenu" = "Verwijder versies..."
+    "strCurrentVerse" = "Huidig - "
+    "strChapter" = "Hfdst  "
+    "strVerse" = "Vers   "
+    "strFrom" = "Van"
+    "strTo" = "Tot"
+    "strDualVer" = "Twee versies in beeld"
+    "strNoVer" = "Geen bijbel versies"
+    "strFreeWare" = "FREEWARE"
+    "strGnuLicense"  = "Onder GNU GPL licentie"
+    "strCopyright"  = "Copyright op naam van "
+    "strCopyrightOwner"  = "Meewerkende programmeurs"
+    "strDelVer" = "Verwijder bijbel versies"
+    "strDelCfm" = "Bevestig verwijderen"
+    "strDelCfmMsg" = "Weet u zeker dat u deze bijbel versie wilt verwijderen?\n\n(U kunt deze versie opnieuw installeren via Hotsync.)"
+    "strLastVer" = "Laatste bijbel versie"
+    "strLastVerMsg" = "U kunt de laatste bijbel\nversie niet verwijderen!"
+    "strExit" = "PalmBible+ einde"
+    "strExitMsg" = "PalmBible+ wordt beeindigd."
+    "strBookNotFound" = "Boek niet gevonden"
+    "strVersionInfo" = "Version Info Bijbels"
+    "strVersionInfoMenu" = "Versie Info Bijbels..."
+    "strBlankBuffer" = "                                                            "
+END

@@ -1,0 +1,2 @@
+application { "palmprof" pPrf }
+multiple code { "RESIDENT" }

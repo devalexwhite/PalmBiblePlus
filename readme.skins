@@ -1,0 +1,32 @@
+To make skins, you need a way of generating Palm resource files. In this
+document, I'm assuming that you use pilrc and build-prc to make your skins.
+
+Customizing HiRes Fonts
+-----------------------
+To customize OS5 HiRes fonts, you need some way of generating OS5 nfnt
+resources (these differ from pre-OS5 NFNT resources). As far as I know,
+no tool can create these (as of mid-March 2003). As a result, I created 
+readlrfont.c, which is a C program that builds nfnt resources from NFNT
+resources. I'll eventually post a binary on the PalmBible+ sourceforge page. 
+Until then, if you need a binary, post on the forum or send me mail. You can 
+build NFNT resources using pilrc (see below). 
+
+The nfnt resources we use are 0 (Greek), 1 (Hebrew), 2 (Normal), and 3 (Bold).
+
+Customizing LowRes Fonts
+------------------------
+To customize LowRes fonts, you can use pilrc to generate NFNT files.
+The NFNT resources we use are 1437 (Greek), 1438 (Hebrew), 1439 (Normal),
+and 1440 (Bold). Note that lowres fonts are not loaded if the appropriate 
+hires font is available.
+
+Customizing Forms
+-----------------
+If you have a bright idea on how to do the interface differently, and all
+the controls you need are on the page, you can replace the form. This is
+particularly useful with the main form. Please note that many of the functions
+are still available through Graffiti, so just because you remove a popup 
+trigger, doesn't mean you can remove the list that it pops up.
+
+If you change the main form, you probably also need to change the strTitleWidth
+string, which represents the maximum width of the title.

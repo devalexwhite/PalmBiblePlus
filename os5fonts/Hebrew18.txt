@@ -1,0 +1,6383 @@
+// Setting encoding to PBPlus_Hebrew
+// Converted by c:\palmfontconv\topalmtext.exe from c:/winnt/fonts/times.ttf
+
+grayMap -123456789ABCDE#
+fontVersion 2
+fRectHeight 19
+descent 4
+ascent 15
+
+GLYPH 0
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 1
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 2
+// left 1, top 3, height 19, xadvance 7, width 5
+leftKerning 0
+advance     7
+//Processed: xadvance = 7, leftSkip = 0, left = 1, right = 1
+-------
+-------
+-2CDC2-
+-CC-CC-
+-#A-A#-
+-BD-DB-
+-1ACA1-
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+
+GLYPH 3
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 4
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 5
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 6
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 7
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 8
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 9
+// left 0, top 15, height 19, xadvance 4, width 0
+leftKerning 0
+advance     4
+//Processed: xadvance = 4, leftSkip = 0, left = 0, right = 4
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+
+GLYPH 10
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 11
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 12
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 13
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 14
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 15
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 16
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 17
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 18
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 19
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 20
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 21
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 22
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 23
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 24
+// left 2, top 13, height 19, xadvance 18, width 14
+leftKerning 0
+advance     18
+//Processed: xadvance = 18, leftSkip = 0, left = 2, right = 2
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+--B5----B5----B5--
+--D7----D7----D7--
+------------------
+------------------
+------------------
+------------------
+------------------
+
+GLYPH 25
+// left 0, top 15, height 19, xadvance 4, width 0
+leftKerning 0
+advance     4
+//Processed: xadvance = 4, leftSkip = 0, left = 0, right = 4
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+
+GLYPH 26
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 27
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 28
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 29
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 30
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 31
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 32
+// left 0, top 15, height 19, xadvance 4, width 0
+leftKerning 0
+advance     4
+//Processed: xadvance = 4, leftSkip = 0, left = 0, right = 4
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+
+GLYPH 33
+// left 2, top 3, height 19, xadvance 6, width 2
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 2, right = 2
+------
+------
+--C6--
+--#9--
+--E8--
+--D6--
+--B5--
+--A4--
+--82--
+--71--
+--5---
+------
+--B5--
+--D7--
+------
+------
+------
+------
+------
+
+GLYPH 34
+// left 1, top 3, height 19, xadvance 7, width 5
+leftKerning 0
+advance     7
+//Processed: xadvance = 7, leftSkip = 0, left = 1, right = 1
+-------
+-------
+-D7-7D-
+-#8-9#-
+-D6-7D-
+-A3-4A-
+-7--17-
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+
+GLYPH 35
+// left 0, top 3, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+---A--64
+--37--A1
+--64--B-
+--91--A-
+CCECCDDC
+--A--74-
+-47--A--
+CDCCCECC
+-A--19--
+-B--46--
+1A--73--
+47--A---
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 36
+// left 1, top 3, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+--6B#BA61
+-6D-E-9#9
+-EA-E-2#9
+-#C-E--#9
+-A#4E----
+-1D#E----
+--1D#B---
+----##C--
+----E4#B-
+----E-B#-
+-#B-E-B9-
+-BD8E78--
+----E----
+----E----
+---------
+---------
+---------
+
+GLYPH 37
+// left 1, top 3, height 19, xadvance 15, width 14
+leftKerning 0
+advance     15
+//Processed: xadvance = 15, leftSkip = 0, left = 1, right = 0
+---------------
+---------------
+-1BDC1-----91--
+-AC-CA----64---
+-#9-A#---28----
+-#A-A#---9-----
+-9D-DA--72-----
+--9CA1-36------
+-------9--3883-
+------81-2#33#2
+-----54--8#--#8
+----18---9#--#9
+----9----4#33#5
+---62-----7DD8-
+---------------
+---------------
+---------------
+---------------
+---------------
+
+GLYPH 38
+// left 1, top 3, height 19, xadvance 14, width 13
+leftKerning 0
+advance     14
+//Processed: xadvance = 14, leftSkip = 0, left = 1, right = 0
+--------------
+--------------
+----19CEA1----
+----BC-2#8----
+----#A-1#6----
+----ED-97-----
+----9#B4-5##D-
+----9#A---#6--
+--4C4A#3-2C---
+-4#2-2#D-83---
+-CA---9#AB----
+-#B---1E#A---2
+-B#4--5B##A364
+-1AECB7-2B#E7-
+--------------
+--------------
+--------------
+--------------
+--------------
+
+GLYPH 39
+// left 1, top 3, height 19, xadvance 3, width 2
+leftKerning 0
+advance     3
+//Processed: xadvance = 3, leftSkip = 0, left = 1, right = 0
+---
+---
+-D7
+-#8
+-C6
+-A3
+-7-
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+
+GLYPH 40
+// left 0, top 2, height 19, xadvance 5, width 5
+leftKerning 0
+advance     5
+//Processed: xadvance = 5, leftSkip = 0, left = 0, right = 0
+-----
+-----
+72---
+-93--
+-1D1-
+--99-
+--5#-
+--2#4
+--1#8
+---#9
+---#9
+--1#7
+--3#3
+--6D-
+--A6-
+-2B--
+19---
+5----
+-----
+
+GLYPH 41
+// left 1, top 2, height 19, xadvance 6, width 5
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 0
+------
+------
+----36
+---56-
+--3A--
+--D3--
+-5#---
+-BC---
+-EA---
+-#9---
+-#A---
+-DB---
+-9D---
+-3#1--
+--A6--
+--1B1-
+---181
+-----5
+------
+
+GLYPH 42
+// left 1, top 3, height 19, xadvance 8, width 6
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 1, right = 1
+--------
+--------
+---7D---
+-D9485E-
+-4999A5-
+-4A97A5-
+-D8475D-
+---8E---
+---6D---
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 43
+// left 0, top 5, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+----E----
+----E----
+----E----
+----E----
+CCCC#CCCC
+----E----
+----E----
+----E----
+----E----
+---------
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 44
+// left 1, top 13, height 19, xadvance 6, width 4
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 1
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+-7EB1-
+-B##8-
+--1#7-
+--9A--
+-53---
+------
+------
+
+GLYPH 45
+// left 1, top 10, height 19, xadvance 6, width 4
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 1
+------
+------
+------
+------
+------
+------
+------
+------
+------
+-####-
+-2222-
+------
+------
+------
+------
+------
+------
+------
+------
+
+GLYPH 46
+// left 1, top 13, height 19, xadvance 4, width 2
+leftKerning 0
+advance     4
+//Processed: xadvance = 4, leftSkip = 0, left = 1, right = 1
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+-B5-
+-D7-
+----
+----
+----
+----
+----
+
+GLYPH 47
+// left 0, top 3, height 19, xadvance 5, width 5
+leftKerning 0
+advance     5
+//Processed: xadvance = 5, leftSkip = 0, left = 0, right = 0
+-----
+-----
+----A
+---46
+---91
+---A-
+--55-
+--A--
+-19--
+-64--
+-A---
+19---
+73---
+A----
+-----
+-----
+-----
+-----
+-----
+
+GLYPH 48
+// left 1, top 3, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---8CC5--
+--A9--D5-
+-4#1--6E-
+-AD---2#4
+-DB----#7
+-#A----#9
+-#9----#9
+-EA---1#7
+-BC---3#4
+-5#1--6E-
+--C8-1D5-
+--1ACC5--
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 49
+// left 1, top 3, height 19, xadvance 8, width 5
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 1, right = 2
+--------
+--------
+---3D---
+--7##---
+--1B#---
+---9#---
+---9#---
+---9#---
+---9#---
+---9#---
+---9#---
+---9#---
+---9#---
+--5D#7--
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 50
+// left 0, top 3, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+-2B##B2--
+1C526#E1-
+71---5#8-
+------#8-
+-----1#5-
+-----6D--
+-----D3--
+----96---
+---76----
+--77-----
+-89222382
+B######B-
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 51
+// left 1, top 3, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+--6ADE7--
+-52--7#7-
+------#7-
+-----2D--
+----2C2--
+---6D#E2-
+-----8#B-
+------D#-
+------AE-
+------B9-
+-DA--4D1-
+-9#EA81--
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 52
+// left 0, top 3, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 1
+---------
+---------
+-----C9--
+----7#9--
+---39#9--
+---B-#9--
+--83-#9--
+-38--#9--
+-B---#9--
+93---#9--
+########-
+22222#A2-
+-----#9--
+-----#9--
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 53
+// left 1, top 3, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---C###6-
+--35222--
+--8------
+-1EA4----
+-7###B1--
+--15D#D--
+-----D#6-
+-----4#9-
+------#7-
+-----2#2-
+-D6--A6--
+-8#CA3---
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 54
+// left 1, top 3, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+----1985-
+---4D3---
+--4#3----
+--E8-----
+-7#6ADA2-
+-CE3-2EE1
+-#A---5#7
+-#A---1#9
+-DB----#7
+-8#1--2#1
+-1D9--A5-
+--2BDB6--
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 55
+// left 0, top 3, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 1
+---------
+---------
+-7#####E-
+-A422299-
+21----C4-
+-----1E--
+-----79--
+-----C4--
+----1E---
+----69---
+----B4---
+---1E----
+---69----
+---B4----
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 56
+// left 1, top 3, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+--8DCD5--
+-9D1-5#4-
+-#A---#9-
+-DE1-3#4-
+-3#D2B5--
+--3E#5---
+--59D#6--
+-5E--C#6-
+-EA---EE-
+-#A---AE-
+-8#2-1E8-
+--7DCC7--
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 57
+// left 1, top 3, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+--2BCD7--
+-2E3-1E8-
+-AB---6#2
+-E9---2#7
+-#B----#9
+-DE----#8
+-5#9--7#5
+--5CC8A#1
+-----1E7-
+-----CB--
+---3C9---
+-CDA3----
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 58
+// left 2, top 7, height 19, xadvance 5, width 2
+leftKerning 0
+advance     5
+//Processed: xadvance = 5, leftSkip = 0, left = 2, right = 1
+-----
+-----
+-----
+-----
+-----
+-----
+--D6-
+--B5-
+-----
+-----
+-----
+-----
+--B5-
+--D7-
+-----
+-----
+-----
+-----
+-----
+
+GLYPH 59
+// left 1, top 7, height 19, xadvance 6, width 4
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 1
+------
+------
+------
+------
+------
+------
+---D6-
+---B5-
+------
+------
+------
+------
+-3DD5-
+-4##E-
+---AD-
+---B3-
+-25---
+------
+------
+
+GLYPH 60
+// left 0, top 5, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+B4-------
+17B6-----
+---6B81--
+-----4A92
+------2BA
+----4A82-
+--6B6----
+8A4------
+2--------
+---------
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 61
+// left 0, top 7, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+CCCCCCCCC
+---------
+---------
+CCCCCCCCC
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 62
+// left 0, top 5, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+-------4A
+-----6B7-
+--18B5---
+3AA3-----
+AB3------
+-18B5----
+----6B71-
+------4B9
+--------2
+---------
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 63
+// left 1, top 3, height 19, xadvance 8, width 7
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 1, right = 0
+--------
+--------
+--9CCC4-
+-AC--7#2
+-#C--1#8
+-AD--1#8
+-----8#2
+----5#6-
+---2E5--
+---A6---
+---E1---
+---5----
+---B6---
+---D6---
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 64
+// left 1, top 3, height 19, xadvance 18, width 17
+leftKerning 0
+advance     18
+//Processed: xadvance = 18, leftSkip = 0, left = 1, right = 0
+------------------
+------------------
+------5ACBCD93----
+----4D92----7#9---
+---7#4-------3#8--
+--5#4---------8#1-
+-1#A---5DB4A4-2#6-
+-7#3--7E3-7#1--#9-
+-CE--5#5--8C---#8-
+-#B--EC---D7--3#5-
+-#9-5#5--4#3--9E--
+-EA-8#1--DE--2#6--
+-BD-8#1-4EA-2D9---
+-5#22EC5-B#BA4--A1
+--CB----------1C7-
+--1E8--------4E9--
+---1BB3----29E6---
+-----39CBCCB6-----
+------------------
+
+GLYPH 65
+// left 0, top 3, height 19, xadvance 13, width 13
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 0, right = 0
+-------------
+-------------
+------B------
+-----7#3-----
+-----D#A-----
+----79A#1----
+----E23#8----
+---7B--CE----
+---E4--6#6---
+--7EAAAA#D---
+--E2----A#3--
+-68-----4#B--
+-D1------##5-
+D#EC----D###D
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 66
+// left 0, top 3, height 19, xadvance 12, width 11
+leftKerning 0
+advance     12
+//Processed: xadvance = 12, leftSkip = 0, left = 0, right = 1
+------------
+------------
+C#####EB3---
+-2#A1-3C#4--
+--#9----ED--
+--#9----A#--
+--#9----CD--
+--#9---7#6--
+--#ECC##A---
+--#9---4DD1-
+--#9----3#8-
+--#9-----#8-
+--#9----9#2-
+59#EA9ACA2--
+------------
+------------
+------------
+------------
+------------
+
+GLYPH 67
+// left 1, top 3, height 19, xadvance 12, width 11
+leftKerning 0
+advance     12
+//Processed: xadvance = 12, leftSkip = 0, left = 1, right = 0
+------------
+------------
+----8CCB92A-
+--2D7---1B#-
+--D8------D-
+-7#1------5-
+-CC---------
+-#A---------
+-#9---------
+-DB---------
+-9#---------
+-1#7------52
+--4#7----65-
+---2ADCBA3--
+------------
+------------
+------------
+------------
+------------
+
+GLYPH 68
+// left 0, top 3, height 19, xadvance 13, width 12
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 0, right = 1
+-------------
+-------------
+C#####EC81---
+-2#B2137E#4--
+--#9----2EE1-
+--#9-----4#8-
+--#9------DD-
+--#9------A#-
+--#9------A#-
+--#9------BC-
+--#9-----1#7-
+--#9-----9E--
+--#9----9E2--
+59#EA99B7----
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 69
+// left 0, top 3, height 19, xadvance 11, width 11
+leftKerning 0
+advance     11
+//Processed: xadvance = 11, leftSkip = 0, left = 0, right = 0
+-----------
+-----------
+8E#######9-
+-1#A111147-
+--#9-------
+--#9-------
+--#9---2#9-
+--#ECCC##9-
+--#9---6#9-
+--#9----#9-
+--#9-------
+--#9-----15
+--#A-----B1
+39##AAAAEC-
+-----------
+-----------
+-----------
+-----------
+-----------
+
+GLYPH 70
+// left 0, top 3, height 19, xadvance 10, width 10
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 0
+----------
+----------
+C########-
+-1#A1112B-
+--#9----2-
+--#9------
+--#9--2#9-
+--#ECC##9-
+--#9--4#9-
+--#9---#9-
+--#9------
+--#9------
+-1#B------
+CE##C-----
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 71
+// left 1, top 3, height 19, xadvance 13, width 12
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 1, right = 0
+-------------
+-------------
+----7CCCB72#9
+--1C91---7##9
+--C9------4#9
+-5#1-------59
+-CC----------
+-#A-----CDEEC
+-#A------3#C-
+-DD-------#9-
+-8#3------#9-
+--EC------#9-
+--2EC2---2#9-
+----7CCCCB6--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 72
+// left 0, top 3, height 19, xadvance 12, width 12
+leftKerning 0
+advance     12
+//Processed: xadvance = 12, leftSkip = 0, left = 0, right = 0
+------------
+------------
+C###C--C###C
+-2#B----2#B-
+--#9-----#9-
+--#9-----#9-
+--#9-----#9-
+--#9-----#9-
+--#ECCCCC#9-
+--#9-----#9-
+--#9-----#9-
+--#9-----#9-
+-1#A----1#A-
+CE##C--CE##C
+------------
+------------
+------------
+------------
+------------
+
+GLYPH 73
+// left 0, top 3, height 19, xadvance 5, width 5
+leftKerning 0
+advance     5
+//Processed: xadvance = 5, leftSkip = 0, left = 0, right = 0
+-----
+-----
+C###C
+-1#B-
+--#9-
+--#9-
+--#9-
+--#9-
+--#9-
+--#9-
+--#9-
+--#9-
+-2#B-
+C###C
+-----
+-----
+-----
+-----
+-----
+
+GLYPH 74
+// left 0, top 3, height 19, xadvance 6, width 6
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 0
+------
+------
+-C###C
+--1#B-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+1--#7-
+#6-#1-
+8E94--
+------
+------
+------
+------
+------
+
+GLYPH 75
+// left 0, top 3, height 19, xadvance 13, width 13
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 0, right = 0
+-------------
+-------------
+C###C--D##D--
+-2#B---2E4---
+--#9--1C2----
+--#9-2D3-----
+--#92C2------
+--#CE4-------
+--#BD#3------
+--#91D#4-----
+--#9-1D#5----
+--#9--1D#6---
+-1#B---1##91-
+CE##C--D####C
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 76
+// left 0, top 3, height 19, xadvance 10, width 10
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 0
+----------
+----------
+C###D-----
+-2#B------
+--#9------
+--#9------
+--#9------
+--#9------
+--#9------
+--#9------
+--#9------
+--#9-----6
+--#A----83
+59##CBBDE-
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 77
+// left 0, top 3, height 19, xadvance 15, width 15
+leftKerning 0
+advance     15
+//Processed: xadvance = 15, leftSkip = 0, left = 0, right = 0
+---------------
+---------------
+C###1------3##C
+-2##6------B#B-
+--#ED-----3D#9-
+--#A#3----B5#9-
+--#9AA---3D-#9-
+--#94#1--B5-#9-
+--#9-#6-3D--#9-
+--#9-AD-B5--#9-
+--#9-4#6D---#9-
+--#9--##6---#9-
+-2#A--AD---2#B-
+CE##--46--CE##C
+---------------
+---------------
+---------------
+---------------
+---------------
+
+GLYPH 78
+// left -1, top 3, height 19, xadvance 12, width 13
+leftKerning -1
+advance     12
+//Processed: xadvance = 13, leftSkip = 0, left = 0, right = 0
+-------------
+-------------
+8E##E1---CE##
+--7##B----2#A
+---###7----#9
+---#AC#3---#9
+---#91ED---#9
+---#9-4#9--#9
+---#9--7#5-#9
+---#9---A#2#9
+---#9----CC#9
+---#9----1E#9
+--2#A-----4#9
+-CE##------79
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 79
+// left 1, top 3, height 19, xadvance 13, width 11
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 1, right = 1
+-------------
+-------------
+---19CBC91---
+--3E5---5E3--
+-1E6-----6E1-
+-8E-------#8-
+-DB-------CD-
+-#A-------A#-
+-#A-------A#-
+-DC-------BC-
+-8#-------E7-
+-1E7-----6E1-
+--4E5---5E3--
+---29CCC91---
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 80
+// left 0, top 3, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+C####EA1-
+-2#B24EE1
+--#9--4#7
+--#9---#9
+--#9--1#7
+--#9--BE1
+--#DBCB2-
+--#9-----
+--#9-----
+--#9-----
+-2#B-----
+C###C----
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 81
+// left 1, top 3, height 19, xadvance 13, width 11
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 1, right = 1
+-------------
+-------------
+---18CBC91---
+--2D5---6E2--
+--D7-----8D--
+-7#------1#7-
+-CC-------CC-
+-#A-------A#-
+-#A-------9#-
+-EA-------AE-
+-BD-------DA-
+-5#2-----1#4-
+--CB-----AA--
+--1BA2-2A9---
+----4D##4----
+-----1B#B----
+-------7#B1--
+--------17CC-
+-------------
+
+GLYPH 82
+// left 0, top 3, height 19, xadvance 11, width 12
+leftKerning 0
+advance     11
+//Processed: xadvance = 12, leftSkip = 0, left = 0, right = 0
+------------
+------------
+C#####C6----
+-2#B129#7---
+--#9---DE---
+--#9---A#---
+--#9---DC---
+--#9-19#3---
+--#ED#B1----
+--#9-D#2----
+--#9-3#D----
+--#9--6#A---
+-2#A---A#9--
+CE##C---D##7
+------------
+------------
+------------
+------------
+------------
+
+GLYPH 83
+// left 1, top 3, height 19, xadvance 10, width 8
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 1, right = 1
+----------
+----------
+--7DCB693-
+-8E1--8#3-
+-EA----C3-
+-EE2---63-
+-7#E5-----
+--7##C2---
+---2B##6--
+-----5E#3-
+-8----4#9-
+-D-----#8-
+-#A1--7#1-
+-A5ABDB3--
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 84
+// left 1, top 3, height 19, xadvance 11, width 10
+leftKerning 0
+advance     11
+//Processed: xadvance = 11, leftSkip = 0, left = 1, right = 0
+-----------
+-----------
+-##CC#ECC#A
+-#4--#9--29
+-A---#9---4
+-----#9----
+-----#9----
+-----#9----
+-----#9----
+-----#9----
+-----#9----
+-----#9----
+----2#B----
+---CE##C---
+-----------
+-----------
+-----------
+-----------
+-----------
+
+GLYPH 85
+// left 0, top 3, height 19, xadvance 12, width 12
+leftKerning 0
+advance     12
+//Processed: xadvance = 12, leftSkip = 0, left = 0, right = 0
+------------
+------------
+C###C---C##D
+-2#B-----B#1
+--#9-----9#-
+--#9-----9#-
+--#9-----9#-
+--#9-----9#-
+--#9-----9#-
+--#9-----9#-
+--EA-----BE-
+--CD-----EB-
+--3#6---A#3-
+---3BCCEB2--
+------------
+------------
+------------
+------------
+------------
+
+GLYPH 86
+// left 0, top 3, height 19, xadvance 13, width 13
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 0, right = 0
+-------------
+-------------
+D##EB----E##D
+-B#1-----1#6-
+-4#5-----3B--
+--CD-----94--
+--4#6----D---
+---CE---67---
+---4#7--C1---
+----C#12A----
+----4#993----
+-----C#C-----
+-----4#6-----
+------B------
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 87
+// left 0, top 3, height 19, xadvance 17, width 17
+leftKerning 0
+advance     17
+//Processed: xadvance = 17, leftSkip = 0, left = 0, right = 0
+-----------------
+-----------------
+D##D-C###D---D##C
+-C#---6##-----#4-
+-5#4---C#3---3B--
+-1#9---6#8---84--
+--BE---9#E---C---
+--6#3-1D8#4-39---
+--1#8-772#9-83---
+---BD-D--C#-B----
+---6#88--7#97----
+---1##1--1##2----
+----BA----BC-----
+----63----56-----
+-----------------
+-----------------
+-----------------
+-----------------
+-----------------
+
+GLYPH 88
+// left 0, top 3, height 19, xadvance 12, width 12
+leftKerning 0
+advance     12
+//Processed: xadvance = 12, leftSkip = 0, left = 0, right = 0
+------------
+------------
+D###D---C##C
+-3E#1---1E3-
+--5#9---A3--
+---A#4-A4---
+---1EE96----
+----6#D-----
+----4E#7----
+---1C1B#3---
+---C3--CD1--
+--88----CB--
+-7#1----1#8-
+E##D---CE##D
+------------
+------------
+------------
+------------
+------------
+
+GLYPH 89
+// left 0, top 3, height 19, xadvance 12, width 12
+leftKerning 0
+advance     12
+//Processed: xadvance = 12, leftSkip = 0, left = 0, right = 0
+------------
+------------
+D###D---C##D
+-7##1----#5-
+--A#7---57--
+--1E#1--B---
+---5#A-75---
+----A#5A----
+----1E#3----
+-----9#-----
+-----9#-----
+-----9#-----
+-----B#1----
+----D##EC---
+------------
+------------
+------------
+------------
+------------
+
+GLYPH 90
+// left 0, top 3, height 19, xadvance 10, width 10
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 0
+----------
+----------
+-#ECCCC##6
+-A----3#B-
+-4----DE1-
+-----8#5--
+----3#A---
+----DE1---
+---8#5----
+--3#A-----
+--DE1----1
+-8#4-----6
+3#9-----49
+D#CCCCCD#6
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 91
+// left 0, top 3, height 19, xadvance 6, width 5
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 1
+------
+------
+6CC#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+6CC#9-
+------
+
+GLYPH 92
+// left 0, top 3, height 19, xadvance 5, width 5
+leftKerning 0
+advance     5
+//Processed: xadvance = 5, leftSkip = 0, left = 0, right = 0
+-----
+-----
+A----
+73---
+19---
+-A---
+-64--
+-19--
+--A--
+--55-
+---A-
+---91
+---46
+----A
+-----
+-----
+-----
+-----
+-----
+
+GLYPH 93
+// left 1, top 3, height 19, xadvance 6, width 5
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 0
+------
+------
+-#ECC1
+-#9---
+-#9---
+-#9---
+-#9---
+-#9---
+-#9---
+-#9---
+-#9---
+-#9---
+-#9---
+-#9---
+-#9---
+-#9---
+-#9---
+-#ECC1
+------
+
+GLYPH 94
+// left 0, top 3, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+---49---
+---BA3--
+--841B--
+-2A--66-
+-B1---B1
+66----2A
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 95
+// left 0, top 18, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+CCCCCCCCC
+---------
+
+GLYPH 96
+// left 1, top 3, height 19, xadvance 6, width 3
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 2
+------
+------
+-9#1--
+--B6--
+---8--
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+
+GLYPH 97
+// left 1, top 7, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+--8CDD3--
+-7#1-DD--
+-7D--A#--
+---27C#--
+--98-9#--
+-BB--9#--
+-#C--C#-1
+-6EC88#8-
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 98
+// left -1, top 3, height 19, xadvance 9, width 9
+leftKerning -1
+advance     9
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 1
+----------
+----------
+16C9------
+-2#9------
+--#9------
+--#9------
+--#A7BE8--
+--#C--5#7-
+--#9---CD-
+--#9---A#-
+--#9---AE-
+--#9---D9-
+--#C--6E1-
+--3BEBA1--
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 99
+// left 1, top 7, height 19, xadvance 8, width 7
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 1, right = 0
+--------
+--------
+--------
+--------
+--------
+--------
+--4CCD5-
+-4#2-7E-
+-CB-----
+-#9-----
+-#B-----
+-C#1--5-
+-5#C357-
+--6E#8--
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 100
+// left 1, top 3, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 10, leftSkip = 0, left = 1, right = 0
+----------
+----------
+-----39#--
+------B#--
+------9#--
+------9#--
+--2BCCB#--
+-1E5-1##--
+-9C---A#--
+-EA---9#--
+-#A---9#--
+-DD---9#--
+-6#7--C#2-
+--6EC8AC71
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 101
+// left 1, top 7, height 19, xadvance 8, width 7
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 1, right = 0
+--------
+--------
+--------
+--------
+--------
+--------
+--4CCD6-
+-4D1-2#4
+-CECCCE7
+-#A-----
+-#D-----
+-C#3---5
+-5#E5391
+--5D#C2-
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 102
+// left 1, top 3, height 19, xadvance 6, width 7
+leftKerning 0
+advance     6
+//Processed: xadvance = 8, leftSkip = 0, left = 1, right = 0
+--------
+--------
+---3ACE6
+--2#2-8D
+--7#----
+--9#----
+-CE#CC--
+--9#----
+--9#----
+--9#----
+--9#----
+--9#----
+--B#1---
+-C##EC--
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 103
+// left 1, top 7, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+---ADE#EB
+--AD-1#D-
+--#9--A#-
+--DB--AE-
+--3E2-D7-
+--19BC7--
+--C5221--
+--7E####6
+--B2---3#
+-8#----1D
+-E#6---94
+-2AEDA82-
+---------
+
+GLYPH 104
+// left -1, top 3, height 19, xadvance 9, width 10
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 1, left = 0, right = 0
+---------
+---------
+6C9------
+2#9------
+-#9------
+-#9------
+-#95AEC1-
+-#D2-3#7-
+-#9---#9-
+-#9---#9-
+-#9---#9-
+-#9---#9-
+-#9---#A-
+7#E5-7#E5
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 105
+// left 0, top 3, height 19, xadvance 5, width 5
+leftKerning 0
+advance     5
+//Processed: xadvance = 5, leftSkip = 0, left = 0, right = 0
+-----
+-----
+--D7-
+--A5-
+-----
+-----
+-6B9-
+-1#9-
+--#9-
+--#9-
+--#9-
+--#9-
+--#9-
+-7#E5
+-----
+-----
+-----
+-----
+-----
+
+GLYPH 106
+// left -1, top 3, height 19, xadvance 5, width 5
+leftKerning -1
+advance     5
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 1
+------
+------
+---D7-
+---A5-
+------
+------
+--6B9-
+--2#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#7-
+731#1-
+B#A4--
+------
+
+GLYPH 107
+// left 0, top 3, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+4A#------
+-B#------
+-9#------
+-9#------
+-9#--D#D-
+-9#--34--
+-9#-52---
+-9#95----
+-9#6E1---
+-9#-7C---
+-A#--99--
+5E#6-6#95
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 108
+// left 0, top 3, height 19, xadvance 5, width 5
+leftKerning 0
+advance     5
+//Processed: xadvance = 5, leftSkip = 0, left = 0, right = 0
+-----
+-----
+-6B9-
+-2#9-
+--#9-
+--#9-
+--#9-
+--#9-
+--#9-
+--#9-
+--#9-
+--#9-
+--#9-
+-7#E5
+-----
+-----
+-----
+-----
+-----
+
+GLYPH 109
+// left -1, top 7, height 19, xadvance 14, width 15
+leftKerning 0
+advance     14
+//Processed: xadvance = 14, leftSkip = 1, left = 0, right = 0
+--------------
+--------------
+--------------
+--------------
+--------------
+--------------
+7C95AEC15AEB--
+2#C4-3#B3-4#7-
+-#9---#9---#9-
+-#9---#9---#9-
+-#9---#9---#9-
+-#9---#9---#9-
+-#9---#9---#9-
+7#E5-7#E518#D3
+--------------
+--------------
+--------------
+--------------
+--------------
+
+GLYPH 110
+// left -1, top 7, height 19, xadvance 9, width 10
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 1, left = 0, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+5C949EB1-
+-#C2-3#7-
+-#9---#9-
+-#9---#9-
+-#9---#9-
+-#9---#9-
+-#9---#A-
+7#E5-7#E5
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 111
+// left 1, top 7, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+--3BBD91-
+-2E2-1DC-
+-AB---5#5
+-#9---1#9
+-#B----#8
+-B#---1#4
+-3#9--8B-
+--4CDB9--
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 112
+// left 0, top 7, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+4B#4ADD6-
+-A#6--C#3
+-9#---4#8
+-9#----#9
+-9#----#7
+-9#---3#3
+-9#5--B9-
+-9#9CC7--
+-9#------
+-9#------
+-9#------
+5E#7-----
+---------
+
+GLYPH 113
+// left 1, top 7, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+--2BCD7D-
+-2E5--D#-
+-AD---9#-
+-EA---9#-
+-#A---9#-
+-DD---9#-
+-7#5--C#-
+--8#B6A#-
+------9#-
+------9#-
+------9#-
+-----5E#7
+---------
+
+GLYPH 114
+// left -1, top 7, height 19, xadvance 6, width 7
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 1, left = 0, right = 0
+------
+------
+------
+------
+------
+------
+5C96EC
+-#D123
+-#9---
+-#9---
+-#9---
+-#9---
+-#A---
+7#E6--
+------
+------
+------
+------
+------
+
+GLYPH 115
+// left 1, top 7, height 19, xadvance 7, width 6
+leftKerning 0
+advance     7
+//Processed: xadvance = 7, leftSkip = 0, left = 1, right = 0
+-------
+-------
+-------
+-------
+-------
+-------
+-3CC##6
+-DB-1E6
+-#D--55
+-5#D6--
+--19#D1
+-8--4#8
+-#4-1#7
+-##CE9-
+-------
+-------
+-------
+-------
+-------
+
+GLYPH 116
+// left 0, top 4, height 19, xadvance 5, width 6
+leftKerning 0
+advance     5
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 0
+------
+------
+------
+--2---
+-39---
+1D9---
+A#ECC-
+-#9---
+-#9---
+-#9---
+-#9---
+-#9---
+-EC-6-
+-6#D3-
+------
+------
+------
+------
+------
+
+GLYPH 117
+// left -1, top 7, height 19, xadvance 8, width 10
+leftKerning -1
+advance     8
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 0
+----------
+----------
+----------
+----------
+----------
+----------
+4E#9-B##--
+-1#9--A#--
+--#9--9#--
+--#9--9#--
+--#9--9#--
+--#9--9#--
+--EB-1C#--
+--6#B59D61
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 118
+// left 0, top 7, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+D##D--C#B
+-B#1--1B-
+-3#6--83-
+--BD--A--
+--3#455--
+---CCA---
+---4#6---
+----B----
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 119
+// left 0, top 7, height 19, xadvance 12, width 13
+leftKerning 0
+advance     12
+//Processed: xadvance = 13, leftSkip = 0, left = 0, right = 0
+-------------
+-------------
+-------------
+-------------
+-------------
+-------------
+D##-D##D--D#1
+-C#--A#1--17-
+-5#2-4#6--71-
+--#6-9CD--8--
+--BA294#472--
+--5DA1-DB9---
+--1#8--6#4---
+---A----C----
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 120
+// left 0, top 7, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+--------
+--------
+--------
+--------
+D##D-##A
+-8#42E3-
+--B#91--
+---D3---
+--1BD1--
+-1B18D1-
+-C3-1#C1
+E#B-C##E
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 121
+// left 0, top 7, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+###D--D#B
+3##1--1D-
+-7#6--76-
+--ED--C--
+--6#449--
+---DCB2--
+---4#B---
+----B5---
+----A----
+---28----
+AB2A2----
+B#C5-----
+---------
+
+GLYPH 122
+// left 0, top 7, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+--------
+--------
+--------
+--------
+#ECCC##2
+E1--5#6-
+4--2#A--
+---CD---
+--9#2---
+-5#6--1-
+2#A---6-
+D#9999E-
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 123
+// left 2, top 2, height 19, xadvance 9, width 5
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 2, right = 2
+---------
+---------
+--583----
+----C4---
+----AD---
+----C#---
+----#D---
+----DA---
+----4B---
+-----37--
+-----73--
+----8A---
+----#B---
+----EE---
+----B#---
+----AB---
+---2C1---
+--55-----
+---------
+
+GLYPH 124
+// left 1, top 3, height 19, xadvance 3, width 1
+leftKerning 0
+advance     3
+//Processed: xadvance = 3, leftSkip = 0, left = 1, right = 1
+---
+---
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+---
+
+GLYPH 125
+// left 2, top 2, height 19, xadvance 8, width 5
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 2, right = 1
+--------
+--------
+-----77-
+----7C--
+----EA--
+----#C--
+----D#--
+----AD--
+----C4--
+--662---
+--166---
+----B8--
+----B#--
+----EE--
+----#B--
+----CA--
+----4D--
+-----36-
+--------
+
+GLYPH 126
+// left 0, top 9, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+2BC71---5
+A118E7--9
+6---17CB2
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 127
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 128
+// left 0, top 3, height 19, xadvance 10, width 10
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 0
+----------
+----------
+---6BBEB5-
+--9C--1E#-
+-4#4---A#-
+-BE-------
+-EB-------
+A#ECCCB---
+A#ECCC7---
+-#A-------
+-DC-------
+-7#1----6-
+--D9--3D7-
+--1ACCC5--
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 129
+// left -1, top 3, height 19, xadvance 8, width 10
+leftKerning -1
+advance     8
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 0
+----------
+----------
+---D6-D7--
+---A5-A5--
+----------
+----------
+4E#9-A##--
+-1#9--A#--
+--#9--9#--
+--#9--9#--
+--#9--9#--
+--#9--9#--
+--EB-1D#--
+--5ECAAD61
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 130
+// left 2, top 13, height 19, xadvance 7, width 4
+leftKerning 0
+advance     7
+//Processed: xadvance = 7, leftSkip = 0, left = 2, right = 1
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+--7EB1-
+--B##8-
+---1#7-
+---9A--
+--53---
+-------
+-------
+
+GLYPH 131
+// left 0, top 3, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+------7DA
+-----487D
+-----C4--
+----5#---
+---9D#C3-
+----AB---
+----D8---
+----#4---
+---4#----
+---7C----
+---A8----
+---D4----
+---E-----
+--39-----
+7472-----
+CA4------
+---------
+
+GLYPH 132
+// left 0, top 13, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+6DA16DA1
+9##89##8
+--#7--#7
+-6C--6C-
+-5---4--
+--------
+--------
+
+GLYPH 133
+// left 2, top 13, height 19, xadvance 18, width 14
+leftKerning 0
+advance     18
+//Processed: xadvance = 18, leftSkip = 0, left = 2, right = 2
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+--B5----B5----B5--
+--D7----D7----D7--
+------------------
+------------------
+------------------
+------------------
+------------------
+
+GLYPH 134
+// left 0, top 3, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+----C5---
+----#9---
+----#6---
+----#2---
+2E#B#4##3
+1C9-#14C2
+----#5---
+---1#9---
+----#6---
+----#3---
+----#1---
+----#1---
+----#----
+----#----
+----#----
+----#----
+---------
+
+GLYPH 135
+// left 1, top 3, height 19, xadvance 8, width 6
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 1, right = 1
+--------
+--------
+---6D---
+---8#1--
+---3#6--
+-DE7##D-
+-1-4#61-
+---7#3--
+---1#7--
+----#9--
+---1#8--
+---5#5--
+---7#3--
+-ADC##B-
+-DB2##D-
+---3#6--
+---8#1--
+---6D---
+--------
+
+GLYPH 136
+// left 0, top 3, height 19, xadvance 6, width 6
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 0
+------
+------
+-2#E1-
+-A5A8-
+34--71
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+
+GLYPH 137
+// left 1, top 3, height 19, xadvance 18, width 16
+leftKerning 0
+advance     18
+//Processed: xadvance = 18, leftSkip = 0, left = 1, right = 1
+------------------
+------------------
+-1BCB1---3A-------
+-AC-CA---B1-------
+-#A-A#--85--------
+-#A-A#-39---------
+-9D-DA-B----------
+--9CA-94----------
+-----484BC8-6CB7--
+----1B3#4-E##B-58-
+----A38#--A##6--E-
+---57-9#--A##6--#-
+--1B--4#3-D##A-4A-
+--A2---6DCA18EC9--
+------------------
+------------------
+------------------
+------------------
+------------------
+
+GLYPH 138
+// left 1, top 0, height 19, xadvance 10, width 8
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 1, right = 1
+---5EC----
+----------
+--7DCB693-
+-8E1--8#3-
+-EA----C3-
+-EE2---63-
+-7#E5-----
+--7##C2---
+---2B##6--
+-----5E#3-
+-8----4#9-
+-D-----#8-
+-#A1--7#1-
+-A5ABDB3--
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 139
+// left 1, top 7, height 19, xadvance 6, width 4
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 1
+------
+------
+------
+------
+------
+------
+---28-
+---C1-
+--B8--
+-9E1--
+-8#1--
+--B8--
+---C1-
+---28-
+------
+------
+------
+------
+------
+
+GLYPH 140
+// left 1, top 3, height 19, xadvance 16, width 15
+leftKerning 0
+advance     16
+//Processed: xadvance = 16, leftSkip = 0, left = 1, right = 0
+----------------
+----------------
+---4BDCE######B-
+--7#5---D#---59-
+-2#7----A#----3-
+-8#-----9#------
+-DC-----9#--B#--
+-#A-----9#CD##--
+-#A-----9#--D#--
+-DB-----9#--A#--
+-9E-----9#------
+-2#4----9#-----6
+--5E2---C#----A3
+---3A98B##CBBEE-
+----------------
+----------------
+----------------
+----------------
+----------------
+
+GLYPH 141
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 142
+// left 0, top 5, height 19, xadvance 13, width 13
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 0, right = 0
+-------------
+-------------
+-------------
+-------------
+----3D#D3----
+----E###E----
+----E###E----
+-9#EE###E#E4-
+9###########-
+C###########2
+9####C#A###E-
+1A#D4C#39#D4-
+----2##B-----
+--27D###C61--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 143
+// left 2, top 4, height 19, xadvance 13, width 9
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 2, right = 2
+-------------
+-------------
+-------------
+--DCCCCCCCD--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--E-------E--
+--ECCCCCCCE--
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 144
+// left 0, top 4, height 19, xadvance 11, width 11
+leftKerning 0
+advance     11
+//Processed: xadvance = 11, leftSkip = 0, left = 0, right = 0
+-----------
+-----------
+-----------
+-----------
+-----B4----
+----6##3---
+---5###E2--
+--8#####E2-
+-8#######E1
+-#########9
+1###E#E###9
+-7#D6#C7#D2
+---1C##6---
+-4D#####EB-
+-----------
+-----------
+-----------
+-----------
+-----------
+
+GLYPH 145
+// left 2, top 3, height 19, xadvance 7, width 4
+leftKerning 0
+advance     7
+//Processed: xadvance = 7, leftSkip = 0, left = 2, right = 1
+-------
+-------
+---2---
+--4C---
+--D9---
+--#ED3-
+--6EE3-
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+
+GLYPH 146
+// left 1, top 3, height 19, xadvance 6, width 4
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 1
+------
+------
+-8#C1-
+-8D#9-
+---#6-
+--8A--
+--3---
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+
+GLYPH 147
+// left 1, top 3, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+--2---1--
+-4C--4C--
+-DA--DA--
+-#EC2#EC2
+-6EE36EE3
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 148
+// left 0, top 3, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+8#C17#C1
+8D#88D#8
+--#6--#6
+-7A--7A-
+-3---3--
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 149
+// left 1, top 7, height 19, xadvance 6, width 4
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 1
+------
+------
+------
+------
+------
+------
+-4EE4-
+-E##E-
+-E##E-
+-5EE4-
+------
+------
+------
+------
+------
+------
+------
+------
+------
+
+GLYPH 150
+// left 0, top 10, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+CCCCCCCCC
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 151
+// left 0, top 10, height 19, xadvance 18, width 18
+leftKerning 0
+advance     18
+//Processed: xadvance = 18, leftSkip = 0, left = 0, right = 0
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+CCCCCCCCCCCCCCCCCC
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+
+GLYPH 152
+// left 0, top 3, height 19, xadvance 5, width 5
+leftKerning 0
+advance     5
+//Processed: xadvance = 5, leftSkip = 0, left = 0, right = 0
+-----
+-----
+7EA15
+429C5
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+
+GLYPH 153
+// left 0, top 3, height 19, xadvance 17, width 17
+leftKerning 0
+advance     17
+//Processed: xadvance = 17, leftSkip = 0, left = 0, right = 0
+-----------------
+-----------------
+9DC#ED7B##3---C#D
+6--#9-5-##C--3##-
+---#9---#A#5-8A#-
+---#9---#99D179#-
+---#9---#92#C29#-
+---#A---#9-CB-A#-
+--DED--AED-54-DEC
+-----------------
+-----------------
+-----------------
+-----------------
+-----------------
+-----------------
+-----------------
+-----------------
+-----------------
+-----------------
+
+GLYPH 154
+// left 1, top 3, height 19, xadvance 7, width 6
+leftKerning 0
+advance     7
+//Processed: xadvance = 7, leftSkip = 0, left = 1, right = 0
+-------
+-------
+-64--52
+--C787-
+--2#C--
+-------
+-3CC##6
+-DB-1E6
+-#D--55
+-6#D6--
+--2A#D1
+-8--5#8
+-#4-1#7
+-##CE9-
+-------
+-------
+-------
+-------
+-------
+
+GLYPH 155
+// left 0, top 7, height 19, xadvance 6, width 5
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 1
+------
+------
+------
+------
+------
+------
+-91---
+-3B---
+--B9--
+--3#7-
+--2#7-
+--B9--
+-3B---
+-91---
+------
+------
+------
+------
+------
+
+GLYPH 156
+// left 1, top 7, height 19, xadvance 13, width 12
+leftKerning 0
+advance     13
+//Processed: xadvance = 13, leftSkip = 0, left = 1, right = 0
+-------------
+-------------
+-------------
+-------------
+-------------
+-------------
+--4BCC4-8BE7-
+-3D--6#D3-3#4
+-BA---E#CCCE7
+-#A---B#-----
+-#B---9#2----
+-C#---A#8---5
+-5#7-1E##6391
+--5DCB51A#D4-
+-------------
+-------------
+-------------
+-------------
+-------------
+
+GLYPH 157
+// left 0, top 3, height 19, xadvance 5, width 6
+leftKerning 0
+advance     5
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 0
+------
+------
+ADCD4-
+-47#9-
+9C-#9-
+#B2#A-
+E#AE#1
+48-63-
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+
+GLYPH 158
+// left 0, top 3, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+-54--7--
+--D6A5--
+--5#C---
+--------
+#ECCC##2
+E1--5#6-
+4--2#A--
+---CD---
+--9#2---
+-5#6--1-
+2#A---6-
+D#9999E-
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 159
+// left 0, top 0, height 19, xadvance 12, width 12
+leftKerning 0
+advance     12
+//Processed: xadvance = 12, leftSkip = 0, left = 0, right = 0
+----D7-D7---
+------------
+D###D---C##D
+-7##-----#5-
+--A#7---57--
+--1E#1--B---
+---5#9-75---
+----A#5B----
+----1E#3----
+-----9#-----
+-----9#-----
+-----9#-----
+-----B#1----
+----D##EC---
+------------
+------------
+------------
+------------
+------------
+
+GLYPH 160
+// left 0, top 15, height 19, xadvance 4, width 0
+leftKerning 0
+advance     4
+//Processed: xadvance = 4, leftSkip = 0, left = 0, right = 4
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+
+GLYPH 161
+// left 2, top 7, height 19, xadvance 6, width 2
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 2, right = 2
+------
+------
+------
+------
+------
+------
+--D6--
+--B5--
+------
+--5---
+--71--
+--92--
+--A4--
+--B5--
+--D6--
+--E8--
+--#9--
+--C6--
+------
+
+GLYPH 162
+// left 1, top 3, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+------72-
+------9--
+-----18--
+-----54--
+--19B#8--
+-3D119E8-
+-CA-62---
+-#A-9----
+-#C36--1-
+-B#C1--6-
+-4#E4393-
+--8D#D5--
+--A------
+-37------
+-91------
+---------
+---------
+
+GLYPH 163
+// left 1, top 3, height 19, xadvance 10, width 9
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 1, right = 0
+----------
+----------
+----7CDC2-
+---6D--E7-
+---D9-----
+---#9-----
+---#9-----
+--C#ECC---
+---#9-----
+---#9-----
+---#7-----
+-6D#81--71
+-#AAE#EEC-
+-BA-1A#C1-
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 164
+// left 0, top 4, height 19, xadvance 10, width 10
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 0
+----------
+----------
+----------
+-1------1-
+1B54BB46B1
+--A9--99--
+-5E----E5-
+-EA----AE-
+-EA----AE-
+-5E----E5-
+--A9--99--
+1B54BB46B1
+----------
+----------
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 165
+// left 0, top 3, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+E##C--D#D
+-D#1--1C-
+-5#6--84-
+--EC-1B--
+--7#284--
+--1#8B---
+CCCE#DCCB
+---9#----
+CCCE#CCCB
+---9#----
+---A#1---
+--C##E---
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 166
+// left 1, top 3, height 19, xadvance 3, width 1
+leftKerning 0
+advance     3
+//Processed: xadvance = 3, leftSkip = 0, left = 1, right = 1
+---
+---
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+---
+---
+---
+---
+-E-
+-E-
+-E-
+-E-
+-E-
+-E-
+---
+
+GLYPH 167
+// left 1, top 3, height 19, xadvance 10, width 8
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 1, right = 1
+----------
+----------
+---7DC1---
+--2#5E7---
+--5#2D8---
+--2C------
+---97-----
+--58#C2---
+-7A-5##5--
+-EB--2E#1-
+-D#6--7#2-
+-2ED--98--
+--2#865---
+---5#A----
+----3#6---
+-7D--89---
+-7#D295---
+--9#C7----
+----------
+
+GLYPH 168
+// left 0, top 3, height 19, xadvance 5, width 5
+leftKerning 0
+advance     5
+//Processed: xadvance = 5, leftSkip = 0, left = 0, right = 0
+-----
+-----
+D6-D6
+A5-A5
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+
+GLYPH 169
+// left 1, top 3, height 19, xadvance 14, width 12
+leftKerning 0
+advance     14
+//Processed: xadvance = 14, leftSkip = 0, left = 1, right = 1
+--------------
+--------------
+----6CCCC6----
+--1DB1--1BD1--
+--DB17BC86#D--
+-7#3D9---96#6-
+-CC9D------DC-
+-#AEA------A#-
+-#A#A------A#-
+-CCBE-----1CC-
+-6#4E9--173#6-
+--DB29CB81BD--
+--1DB1--1BD1--
+----6CCCC6----
+--------------
+--------------
+--------------
+--------------
+--------------
+
+GLYPH 170
+// left 0, top 3, height 19, xadvance 5, width 6
+leftKerning 0
+advance     5
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 0
+------
+------
+ADCD4-
+-47#9-
+9C-#9-
+#B2#A-
+E#AE#1
+48-63-
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+
+GLYPH 171
+// left 0, top 7, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+---------
+---------
+---82--91
+--59--87-
+-3E1-5E--
+2E8-3#6--
+1E8-3#7--
+-3E1-5E--
+--59--87-
+---82--91
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 172
+// left 0, top 7, height 19, xadvance 10, width 10
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 0
+----------
+----------
+----------
+----------
+----------
+----------
+6CCCCCCCCE
+---------E
+---------E
+---------7
+----------
+----------
+----------
+----------
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 173
+// left 1, top 10, height 19, xadvance 6, width 4
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 1
+------
+------
+------
+------
+------
+------
+------
+------
+------
+-####-
+-2222-
+------
+------
+------
+------
+------
+------
+------
+------
+
+GLYPH 174
+// left 1, top 3, height 19, xadvance 14, width 12
+leftKerning 0
+advance     14
+//Processed: xadvance = 14, leftSkip = 0, left = 1, right = 1
+--------------
+--------------
+----6CCCC6----
+--1DB1--1BD1--
+--DBDECDA1BD--
+-7#29#-3#82#6-
+-CC-9#-3#4-DC-
+-#A-9#DE2--A#-
+-#A-9#1E4--A#-
+-CC-9#-7E1-CC-
+-6#2A#--EB2#6-
+--DBDEC-5E#D--
+--1DB1--1BD1--
+----6CCCC6----
+--------------
+--------------
+--------------
+--------------
+--------------
+
+GLYPH 175
+// left 0, top 2, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+CCCCCCCCC
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 176
+// left 1, top 3, height 19, xadvance 7, width 5
+leftKerning 0
+advance     7
+//Processed: xadvance = 7, leftSkip = 0, left = 1, right = 1
+-------
+-------
+-2CDC2-
+-CC-CC-
+-#A-A#-
+-BD-DB-
+-1ACA1-
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+
+GLYPH 177
+// left 0, top 4, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+----4----
+----E----
+----E----
+----E----
+----E----
+CCCC#CCCC
+----E----
+----E----
+----E----
+BBBBDBBBB
+---------
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 178
+// left 1, top 5, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+-5-------
+-######B-
+-9DEEE#C-
+------E--
+------E--
+------E--
+--CDC-E--
+---E2-E--
+---B6-E--
+------E--
+------E--
+------D--
+------A--
+---------
+---------
+
+GLYPH 179
+// left 1, top 4, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+-4-------
+-EEEEED9-
+-B#####D-
+------E--
+------E--
+------E--
+---D7-E--
+---1--E--
+---D7-E--
+---1--E--
+------E--
+------E--
+------D--
+------3--
+---------
+---------
+
+GLYPH 180
+// left 1, top 6, height 19, xadvance 7, width 5
+leftKerning 0
+advance     7
+//Processed: xadvance = 7, leftSkip = 0, left = 1, right = 1
+-------
+-------
+-------
+-------
+-------
+-EEEEE-
+-#####-
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+
+GLYPH 181
+// left 2, top 5, height 19, xadvance 6, width 2
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 2, right = 2
+------
+------
+------
+------
+--#9--
+--#9--
+--#9--
+--#9--
+--#9--
+--#9--
+--#9--
+--#9--
+--#9--
+--#9--
+--#9--
+------
+------
+------
+------
+
+GLYPH 182
+// left 2, top 6, height 19, xadvance 5, width 2
+leftKerning 0
+advance     5
+//Processed: xadvance = 5, leftSkip = 0, left = 2, right = 1
+-----
+-----
+-----
+-----
+-----
+--D7-
+--B6-
+-----
+-----
+-----
+-----
+-----
+--B6-
+--D7-
+-----
+-----
+-----
+-----
+-----
+
+GLYPH 183
+// left 2, top 16, height 19, xadvance 6, width 2
+//Processed: xadvance = 2, leftSkip = 0, left = 0, right = 0
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+D7
+31
+D7
+--
+
+GLYPH 184
+// left 0, top 16, height 19, xadvance 6, width 6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 0
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+D7D7D7
+112-21
+-D7-D7
+------
+
+GLYPH 185
+// left 0, top 16, height 19, xadvance 5, width 5
+//Processed: xadvance = 5, leftSkip = 0, left = 0, right = 0
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+CCA7D
+---12
+---7D
+-----
+
+GLYPH 186
+// left 0, top 16, height 19, xadvance 6, width 6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 0
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+CDC-D7
+-E2-2-
+-D7-D7
+------
+
+GLYPH 187
+// left 2, top 16, height 19, xadvance 6, width 2
+//Processed: xadvance = 2, leftSkip = 0, left = 0, right = 0
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+D7
+1-
+--
+--
+
+GLYPH 188
+// left 1, top 16, height 19, xadvance 6, width 4
+//Processed: xadvance = 4, leftSkip = 0, left = 0, right = 0
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+D7D7
+1-1-
+----
+----
+
+GLYPH 189
+// left 1, top 16, height 19, xadvance 6, width 4
+//Processed: xadvance = 4, leftSkip = 0, left = 0, right = 0
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+----
+D7D7
+112-
+-D7-
+----
+
+GLYPH 190
+// left 1, top 16, height 19, xadvance 5, width 3
+//Processed: xadvance = 3, leftSkip = 0, left = 0, right = 0
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+CCC
+---
+---
+---
+
+GLYPH 191
+// left 1, top 16, height 19, xadvance 5, width 3
+//Processed: xadvance = 3, leftSkip = 0, left = 0, right = 0
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+---
+CDC
+-E2
+-D7
+---
+
+GLYPH 192
+// left 2, top 3, height 19, xadvance 6, width 2
+//Processed: xadvance = 2, leftSkip = 0, left = 0, right = 0
+--
+--
+D7
+1-
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+
+GLYPH 193
+// left 0, top 16, height 19, xadvance 6, width 6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 0
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+------
+D7----
+1-D71-
+--1-D7
+------
+
+GLYPH 194
+// left 2, top 10, height 19, xadvance 6, width 2
+//Processed: xadvance = 2, leftSkip = 0, left = 0, right = 0
+--
+--
+--
+--
+--
+--
+--
+--
+--
+D7
+1-
+--
+--
+--
+--
+--
+--
+--
+--
+
+GLYPH 195
+// left 1, top 5, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+-8A--A7--
+-##2-E#E4
+-B#C-5E#8
+-1D#8-5--
+--3##49--
+-4C4##A--
+-EA-5#E--
+-CE--7#7-
+-3#6D79#6
+-3#81--E4
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 196
+// left 0, top 5, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+-5-------
+6####D9--
+2CEEE##6-
+-----3#9-
+------#9-
+---D7-#9-
+---1--#6-
+-----1C--
+5DDDDDED3
+9#######1
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 197
+// left 0, top 5, height 19, xadvance 6, width 6
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 0
+------
+------
+------
+------
+-26---
+-B##E4
+-4BE#9
+---1#9
+----#9
+--D7#A
+--12#C
+---64E
+-CDC-C
+4##9-5
+------
+------
+------
+------
+------
+
+GLYPH 198
+// left 1, top 5, height 19, xadvance 8, width 6
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 1, right = 1
+--------
+--------
+--------
+--------
+-4------
+-#####D-
+-ADEEEE-
+-----75-
+----3#--
+--7D8#--
+---19#--
+----9#--
+----9#--
+----A8--
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 199
+// left 1, top 5, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+-5-------
+-######E-
+-9DEEEEE-
+------19-
+------A9-
+----D7#A-
+-8B-1-#C-
+-#9---#E-
+-#9---##-
+-#5---#7-
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 200
+// left 0, top 5, height 19, xadvance 6, width 5
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 1
+------
+------
+------
+------
+391---
+8##E3-
+2B##9-
+--1#9-
+---#9-
+-D7#9-
+-1-#9-
+---#9-
+---#9-
+---E5-
+------
+------
+------
+------
+------
+
+GLYPH 201
+// left 0, top 5, height 19, xadvance 6, width 5
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 1
+------
+------
+------
+------
+-6----
+-##EA-
+-9##E-
+--39--
+--B9--
+D7#9--
+1-#9--
+--#9--
+--#9--
+--E2--
+------
+------
+------
+------
+------
+
+GLYPH 202
+// left 1, top 6, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+---------
+-DEDDDDC-
+-C######-
+--81---8-
+-7A---9A-
+-DA---EA-
+-#B---#C-
+-#E---#E-
+-#E---##-
+-#9---#B-
+-3----3--
+---------
+---------
+---------
+---------
+
+GLYPH 203
+// left 1, top 5, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+-3-------
+-##8-8#B-
+-E#B5E##5
+-83-5-4#8
+-E-----#9
+-#1-D7-#8
+-C6-1-2#4
+-8D---6E-
+-4#DDDE7-
+--####D--
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 204
+// left 0, top 5, height 19, xadvance 6, width 5
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 1
+------
+------
+------
+------
+-15---
+-E#D7-
+-A###-
+---6#-
+--DDD-
+--164-
+------
+------
+------
+------
+------
+------
+------
+------
+------
+
+GLYPH 205
+// left 1, top 5, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+-4-------
+-######B-
+-ADEEE#C-
+------E--
+------E--
+---D7-E--
+---1--E--
+------E--
+------E--
+------E--
+------E--
+------D--
+------7--
+---------
+---------
+
+GLYPH 206
+// left 0, top 5, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+--------
+--------
+15------
+6####C3-
+3CEEE#E1
+-----6#6
+-----1#8
+---D7-#9
+---1-1#8
+-----7#6
+5DDDD##1
+9####B3-
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 207
+// left 0, top 2, height 19, xadvance 8, width 7
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 1
+--------
+A3------
+98------
+34------
+B2------
+#####D6-
+8DEEE##-
+-----A#-
+--7D-BB-
+---13A--
+----A---
+---B4---
+--6#----
+--7E----
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 208
+// left 0, top 5, height 19, xadvance 10, width 9
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 1
+----------
+----------
+----------
+----------
+-C7-------
+5#####D7--
+1ADEEE##5-
+--56--5#9-
+-7D---1#9-
+-#A----#9-
+-#9----#9-
+-#9----#9-
+-##DDDD#9-
+-#######9-
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 209
+// left 1, top 5, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+-AB--31--
+-##2-EE3-
+-4A6C##E-
+--2D3-9#5
+--C4--2#8
+-5#-7D-#9
+-AC--1-#8
+-DB---1#3
+-#AADDDC-
+-#9E###4-
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 210
+// left 1, top 5, height 19, xadvance 6, width 4
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 1
+------
+------
+------
+------
+-4----
+-#ED7-
+-A###-
+---2D-
+---9B-
+---#A-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#8-
+---E2-
+------
+------
+
+GLYPH 211
+// left 0, top 5, height 19, xadvance 6, width 5
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 1
+------
+------
+------
+------
+-51---
+-##B--
+-9E#--
+---#--
+---#--
+-7D#--
+--1#1-
+---#8-
+5DD#E-
+9###D-
+------
+------
+------
+------
+------
+
+GLYPH 212
+// left 1, top 5, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+-13------
+-D###D4--
+-8DDD##4-
+--A--1EB-
+-9A---AE-
+-E97D-9#-
+-#B-1-AE-
+-D#2-1EC-
+-6##D##6-
+--7E#E8--
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 213
+// left 0, top 5, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+--------
+--------
+-93--A4-
+-##9-##B
+-9#8-7#B
+--5---15
+--7---6-
+--DC--8-
+--9#-66-
+--9#-A5-
+-6D#D#2-
+-E##D6--
+-42-----
+--------
+--------
+--------
+--------
+
+GLYPH 214
+// left 1, top 6, height 19, xadvance 10, width 8
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 1, right = 1
+----------
+----------
+----------
+----------
+----------
+-2EEDDB7--
+-3E#####6-
+--9---7#9-
+-9A---1#9-
+-##D2--#9-
+-BD92--#9-
+-------#9-
+-------#9-
+-------#9-
+-------#9-
+-------#9-
+-------#6-
+----------
+----------
+
+GLYPH 215
+// left 0, top 5, height 19, xadvance 8, width 7
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 1
+--------
+--------
+--------
+--------
+-6D-----
+-####C1-
+-6DEE#8-
+-4A--DD-
+-E#8-A#-
+-##E39#-
+-----A#-
+-----CD-
+-9DDD#8-
+-E##E9--
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 216
+// left 1, top 5, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+-73--A51-
+-##C-##E-
+-B#E-7#D-
+--27-65--
+--C275---
+-7#66----
+-9#B-----
+-9#6-----
+-9#5-----
+-9#6-----
+-9#8-----
+-9#8-----
+-8D2-----
+---------
+---------
+
+GLYPH 217
+// left 1, top 5, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+-6---43--
+-##A-C#D-
+-8ED-5ED-
+--6#--8--
+--6#284--
+-DACD#2--
+-1--5#9--
+-----3E7-
+-4BBBBDC-
+-9#####9-
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 218
+// left 1, top 5, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+-44------
+-E####E8-
+-9DEEE##7
+------2#9
+-79----#8
+-#D#1-5#3
+-#922971-
+-#96A1---
+-#C#-----
+-#EE-----
+-#9------
+-#9------
+-B4------
+---------
+---------
+
+GLYPH 219
+// left 1, top 5, height 19, xadvance 10, width 8
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 1, right = 1
+----------
+----------
+----------
+----------
+-4--------
+-E####C6--
+-9DEE###5-
+------7#9-
+------1#9-
+---D7--#9-
+---1---#9-
+-------#9-
+-------#9-
+-------E5-
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 220
+// left 1, top 5, height 19, xadvance 11, width 10
+leftKerning 0
+advance     11
+//Processed: xadvance = 11, leftSkip = 0, left = 1, right = 0
+-----------
+-----------
+-----------
+-----------
+-64-52--52-
+-##CC#B-##1
+-7DD5EE-7E1
+--6A-8-----
+--E9-7---2-
+--E933D762-
+--8A4-13B--
+---93--C5--
+---8CBC#---
+---5###B---
+-----------
+-----------
+-----------
+-----------
+-----------
+
+GLYPH 221
+// left 0, top 5, height 19, xadvance 10, width 9
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 1
+----------
+----------
+----------
+----------
+-6C-------
+-D####D7--
+-5CEEE##5-
+---4--5#9-
+--4A---#9-
+--D9D7-#9-
+--#91--#9-
+--#9---#9-
+6D#9---#9-
+A##9---#6-
+-------1--
+----------
+----------
+----------
+----------
+
+GLYPH 222
+// left 1, top 3, height 19, xadvance 11, width 10
+leftKerning 0
+advance     11
+//Processed: xadvance = 11, leftSkip = 0, left = 1, right = 0
+-----------
+-----------
+-7D--------
+--1--------
+-74-52--52-
+-##AC#B-##1
+-7DC5EE-7E1
+--67-8-----
+--E9-7---2-
+--E933D762-
+--894-13B--
+---63--C5--
+---9CBC#---
+---B###B---
+-----------
+-----------
+-----------
+-----------
+-----------
+
+GLYPH 223
+// left 1, top 3, height 19, xadvance 11, width 10
+leftKerning 0
+advance     11
+//Processed: xadvance = 11, leftSkip = 0, left = 1, right = 0
+-----------
+-----------
+---------D7
+---------1-
+-64-52--53-
+-##CC#B-E#2
+-7DD5EE-7E1
+--6A-8-----
+--E9-7---2-
+--E933D753-
+--8A4-13C--
+---93--C6--
+---8CBC#---
+---5###C---
+-----------
+-----------
+-----------
+-----------
+-----------
+
+GLYPH 224
+// left 1, top 5, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+-8A--B6--
+-##2-E#E4
+-B#C-5E#8
+-1C#7-6--
+--4##4A--
+-6C3##B--
+-#B-4#E--
+-B#1-7#9-
+-2#7--9#7
+-3#8---E4
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 225
+// left 0, top 5, height 19, xadvance 9, width 9
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 0, right = 0
+---------
+---------
+---------
+---------
+14-------
+6####D8--
+2DEEE##6-
+-----4#9-
+------#9-
+------#9-
+------#6-
+-----1C--
+6DDDDEED3
+9#######1
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 226
+// left 0, top 5, height 19, xadvance 6, width 6
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 0
+------
+------
+------
+------
+-42---
+-B##D4
+-5D##9
+---4#9
+----#9
+----#A
+---3#C
+---94E
+-C#7-C
+4##1-5
+------
+------
+------
+------
+------
+
+GLYPH 227
+// left 1, top 5, height 19, xadvance 8, width 6
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 1, right = 1
+--------
+--------
+--------
+--------
+-3------
+-EEEEEB-
+-C#####-
+-----56-
+----2#--
+----7#--
+----9#--
+----9#--
+----9#--
+----AB--
+----2---
+--------
+--------
+--------
+--------
+
+GLYPH 228
+// left 1, top 5, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+-5-------
+-######E-
+-9DEEEEE-
+------19-
+------A9-
+------#A-
+-8C---#C-
+-#9---#E-
+-#9---##-
+-#5---E7-
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 229
+// left 0, top 5, height 19, xadvance 6, width 5
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 1
+------
+------
+------
+------
+5941--
+7###4-
+-7C#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---B3-
+------
+------
+------
+------
+------
+
+GLYPH 230
+// left 1, top 5, height 19, xadvance 6, width 4
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 1
+------
+------
+------
+------
+-8----
+-##EA-
+-8##E-
+--39--
+--B9--
+--#9--
+--#9--
+--#9--
+--#9--
+--#4--
+--1---
+------
+------
+------
+------
+
+GLYPH 231
+// left 1, top 6, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+---------
+-DEDDDDC-
+-C######-
+--81---8-
+-7A---9A-
+-DA---EA-
+-#B---#C-
+-#E---#E-
+-#E---##-
+-#9---#B-
+-3----3--
+---------
+---------
+---------
+---------
+
+GLYPH 232
+// left 1, top 5, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+-3-------
+-##8-6EC-
+-E#B2E##5
+-93-5-3#8
+-E--1--#9
+-#1----#8
+-C6---2#4
+-8D---6E-
+-4#DDDE7-
+--####D--
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 233
+// left 0, top 5, height 19, xadvance 5, width 5
+leftKerning 0
+advance     5
+//Processed: xadvance = 5, leftSkip = 0, left = 0, right = 0
+-----
+-----
+-----
+-----
+3----
+AEDA2
+7###9
+--3#9
+--1#5
+--87-
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+-----
+
+GLYPH 234
+// left 1, top 5, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+-3-------
+-EEEEED9-
+-C#####D-
+------E--
+------E--
+------E--
+------E--
+------E--
+------E--
+------E--
+------E--
+------D--
+------B--
+---------
+---------
+
+GLYPH 235
+// left 0, top 5, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+--------
+--------
+14------
+6####B2-
+3DEEE#E-
+-----8#5
+-----1#8
+------#9
+-----1#8
+-----8#6
+5DDDE##1
+9####B3-
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 236
+// left 0, top 2, height 19, xadvance 8, width 7
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 1
+--------
+A3------
+98------
+34------
+B2------
+#####D5-
+8DEEE#E-
+-----B#-
+-----AE-
+-----C5-
+----75--
+---67---
+--4#----
+--8E----
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 237
+// left 0, top 5, height 19, xadvance 10, width 9
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 1
+----------
+----------
+----------
+----------
+-C7-------
+5#####D7--
+1ADEEE##5-
+--56--5#9-
+-7D---1#9-
+-#A----#9-
+-#9----#9-
+-#9----#9-
+-##DDDD#9-
+-#######9-
+----------
+----------
+----------
+----------
+----------
+
+GLYPH 238
+// left 1, top 5, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+-AB-13---
+-##26#D2-
+-4A7###C-
+--2C11C#4
+--C3--3#8
+-4E----#9
+-AC----#8
+-DB---2#3
+-#ABDDEB-
+-#9E###3-
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 239
+// left 1, top 5, height 19, xadvance 6, width 4
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 1, right = 1
+------
+------
+------
+------
+-4----
+-#ED7-
+-A###-
+---2D-
+---9B-
+---#A-
+---#9-
+---#9-
+---#9-
+---#9-
+---#9-
+---#8-
+---E2-
+------
+------
+
+GLYPH 240
+// left 0, top 5, height 19, xadvance 6, width 5
+leftKerning 0
+advance     6
+//Processed: xadvance = 6, leftSkip = 0, left = 0, right = 1
+------
+------
+------
+------
+-3----
+-##9--
+-B##--
+--A#--
+--9#--
+--9#--
+--9#--
+--9#8-
+5D##E-
+9###D-
+------
+------
+------
+------
+------
+
+GLYPH 241
+// left 1, top 5, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+-13------
+-D###D4--
+-8DED##3-
+-1B--1EB-
+-9A---AE-
+-E9---9#-
+-#B---AE-
+-D#2-1EC-
+-6##D##6-
+--7E#E8--
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 242
+// left 0, top 5, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+--------
+--------
+-93--A4-
+-##9-##B
+-9#8-7#B
+--5---15
+--7---6-
+--DC--8-
+--9#-66-
+--9#-A5-
+-6D#D#2-
+-E##D6--
+-42-----
+--------
+--------
+--------
+--------
+
+GLYPH 243
+// left 1, top 6, height 19, xadvance 10, width 8
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 1, right = 1
+----------
+----------
+----------
+----------
+----------
+-2EEDDB7--
+-3E#####6-
+--9---7#9-
+-9A---1#9-
+-##D2--#9-
+-BD92--#9-
+-------#9-
+-------#9-
+-------#9-
+-------#9-
+-------#9-
+-------#6-
+----------
+----------
+
+GLYPH 244
+// left 0, top 5, height 19, xadvance 8, width 7
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 1
+--------
+--------
+--------
+--------
+-6D-----
+-####C1-
+-6DEE#8-
+-4A--DD-
+-E#8-A#-
+-##E39#-
+-----A#-
+-----CD-
+-9DDD#8-
+-E##E9--
+--------
+--------
+--------
+--------
+--------
+
+GLYPH 245
+// left 1, top 5, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+-73--A51-
+-##C-##E-
+-B#E-7#D-
+--27-65--
+--C275---
+-7#66----
+-9#B-----
+-9#6-----
+-9#5-----
+-9#6-----
+-9#8-----
+-9#8-----
+-8D2-----
+---------
+---------
+
+GLYPH 246
+// left 1, top 5, height 19, xadvance 9, width 7
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 1
+---------
+---------
+---------
+---------
+-4---43--
+-##9-C#D-
+-A#D-5ED-
+--A#--9--
+--9#285--
+--4DD#2--
+----7#8--
+-----4E6-
+-6BBBBDC-
+-B#####9-
+---------
+---------
+---------
+---------
+---------
+
+GLYPH 247
+// left 1, top 5, height 19, xadvance 9, width 8
+leftKerning 0
+advance     9
+//Processed: xadvance = 9, leftSkip = 0, left = 1, right = 0
+---------
+---------
+---------
+---------
+-44------
+-E####E8-
+-9DEEE##7
+------2#9
+-79----#8
+-#9---8D1
+-#9-3B6--
+-#97A1---
+-#C#-----
+-#EE-----
+-#9------
+-#9------
+-B4------
+---------
+---------
+
+GLYPH 248
+// left 1, top 5, height 19, xadvance 10, width 8
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 1, right = 1
+----------
+----------
+----------
+----------
+-3--------
+-DEEDDA5--
+-B######4-
+------8#8-
+------1#9-
+-------#9-
+-------#9-
+-------#9-
+-------#9-
+-------#8-
+-------2--
+----------
+----------
+----------
+----------
+
+GLYPH 249
+// left 1, top 5, height 19, xadvance 11, width 10
+leftKerning 0
+advance     11
+//Processed: xadvance = 11, leftSkip = 0, left = 1, right = 0
+-----------
+-----------
+-----------
+-----------
+-64-51--52-
+-##CC#A-##1
+-7DD6#E-7E1
+--6A-7-----
+--E9-5---2-
+--#941--72-
+--9A4--3A--
+---A3--D3--
+---8CBCC---
+---5###8---
+-----------
+-----------
+-----------
+-----------
+-----------
+
+GLYPH 250
+// left 0, top 5, height 19, xadvance 10, width 9
+leftKerning 0
+advance     10
+//Processed: xadvance = 10, leftSkip = 0, left = 0, right = 1
+----------
+----------
+----------
+----------
+-6C-------
+-D####D7--
+-5CEEE##5-
+---7--4#9-
+--5B---#9-
+--D9---#9-
+--#9---#9-
+--#9---#9-
+6D#9---#9-
+A##9---#6-
+-------1--
+----------
+----------
+----------
+----------
+
+GLYPH 251
+// left 1, top 3, height 19, xadvance 11, width 10
+leftKerning 0
+advance     11
+//Processed: xadvance = 11, leftSkip = 0, left = 1, right = 0
+-----------
+-----------
+-7D--------
+--1--------
+-74-51--52-
+-##AC#A-##1
+-7DC6#E-7E1
+--67-7-----
+--E9-5---2-
+--#941--72-
+--994--3A--
+---63--D3--
+---9CBCC---
+---B###8---
+-----------
+-----------
+-----------
+-----------
+-----------
+
+GLYPH 252
+// left 1, top 3, height 19, xadvance 11, width 10
+leftKerning 0
+advance     11
+//Processed: xadvance = 11, leftSkip = 0, left = 1, right = 0
+-----------
+-----------
+---------D7
+---------1-
+-64-51--53-
+-##CC#A-E#2
+-7DD6#E-7E1
+--6A-7-----
+--E9-5---2-
+--#941--63-
+--9A4--3A--
+---A3--D3--
+---8CBCD---
+---5###8---
+-----------
+-----------
+-----------
+-----------
+-----------
+
+GLYPH 253
+// left 0, top 15, height 19, xadvance 1, width 1
+leftKerning 0
+advance     1
+//Processed: xadvance = 1, leftSkip = 0, left = 0, right = 0
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+
+GLYPH 254
+// left 2, top 3, height 19, xadvance 6, width 2
+//Processed: xadvance = 2, leftSkip = 0, left = 0, right = 0
+--
+--
+D7
+1-
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+
+GLYPH 255
+// left 0, top 3, height 19, xadvance 8, width 8
+leftKerning 0
+advance     8
+//Processed: xadvance = 8, leftSkip = 0, left = 0, right = 0
+--------
+--------
+----39#-
+-----B#-
+---CCE#C
+-----9#-
+-2BCCB#-
+1E5-1##-
+9C---A#-
+EA---9#-
+#A---9#-
+DD---9#-
+6#7--C#1
+-6EC8AC6
+--------
+--------
+--------
+--------
+--------
+

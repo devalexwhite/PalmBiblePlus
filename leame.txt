@@ -1,0 +1,332 @@
+Bible+ 3.2.0 				http://palmbibleplus.sourceforge.net/
+
+========================= ANTES DE USAR EL PROGRAMA ========================
+- Lea copyright.txt y license.txt
+- Este archivo contiene instrucciones de instalación, información de donde
+  obtener Bíblias par Bible+ y las referencias cruzadas, información varia,
+  el registro de cambios (changelog), y los créditos.
+- El manual esta disponible en
+	http://palmbibleplus.sourceforge.net/pbmanual.html
+  o (posiblemente) en este archivo comprimido como Manual.zip
+- Después de leer este archivo y el Manual, si todavía tiene preguntas,
+  hágalas en los foros que están a un clic de distancia
+	http://palmbibleplus.sourceforge.net/
+
+=================== DERECHOS DE AUTOR Y LICENCIAMIENTO =====================
+
+Copyright (c) 2004 Yih-Chun Hu
+Ingeniería de Liberación por Gary Chan http://thechan.com/palmbibleplus/
+Otros miembros del Equipo de Desarrolladores de Bible+:
+      Alexander Pruss, Robert O'Connor, Josh Little, y Ricardo Ramírez R.
+      Basado en el código de Bible Reader copyright (c) 2001 Poetry H.C. Poon
+      <poetry@hongkong.com>
+Fuentes LowRes copyright (c) 2002 Michael Neuhold
+Fuentes HiRes copyright (c) 2002 J. S. Park, SOLAMENTE PARA USO NO COMERCIAL
+
+LIBRE, NO GRATUITO (GPL). Note que las fuentes son SOLAMENTE PARA USO NO
+COMERCIAL; si necesita una versión totalmente GPL, use la versión _xlite o
+_lite. Por ejemplo, PalmBible_es_xlite.prc y PalmBible_es_lite.prc son
+completamente GPL; PalmBible_es.prc y PalmBible_es_big.prc son SOLAMENTE
+PARA USO NO COMERCIAL.
+
+zipDB por Alexander Pruss y usa zlib por Jean-loup Gailly y Mark Adler. zlib
+por Tom Zerucha y Justin Clark ha sido portado a syszlib.prc
+
+=============================== INSTALACIÓN ================================
+
+- Necesita Bible+ en el idioma que quiera; para Español necesita
+  PalmBible_es.prc (OS5) o PalmBible_es_lite.prc para (OS3.5-4.2)
+  PalmBible_es_xlite.prc es para OS3.5-4.2 usuarios que no necesiten fuentes
+  en Hebreo o Griego (por ejemplo, usuarios de Clie que sustituirán las
+  fuentes usando FontHack123, como esta descrito en clieread.html), o para
+  usuarios que quieran un programa completamente GPL. Bible+ esta diseñado
+  para OS3.5, pero algunas características PUEDEN funcionar en OS3.3.
+- Si quiere algunas fotos pre-hechas para mayor velocidad en la selección
+  de los libros en las búsquedas, instale PBLPSnapshot_ES.PDB
+- El soporte para HiRes+ ahora es nativo, y para OS4!
+- Si usa OS4 Clie con HiRes, y esta interesado en fuentes HiRes Hebreo/Griego,
+  lea clieread.html, incluida en cliefonts.zip
+  Note que necesitará habilitar esta característica en las preferencias.
+- También necesitara una o más Bíblias. Instálelas en la RAM o en la tarjeta
+  memoria en la carpeta Palm/Programs/Bible+. Alternativamente, puede
+  utilizar "La Herramienta de instalación" para instalarlas en la tarjeta.
+- Tiene la opción de instalar una base de datos de referencias cruzadas.  Estas
+  referencias pueden ser construidas usando tsktopdr.exe y par (par esta
+  disponible en http://www.djw.org/)
+- Puede tener hasta 48 biblias inicialmente.  Si necesita mas, vaya al menú,
+  seleccione Opciones | Preferencias | Desempeño.  Reduciendo el máximo número
+  reduce en algo el uso de la memoria.
+- Si tiene un Tungsten T3: la instalación del "T3 update" es *altamente*
+  recomendada. Esto arreglará importantes "bugs" con las SD, e incrementará
+  la vida de la batería y el desempeño:
+  http://www.palmone.com/us/support/downloads/tungstent3/t3_update_memory.html
+  Si instala este "update", o si quiere usar el "Dynamic Input Area" (DIA),
+  necesita instalar los archivos de soporte para DIA. Estos archivos son solicitados
+  por muchas aplicaciones para T3, como DateBk5 y iSilo. Estos archivos están
+  disponibles en la sección Files de el sitio Web de Bible+.
+- Para la búsqueda en diccionario, obtenga e instale ppi_es.prc de
+  www.plkr.org/index.plkr?a=snaps y ejecute PPI (Plucker Plugin Interface) para
+  configurar el diccionario.  (Note que RoadLingua de AbsoluteWord, vea
+  www.roadlingua.com, siempre actuara como versión registrada cuando es
+  ejecutado vía PPI con un texto de diccionario libre. Gracias, AbsoluteWord.)
+  Luego vaya a preferencias, interfase en Bible+ y active "Doble toque activa
+  PPI".  De otra manera ira al portapapeles.
+- Para usar fuentes anti-aliased bajo OS5 o en unidades Acer S50/60 (estas son
+  fuentes que se ven muy suaves y atractivas en alta resolución -hi-res), bien
+  descargue una fuente anti-aliased de Plucker o genere una por su cuenta a
+  partir de fuentes TrueType / Type1 vía PalmFontConv (PalmFontConv.sf.net).
+  Note que los paquetes de fuentes compatibles con Plucker están deshabilitados
+  en el Selector de Máscaras, porque pueden ser incompatibles con los antiguos
+  paquetes de fuentes compatibles con Plucker. Necesita habilitar cada paquete
+  de fuentes directamente en le Selector de Máscaras.  Puede haber problemas
+  si se habilitan simultáneamente antiguas y  nuevas fuentes aa de Plucker
+  (no generadas con el último PalmFontConv) y otras fuentes aa. (Las nuevas
+  fuentes aa de Plucker están diseñadas para co-existir.)
+
+====================== BÍBLIAS PARA USAR CON BIBLE+ ========================
+
+- Note que las versiones compradas en Asaisoft no pueden ser leídas por
+  Bible+ (17 USC 1201)
+  Si le ley es revocada, se considerara la implementación para la
+  compatibilidad
+- Bible+ necesita archivos con Bíblias en PDB. En el sitio Web de Bible+ se
+  enumeran varios sitios donde se pueden descargar estos archivos o convertir
+  una usando BibleConverter. Vea
+  http://palmbibleplus.sourceforge.net/spanish_bibles.html para los detalles.
+
+======================= CROSS-REFERENCES FOR BIBLE+ ========================
+
+- Si quiere referencias cruzadas en Bible+, necesita un base de datos de
+  referencias cruzadas. Entonces puede hace doble toque en el número de
+  versículo para obtener una lista de los versículos relacionados.
+  Actualmente el único de esta clase es "Treasury of Scripture Knowledge":
+	http://prdownloads.sourceforge.net/palmbibleplus/tsk.pdb?download
+  Si quiere hacer otras versiones, escríbalo en el foro
+        http://palmbibleplus.sourceforge.net/
+
+============================ OTRA INFORMACIÖN ==============================
+
+- Varias herramientas están incluidas en readme.tools. Si necesita un
+  herramienta especializada para Bible+, descargue una distribución _bin o
+  _src para todas las herramientas usadas para construir Bible+. Readme.tools
+  describe estas herramientas en más detalle.
+- Varios recursos son de autoservicio. Todo lo que necesita es pilrc y
+  build-prc para hacer máscaras. vea readme.skins
+
+========================= LISTA DE CARACTERISTICAS =========================
+
+- Motor de Despliegue rápido
+- Referencias cruzadas (doble toque en el número de versículo)
+- Rápido selector de libros, desplazamientos con Graffiti
+- Rápido motor de búsqueda (ARMlet) con transliteración, detener y seguir
+- Página de Notas para tomar notas rápidamente (con exportación a los Memos)
+- Idiomas incorporados: Hebreo, Griego acentuado e interlineal, fuente "Fina"
+- Simultáneamente Hebreo o Griego acentuado con Chino
+- Opción de Letra Grande
+- Copiar palabra/versículo/pantalla al portapapeles
+- Fotos para búsqueda y navegación
+- Marcadores resaltados en dispositivos a color
+- Amplio rango de atajos con Graffiti
+- Soporte para Notas de Pie
+- Avance del texto en pantalla arrastrándolo
+- Despliegue de dos versiones
+- Operación parecida a la del Navegador
+- Preferencias personalizables
+- Sony CLIE HiRes+, HiRes+ Apaisado, y HiRes (con FontHack123)
+- "Palm Dynamic Input Area" (320x480 y 480x320)
+- Corre en Palm OS 3.5 y superiores
+- Búsqueda en diccionario con doble toque vía "Plucker Plugin Interface" (PPI)
+- Auto desplazamiento
+- Auto-apagado
+- Facilidad para ir a una referencia de la Biblia desde otras aplicaciones.
+  Simplemente copie la referencia en el portapapeles y ejecute Bible+.
+
+============================ REGISTRO DE CAMBIOS ==========================
+
+3.1.x
+- Soporte para ir a una referencia de la Biblia desde otras aplicaciones.  Al
+  iniciar se verifica el texto en el portapapeles, si comienza con el carácter
+  ~ se espera encontrar algo como ~[versión,] libro, capítulo[:versículo],
+  i.e. ~SSE, Jua 3:16 nos llevara a Juan 3:16 en la versión Las Sagradas
+  Escrituras Versión Antigua.
+- Mejorada la velocidad y la lógica de búsqueda en la tarjeta.  Por omisión se
+  buscará en /PALM/Programs/Bible+, /PALM/Programs/PBLP y /PALM/Launcher en
+  todas las tarjetas. Pero si no marca "Siempre busque en /PALM/Launcher" en
+  Preferencias | Desempeño, se omitirá la búsqueda en /PALM/Launcher si se
+  encuentra un texto de la Biblia en alguno de los otros dos directorios.
+  Esto incrementara la velocidad en el escaneo inicial.
+- Hablar texto.  Requiere 6 MB de RAM mas 2 MB de heap dinámico, PalmOS 5 con
+  soporte estándar para sonido Palm, y el Talking Moose
+  (http://www.geocities.com/nagamatu/Moose/) sin costo.  La calidad es
+  sorprendentemente buena.  Puede usar el menú de controles para asignar el
+  hablado a un botón o una letra que tenga sentido par usted, y puede ajustar
+  el volumen del sonido en el panel de Interfase en las preferencias.
+- Se remapearon varios aspectos en el manejo de la memoria.
+- Por omisión no se mostrarán los capítulos/versículos en la búsqueda (vea
+  Preferencias | Interfase).
+- Búsqueda boleana (Alexander Pruss)
+- No se buscan en las notas al pie cuando están ocultas.
+- Soporte de "Lightspeed overclocking" en la búsqueda.  Si tiene la utilidad
+  de "Lightspeed overclock" instalada, Bible+ cambiará automáticamente a
+  modo de ALTA velocidad cuando este buscando, y volverá el estado que
+  usted asigno a Bible+ para el restos de las operaciones.  Esto le permite
+  poner una velocidad baja de CPU para Bible+ en Lightspeed para ahorrar
+  carga de batería; pero mientras se busca, cuando se necesita alta velocidad
+  de procesamiento en la CPU, Bible+ cambiará automáticamente de alta
+  velocidad (Alexander Pruss)
+- Optimizaciones menores
+- "Shared Action" para Prev/Sig libro
+- Compresión con Zlib para las referencias cruzadas y textos
+  Bíblicos. Asegúrese de sincronizar syszlib.prc y use el programa zipDB  en
+  su escritorio para comprimir los textos.(Alexander Pruss)
+- Localización rápida de referencias cruzadas para Biblias en VFS.
+- Soporte para auto desplazamiento. Inicia/para con un tap en la pantalla,
+  Incrementa/Decrementa con RePág/AvPág Ricardo Ramírez)
+- Auto-apagado se puede configurar dentro de Bible+ (Ricardo Ramírez)
+- Marcadores resaltados en dispositivos a color (Ricardo Ramírez)
+- Soporte de Treo/Tapwave/Handera Jog/Sony en los selectores de Libro/Capítulo
+- Soporte de pantalla completa (sin status bar) en T3, T5 y Tapwave
+  Para usarlo, asigne la acción "alternar status bar" a una tecla o a un
+  ícono. (Alexander Pruss)
+- Máximo número de biblias adjustable (Alexander Pruss)
+- Soporte Tapwave rocker (Alexander Pruss), los botones de acción y los de
+  disparo (Ricardo Ramírez)
+- Formato rojo/verde/azul y salto de línea (Alexander Pruss)
+  y soporte para la configuración de los tres colores (Ricardo Ramírez)
+- Soporte para el Hebreo vocalizado (Alexander Pruss)
+- Controla cuando Bible+ inicia con la máxima profundidad de colores (Alexander
+  Pruss)
+- Justificación del texto(Alexander Pruss)
+- Selector de libros con más de 74 libross (Ricardo Ramírez)
+- Soporte para Hebreo con puntos (preliminar), por ahora solo hi-re, y sin
+  ligaduras (Alexander Pruss)
+
+3.00
+- Soporte para pantalla y jogdial en Handera(Alexander Pruss)
+- Soporte selección de color en Escala de Grises
+- Inicia por omisión en le máximo resolución en máquinas a color
+- Soporte para Dana AlphaSmart (Alexander Pruss)
+- Soporte completo del DIA (Alexander Pruss)
+- Indicador de Ventana Activa
+- Botones (íconos) de la pantalla principal completamente configurables
+- Rotación (basada en el código de Plucker)
+- División Horizontal (Alexander Pruss)
+- Soporte para ocultar la barra de estado de Sony
+- Soporte para Sony UX50
+- Configuración de Teclado/graffiti/controles (basado en el código de
+  Plucker)
+- Copiar referencia de versículo con 'c'
+- Múltiple términos en la búsqueda de versículos
+- Búsqueda más rápida en la mayoría de las unidades con ARM
+- Incorporada la metodología de acción compartida de Robert O'Connor
+  basada en Plucker
+- Separador de Versículo y copiado de referencia de versículo añadido a las
+  acciones compartidas
+- En vista dual, tocando la línea de división intercambia las ventanas
+- Mejoras en la UI por Robert O'Connor (incorporadas por Josh Little)
+- Espaciado de comillas inteligentes. Estas lucen mejor si las comillas son
+  parte de la palabra en el texto fuente de la Bíblia, en lugar de estar
+  separadas como si fueran palabras separadas.
+- Algún soporte para OS 3.3
+- Selector de capítulo/versículo mejorado (Ricardo Ramírez R.)
+- Otra opción más: _big. Enorme (doble tamaño) Griego y Hebreo.
+  Necesitará deshabilitar cualquier máscara que usa fuentes.
+- Mejor manejo del DIA en notas y en las páginas de de información de versión
+- Nuevo atajo: 'x' pone el "Custom1 langauge"
+- Corrección: "Custom1 language" es ahora usable
+- Cambio interno: fix_sdk.pl incluido en el CVS
+- Cambio interno: fuentes manejadas vía fontconv
+- Soporte para búsqueda en diccionario externo vía "Plucker Plugin Interface" (PPI)
+- Soporte para fuentes anti-aliased bajo OS5, incluidas las de Plucker
+
+Para ver el registro de los demás cambios vea readme.txt
+
+================================ CRÉITOS ==================================
+
+Programa original
+- Escrito por Poetry H.C. Poon <poetry@hongkong.com>
+
+Replanteamiento significativo de la Interfase de Usuario (UI)
+- Por Robert O'Connor integrada por Josh Little
+
+Código para Griego interlineal y fuentes
+- Por Gary Chan <http://www.thechan.com/palmbibleplus/>
+- Fuentes basadas en las de J. S. Park <http://www.wjsp.net/palm_bible.html>
+
+Utilidad actual para conversión de fuentes (fontconv), Soporte para búsqueda
+en el diccionario, Fuentes Anti-Aliased
+- Por Alexander Pruss <http://palmfontconv.sf.net>
+
+Definición de Controles
+- Por Alexander Pruss basado en su propio trabajo en Plucker de la
+  configuración del teclado <http://www.plkr.org>
+
+Selector Rápido de Capítulo/Versículo
+Marcadores resaltados en dispositivos a color
+Autoscroll
+Ir a desde portapapeles
+- Por Ricardo Ramírez R. <rramirez _arroba_ landatech _punto_ com>
+
+Fuentes HiRes
+- Por J. S. Park <http://www.wjsp.net/palm_bible.html>
+
+Fuentes LowRes
+- Por Michael Neuhold <http://members.aon.at/neuhold/palm/palmfont_en.html>
+
+Tablas de Localización para Griego y Hebreo
+- Por "the Online Bible" <http://www.onlinebible.net/>,
+  vía Alexander Pruss <http://www.georgetown.edu/faculty/ap85/>
+
+Archivo de ayuda para BibleConverter
+- Digitado por Wing-Kei Yip <http://sourceforge.net/users/isjacob/>
+
+Parches menores a las Preferencias
+- (c) 2003 John Supplee john _arroba_ supplee _punto_ com
+
+Ícono Hires
+- Dibujado por Harald Albrecht
+
+Antiguo (ahora descartado) código HiRes+ (v2.3-2.4)
+- Alexander Pruss www.georgetown.edu/faculty/ap85
+- Soporte modificado del código de HiRes+ (c) 2003 Adam McDaniel hires.plkr.org
+- Parches de usabilidad John Supplee john _arroba_ supplee _punto_ com
+
+Traducciones (* = tiene acceso al CVS; estos deberían estar actualizados)
+
+Versión Polaca
+- Localizada por Bartosz BtF Dreger* <btf@go2.pl>
+
+Versión Holandesa
+- Localizada por Roel Knol* <r.knol@tikwa.net>
+
+Versión Coreana
+- Localizada por Jaeyoun Yi
+
+Versión Sueca
+- Localizada por Lars Eriksson (user zybler en sourceforge.net)
+
+Versión Big5
+- Localizada por Isjacob Yip
+- Actualizada por Timothy <lufotimarrobams1.recovery.org.tw>
+
+Versión Alemana
+- Localizada por Horst Roos <horst.roos@epost.de>
+- Actualizada por Harald Albrecht
+
+Versión Francesa
+- Localizada por Justus H. Piater <Justus.PiaterarrobaULg.ac.be>
+
+Versión Japonesa
+- Localizada por Toshihiko Tokita <luke_tokita@hi-ho.ne.jp>
+
+Versión Indonesia
+- Localizada por Adison <adisonhn@yahoo.com> y Togar Toruan <togar@nabel.panasonic.co.id>
+
+Versión Italiana
+- Localizada por Gianluca Tassi <gtassi@libero.it>
+
+Versión en Español
+- Localizada por Ricardo Ramírez R. <rramirez _arroba_ landatech _punto_ com>
+
+Versión Rusa
+- Localizada por Slava Mikheyev <ural@mail.ur.ru>

@@ -1,0 +1,966 @@
+/*
+    $Id: de.txt,v 1.1 2008/12/27 01:09:42 rramirez Exp $
+
+    Contributor =
+    Email =
+
+    Language = "German"
+    Encoding = "iso-8859-1"
+*/
+
+TRANSLATION "DE"
+BEGIN
+    /* New entries for 3.1.x */
+    "strLang" = "de"
+    "strAlwaysSearchLauncherDir" = "Immer in /PALM/Launcher suchen"
+    "strVolume" = "Lautstärke der Sprachausgabe"
+
+"$$KEY: HARD1"                      =   "Taste 1"
+"$$KEY: HARD2"                      =   "Taste 2"
+"$$KEY: HARD3"                      =   "Taste 3"
+"$$KEY: HARD4"                      =   "Taste 4"
+
+    "FAKE_KEY_TAP" = "Auf Anzige tippen"
+    "strSpeaking" = "Spreche Vers"
+    "strWaitForEndOfVerse" = "Bitte auf das Ende des Verses warten."
+
+    "SPEAK_VERSE" = "Vers sprechen"
+    "SPEAK_LABELED_VERSE" = "Vers+Ref sprechen"
+    "SPEAK_TEXT"  = "sprechen start/stopp"
+    "strShowChapterVerseInSearch" = "Kapitel/Vers in Suche anzeigen"
+    "strErrorParsing"   = "Fehler beim parsen"
+    "strErrorParsingX"  = "Die Suchabfrage kann nicht interpretiert werden.  Hilfe durch Tap auf das Information Icon."
+    "strSearchFormHelp" = "• Verwenden Sie die Listen 'Von' (Links) und 'Bis' (rechts) um das erste und letzte Buch der Suche auszuwählen.  Wenn Sie die Auswahl zusätzlich auf Teile von Büchern treffen möchten, aktivieren sie die Vers/Kapitel Auswahl in den Optionen | Einstellungen | Interface.\n\n"\
+				          "• In der Auswahlliste rechts unten kann eingestellt werden, ob zwischen Groß- und Kleinschreibung unterschieden wird (ABC<>abc) oder nicht (ABC=abc) oder es kann Griechische bzw. Hebräische Zeichenumwandlung aktiviert werden.\n\n• Verwenden Sie das Schnappschuss-Icon um die Suchkriterien zu speichern. Ein vordefinierter Schnappschuss ist das aktuell angezeigte Buch.\n\n"\
+                          "• Griechische und Hebräische Texte werden automatisch in romanische Zeichen ungewandelt.  Hebräische Vokalmarkierungen und Griechische Akzente werden gänzlich ignoriert und alle Zeichen werden bei der Suche als Kleinbuchstaben behandelt.\n\n"\
+                          "• Verwenden Sie die Suche 'wie eingegeben' um die eingegebenen Begriffe genau in der Reihenfolge zu finden oder 'Worte', wenn die eingegebenen Begriffe in irgendeiner Reihenfolge innerhalb eines Verses vorkommen dürfen.\n\n"\
+                          "• Links neben dem Eingabfeld für den Suchbegriff befinget sich ein Pop-Up Feld in der Sie die Art der Suche vorgeben können.\n\n 'Wortsuche' findet den/die eingegeben Suchbegriff. Wenn dieser nicht innerhalb eines Wortes vorkommen soll beginnen Sie die Eingabe mit einem Leerzeichen. \n\n Bei der 'Satzsuche' müssen die Worte direkt hintereinander stehen. \n\n Bei der 'Komplex' Suche müssen Sie '?' vorgeben, wenn das Wort innerhalb eines anderen Wortes beginnen oder enden darf. Zusätzlich können sie hier AND NOT und OR auch mit Klammern angeben."\
+						  "• Für den Suchbegriff kann als Platzhalter '?' verwendet werden, um ein oder mehrere Zeichen zu spezifizieren. \n\n Mit 2 Punkten können Sie steuern ob ein Wort vor dem anderen vorkommen muß. /n/n Beispiel: abc..ghi findet 'abc def ghi' aber nicht 'ghi def abc'. /n/n  Der '..' Operator kann auch 2 Suchgruppen trennen Gott ..(schuf or machte) im Expertenmodus findt Verse in denen Gott vorkommt aber auch (schuf oder machte). /n/n Bei den Operatoren ist Groß/Kleinschreibung nicht relvant (not = NoT). /n/n Es können auch Abkürzungen verwendet werden: '&' oder '/' für and '|' für 'or', und auch '-' bzw. '~' für 'not', und '.' oder '...' für '..'.\n\n • Aus technischen Gründen fügen Sie vor Satzzeichen ein Komma ein anstelle von 'Wassern, die' schreiben Sie 'Wassern , die' Dies gilt für die Suche in Satz und die komplexe Suche.\n\n "\
+                          "Griechische Zeichenumwandlung:\n"\
+                          "a\talpha\n"\
+                          "b\tbeta\n"\
+                          "g\tgamma\n"\
+                          "d\tdelta\n"\
+                          "e\tepsilon\n"\
+                          "h\teta\n"\
+                          "y\ttheta\n"\
+                          "i\tiota\n"\
+                          "k\tkappa\n"\
+                          "l\tlambda\n"\
+                          "m\tmu\n"\
+                          "m\tnu\n"\
+                          "x\txi\n"\
+                          "o\tomicron\n"\
+                          "p\tpi\n"\
+                          "r\trho\n"\
+                          "s\tsigma\n"\
+                          "t\ttau\n"\
+                          "u\tupsilon\n"\
+                          "f\tphi\n"\
+                          "c\tchi\n"\
+                          "q\tpsi\n"\
+                          "w\tomega\n\n"\
+                          "Hebräische Zeichenumwandlung:\n"\
+                          "a\talef\n"\
+                          "b\tbet\n"\
+                          "g\tgimel\n"\
+                          "d\tdalet\n"\
+                          "h\the\n"\
+                          "w\tvav\n"\
+                          "z\tzayin\n"\
+                          "x\tkhet\n"\
+                          "j\ttet\n"\
+                          "y\tyod\n"\
+                          "k\tkaf\n"\
+                          "l\tlamed\n"\
+                          "m\tmem\n"\
+                          "n\tnun\n"\
+                          "c\tsamek\n"\
+                          "e\t`ayin\n"\
+                          "p\tpe\n"\
+                          "u\ttsade\n"\
+                          "q\tqof\n"\
+                          "r\tresh\n"\
+                          "s\tshin/sin\n"\
+                          "t\ttav"
+    "strSearchAdvanced" = "Expertenmodus"
+    "strAutoOffInAutoScroll" = "Autm. aus bei autom. Bildlauf"
+    "strAutoOff" = "Autom. aus"
+    "strAutoOffDefault" = "Standard"
+    "strAutoOffNever" = "Nie"
+    "PREVIOUS_BOOK"      = "Buch zurück"
+    "NEXT_BOOK"          = "Buch vor"
+    "strOutOfMemoryZLib" = "Kein Speicher für zlib Daten"
+    "strOutOfMemoryZLibX" = "Sie haben nicht genügend Speicher für diese zlib Operation."
+    "strErrZLib" = "Fehler in der zlib"
+    "strErrZLibX" = "Fehler beim entpacken"
+    "strNoZLib" = "zlib nicht installiert"
+    "strNoZLibX" = "Diese Datenbank benötigt syszlib.prc."
+    "strTapAutoScroll" = "autom. Bildlauf durch tippen"
+    "strKeyboard" = "Tastatur"
+    "strCmdUndo" = "U"
+    "strCmdCut" = "X"
+    "strCmdCopy" = "C"
+    "strCmdPaste" = "V"
+    "strCmdSelectAll" = "A"
+    "strCmdKeyBoard" = "T"
+
+    "strDmxVersionLimit" = "Maximale Anzahl Bibeln"
+    "strPrefsBookmarksColors" = "Lesezeichen-Farben"
+    "strColorMarker" = "Farbmarker"
+    "strForceMaxDepth" = "Maximale Anzahl Farben erzwingen"
+
+    /* New entries for 3.1.0 */
+
+    "strJustify" = "Text ausrichten"
+    "strXlitPPI" = "Zeichenumwandlung vor PPI"
+
+    /* NOTE: lass die Versionsnummer auf 0.99 und sie wird automatisch ersetzt werden. */
+
+    "strVersion" = "0.99"
+
+    /* splash screen wird sich mit jeder Version ändern */
+
+    "strStartup" = "Bible+ 0.99\nUnd du sollst den HERRN, deinen Gott,\n lieb haben von ganzem Herzen, \nvon ganzer Seele und mit \nall deiner Kraft. [5. Mo 6,5]\nDu sollst deinen Nächsten \nlieben wie dich selbst. [3. Mo 19,18]\n\nhttp://palmbibleplus.sourceforge.net/\nBible+ ist Freeware (GNU GPL)."
+    "strSplitHorizontally" = "Fenster nebeneinander"
+    "strRotate"     = "Drehung: "
+    "strRotateNone" = "keine"
+    "strRotateCW"   = "im Uhrzeigersinn"
+    "strRotateCCW"  = "gegen den Uhrzeigersinn"
+
+    "strRatio"      = "Größenverhältnis: "
+
+    "strMinimizeAfterNum" = "Leerzeichen nach Zahl minim."
+    "strPrefsFonts" = "Schrift/Farbe"
+    "strPrefsLayout" = "Layout"
+    "strPrefsNavigation" = "Navigation"
+    "strPrefsDisplay" = "Darstellung"
+    "strPrefsPerformance" = "Leistung"
+    "strPrefsInterface" = "Interface"
+
+    /* Ich konnte den code zur Verschiebung des Titeltextes in den Voreinstellungen
+       nicht korrekt zum laufen bekommen (Hilfe-Icon war immer versteckt bis zum ersten tippen),
+       daher hier ein Text mit führenden Leerzeichen. */
+    "str------Preferences" = "      Einstellungen"
+    "strSplitWindowLine" = "Linie, inaktive Seite"
+    "strSplitWindowLineSelected" = "Linie, aktive Seite"
+    "strEnableXrefs" = "Querverweise aktiv"
+    "strAlphabetically" = "Alphabetisch"
+    "strCanonically" = "Kanonisch"
+
+    "strKeyboardMenu" = "Steuerung anpassen..."
+
+    "NONE"              = "keine Aktion"
+    "FULL_PAGE_UP"      = "Bild hoch"
+    "FULL_PAGE_DOWN"    = "Bild runter"
+    "PREVIOUS_CHAPTER"  = "Kapitel zurück"
+    "NEXT_CHAPTER"      = "Kapitel vor"
+    "PREVIOUS_VERSE"    = "Vers zurück"
+    "NEXT_VERSE"        = "Vers vor"
+    "GO_BACK"              = "zurück"
+    "GO_FORWARD"           = "vor"
+    "DELETE_VERSION_FORM"    = "Bibeln löschen..."
+    "SHOW_BOOK_FORM"       = "Buch wählen..."
+    "SHOW_GOTO_FORM"       = "Gehe zu..."
+    "SHOW_BOOKMARKS_FORM"  = "Lesezeichen"
+    "ADD_BOOKMARK"         = "Lesezeichen hinzufügen"
+    "SHOW_PERSONAL_NOTE_FORM" = "Notizen..."
+    "SHOW_FIND_FORM"          = "Suchen..."
+    "TOGGLE_FOOTNOTES"        = "Fußnoten an/aus"
+    "SPLIT_UNSPLIT_WINDOW"    = "2×/1× Ansicht"
+    "SWAP_SPLIT_WINDOWS"      = "tausche Fenster"
+    "COPY_SCREEN"             = "kopiere Anzeige"
+    "COPY_VERSE"              = "kopiere Vers"
+    "SHOW_PREFERENCES_FORM"   = "Einstellungen..."
+    "SHOW_CONTROLS_FORM"      = "Anpassen..."
+    "SHOW_SNAPSHOT_NAVIGATE_POPUP"    = "Schnappschüsse..."
+    "SHOW_SELECT_BIBLE_POPUP"         = "wähle Bibel"
+    "SHOW_SKINS_FORM"                 = "Oberflächen..."
+    "SHOW_ABOUT_BIBLES_FORM"          = "Installierte Bibeln..."
+    "COMMAND_STROKE"                  = "Iconleiste aufrufen"
+    "MENU"                            = "Menü..."
+    "BRIGHTNESS_ADJUST"               = "Helligkeit einstellen"
+    "TOGGLE_BACKLIGHT"                = "Hintergrundbeleuchtung"
+    "CONTRAST_ADJUST"                 = "Kontrast einstellen"
+    "NEXT_SEARCH_RESULT"              = "nächstes Suchergebnis"
+    "PREVIOUS_SEARCH_RESULT"          = "voriges Suchergebnis"
+    "CROSSREFERENCE"                  = "Querverweis"
+    "VERSE_SEPARATOR"                 = "Verstrenner (:)"
+    "COPY_VERSE_REFERENCE"            = "kopiere Verweis"
+    "TOGGLE_SONY_STATUS_BAR"          = "Sony Statusleiste ein/aus"
+    "ROTATE_CW"                       = "drehe im Uhrzeigersinn"
+    "ROTATE_CCW"                      = "drehe gegen Uhrzeigersinn"
+    "SWAP_SPLIT_TYPE"                 = "Neben-/Untereinander"
+    "WINDOW_DECREASE"                 = "erstes Fenster kleiner"
+    "WINDOW_INCREASE"                 = "erstes Fenster größer"
+    "CHANGE_ACTIVE"                   = "aktives Fenster wechseln"
+    "TOGGLE_AUTOSCROLL"               = "autom. Bildlauf an/aus"
+
+"$$KEYBOARD: SET KEYBOARD / GRAFFITI"        =   "Anpassen"
+"$$KEYBOARD: KEYBOARD OR GRAFFITI"         =   "Tastatur/Graffiti"
+"$$KEYBOARD: SPECIAL KEYS"          =   "Steuerungstasten"
+"$$KEYBOARD: OK"                    =   "OK"
+"$$KEYBOARD: CANCEL"                =   "Abbr."
+"$$KEYBOARD: DEFAULT"               =   "Standard"
+"$$KEYBOARD: CLEAR"                 =   "Entf."
+"$$KEYBOARD: INTERFERENCE MSG1"     =   "Einige Einstellungen könnten zu"
+"$$KEYBOARD: INTERFERENCE MSG2"     =   "Graffiti inkompatibel sein."
+"$$KEYBOARD: HELP"                  =
+    "• Sie können PalmBible+ mit Tastatur, Jog Dial oder 5-Wege Naviagtion bedienen. "\
+    "Ebenso kann PalmBible+ durch schreiben von Graffiti-Zeichen "\
+    "bedient werden."\
+    "\n\n"\
+    "• Druckbare Zeichen wie 'a' oder '$' können direkt mit "\
+    "Graffiti oder Tastatur in das Anpassen-Formular eingegeben und "\
+    "die gewünschte Aktion aus der Auswahlliste gewählt werden."\
+    "\n\n"\
+    "• Steuerungstasten oder Eingaben wie 'Return', 'Jog Up' oder Pfeiltasten "\
+    "müssen aus der linken Auswahlliste gewählt werden. Danach kann die Aktion aus der "\
+    "rechten Liste gewählt werden."\
+    "\n\n"\
+    "• Manche Zeichen werden nicht funktionieren, weil sie schon über die "\
+    "Voreinstellungen für andere Aktionen verwendet werden."\
+    "\n\n"\
+    "• Manche Zeichen sind mit Graffiti 2 inkompatibel. Wenn Sie PalmBible+ "\
+    "mit Graffiti 2 verwenden möchten und hier Anpassungen vornehmen, "\
+    "weisen Sie den Zeichen mit mehreren Strichen keine Aktionen zu. "\
+    "Ebenso werden Sie unerwartete Ergebnisse bekommen, wenn Sie Graffiti 2 "\
+    "Zeichen mit mehreren Strichen eingeben und dem Zeichen l, Leerzeichen, "\
+    "Hochkomma, Minus oder Rücktaste (löschen) eine Aktion zugewiesen haben."
+
+"$$KEY: RETURN"                     =   "Eingabe"
+"$$KEY: TAB"                        =   "Tab"
+"$$KEY: UP"                         =   "Hoch"
+"$$KEY: DOWN"                       =   "Runter"
+"$$KEY: LEFT"                       =   "Links"
+"$$KEY: RIGHT"                      =   "Rechts"
+"$$KEY: BACKSPACE"                  =   "Rücktaste"
+"$$KEY: PAGE UP"                    =   "Bild hoch"
+"$$KEY: PAGE DOWN"                  =   "Bild runter"
+"$$KEY: HARD1"                      =   "Kalender"
+"$$KEY: HARD2"                      =   "Adressen"
+"$$KEY: HARD3"                      =   "Aufgaben"
+"$$KEY: HARD4"                      =   "Memo"
+"FAKE_KEY_NAV_UP"                   =   "Nav Hoch"
+"FAKE_KEY_NAV_DOWN"                 =   "Nav Runter"
+"FAKE_KEY_NAV_LEFT"                 =   "Nav Links"
+"FAKE_KEY_NAV_RIGHT"                =   "Nav Rechts"
+"FAKE_KEY_NAV_PRESS"                =   "Nav Drücken"
+"vchrJogUp"                         =   "Jog Hoch"
+"vchrJogDown"                       =   "Jog Runter"
+"vchrJogPush"                       =   "Jog Drücken"
+"vchrJogPushedUp"                   =   "Jog Hoch Drücken"
+"vchrJogPushedDown"                 =   "Jog Runter Drücken"
+"vchrJogBack"                       =   "Jog Zurück"
+"FAKE_KEY_GESTURE_LEFT"             =   "Strich Links"
+"FAKE_KEY_GESTURE_RIGHT"            =   "Strich Rechts"
+"FAKE_KEY_GESTURE_DIAGONAL_LEFT"    =   "Strich ro-lu"
+"FAKE_KEY_GESTURE_DIAGONAL_RIGHT"   =   "Strich lo-ru"
+"FAKE_KEY_DIVIDER_TAP"              =   "Teiler tippen"
+"FAKE_KEY_BTN_SWAPVER"              =   "Icon 1"
+"FAKE_KEY_BTN_SETVER"               =   "Icon 2"
+"FAKE_KEY_BTN_GOTO"                 =   "Icon 3"
+"FAKE_KEY_BTN_SEARCH"               =   "Icon 4"
+"FAKE_KEY_BTN_BOOKMARK"             =   "Icon 5"
+"FAKE_KEY_BTN_SNAPSHOT"             =   "Icon 6"
+"FAKE_KEY_BTN_TOGGLE_DUAL"          =   "Icon 7"
+
+    "strNewBookmark" = "Neu"
+
+    "strFastGotoFormHelp" = "• Tippen Sie hintereinander die gewünschte Kapitel- und Versnummer.  In der Titelleiste sehen Sie, welches Buch aktiv ist.\n\n• Haben Sie das falsche Kapitel getippt, können Sie mit dem Zurück-Button in der Versauswahl wieder zur Kapitelauswahl zurück.\n\n• Damit große Bücher oder Verse auch ausgewählt werden können, kann dort mit dem 'Vorwärts' Button die nächste Seite mit Kapiteln (oder Versen) aufgerufen werden."
+    "strVerseIncrement"  = "Aktiviere Vers +/- Graffiti"	//Josh Little, 03-29-2004: added to make new verse increment/decrement feature optional
+
+    /* New from Robert O'Connor */
+    "strNotesMenu" = "Persönliche Notizen..."
+    "strSplitUnsplitWindow" = "1× / 2× Ansicht"
+    "strSwapSplitWindows" = "Tausche Fenster"
+    "strNewSearch" = "Neu"
+    "strFontStyle" = "Schrift und Farbe:"
+    "strView" = "Ansicht"
+    "strAddEditBookmark" = "Lesezeichen erstellen/ändern"
+    "strAddBookmarkMenu" = "Neues Lesezeichen..."
+    "strSearchResultFormHelp" = "• Es werden immer 10 Treffer der Suche angezeigt. Tippen Sie 'Weiter' um die nächsten 10 Treffer anzuzeigen.\n\n• Tippen Sie auf eine Zeile in der Ergebnisliste um zu dieser Bibelstelle zu springen.\n\n• Tippen Sie 'Neu' um wieder in den Suchen-Dialog zu wechseln und eine andere Suche zu beginnen.\n\n• Tippen Sie 'Schließen' um die Suche zu beenden und die zuletzt angezeigte Bibelstelle wieder anzuzeigen."
+    "strAddBookmarkFormHelp" = "• 'Ziel' ist der Vers, auf den das Lesezeichen zeigt: Es ist der oberste Vers im Hauptfenster.\n\n• Mit der Auswahlliste 'Kategorie' können Sie dem Lesezeichen eine Kategorie zuordnen. Wenn Sie ein neues Lesezeichen erstellen, ist die Vorgabe die Kategorie, welche in der Lesezeichenübersicht gerade ausgewählt ist.\n\n• Tippen Sie 'Notiz' um Ihrem Lesezeichen eine zusätzliche Beschreibung zu geben."
+    "strBookmarkFormHelp" = "• Tippen Sie 'Neu' um ein neues Lesezeichen für den obersten Vers im Hauptfenster zu erstellen.\n\n• Wählen Sie ein Lesezeichen aus der Liste und tippen 'Details' um dessen Kategorie einzustellen oder die Beschreibung zu ändern bzw. zu erstellen.\n\n• Wählen Sie ein Lesezeichen aus der Liste und tippen 'Gehe' um an diese Stelle zu springen. Alternativ können Sie auch auf einen Eintrag in der Liste doppeltippen, um dort hin zu springen.\n\n• Sie können Ihre Lesezeichen mit der Auswahlliste rechts oben nach Kategorie anzeigen."
+    "strGotoFormHelp" = "• Sie können die gewünschte Bibel über die Auswahlliste oben wählen.\n\n• Bei Auswahl von '2×Ansicht' (unten) erscheint oben eine zweite Liste, in der die zweite Bibel für die geteilte Ansicht gewählt werden kann."
+    "strGotoYCHFormHelp" = "• Tippen Sie ein Buch der aktiven Bibel, um zu diesem Buch zu springen.\n\n• Alternativ können Sie ein Buch auswählen, indem Sie die gezeigte Abkürzung schreiben.\n\n• Die aktive Bibel kann über die Auswahlliste oben gewählt werden.\n\n• Durch wählen von '2× Ansicht' (unten) erscheint oben eine zweite Auswahlliste mit der die zweite Bibel für die geteilte Ansicht gewählt werden kann."
+    "strSelectColorFormHelp" = "• wählen Sie die gewünschte Farbe, indem Sie auf ein Kästchen tippen."
+    "strDeleteVerFormHelp" =  "• Um eine Bibel zu löschen, wählen Sie diese aus der Liste und tippen den 'Löschen' Button.\n\n• Es ist nicht möglich die letzte Bibel zu löschen."
+    "strVersionInfoFormHelp" =  "• Hier sehen Sie Informationen zu den installierten Bibeln, wie Copyright, Ursprung, Namen der Übersetzer."
+    "strMemoEditFormHelp" = "• Durch tippen auf 'Export' wird die Notiz in die Memo-Anwendung exportiert."
+    "strAnnoteEditFormHelp" = "• Geben Sie eine persönliche Beschreibung zu dem Lesezeichen ein und tippen Sie 'OK', um sie zu speichern.\n\n• Wenn Sie dieses Formular schließen, kehren Sie wieder zum Hauptfenster bzw. zum Lesezeichen-Fenster zurück."
+    "strSkinChooserFormHelp" = "• Die obere Liste zeigt Oberflächen und Plugins, welche aktiviert sind, an.\n\n• Wählen Sie ein Plugin aus der oberen Liste und tippen 'Abwählen' um es zu deaktivieren.\n\n• Die untere Liste zeigt die deaktivierten Plugins.\n\n• Wählen Sie einen Eintrag aus der unteren Liste und tippen 'Wählen', um ihn zu aktivieren bzw. 'Löschen', um es von aus dem Speicher zu entfernen."
+    "strPrefsFontsHelp" = "• 'Schriftart' kann individuell für Buch, Titel, Kapitel, Versnummerierung und normalen Text eingestellt werden. Jeder dieser Texte kann Fett und in gewählter Farbe (bei Farbdisplay) dargestellt werden.\n\n• 'Hervorheben' wählt die Hintergrundfarbe für Verse, die in den Lesezeichen enthalten sind.\n\n• 'Trennlinie' wählt die Farbe der Linie zwischen den beiden Bibeln in der geteilten Ansicht..\n\n• 'Fettschrift simulieren' zeigt auch Fettschrift auf Geräten, die diese nicht integriert haben.\n\n• 'Schriftgröße' wählt die Größe der Schrift im Hauptfenster. Für manche Schriften, wie der Schmalschrift muss das entsprechende Plugin installiert sein."
+    "strPrefsLayoutHelp" = "• 'Zeilenabstand' setzt die Größe des Abstands zwischen zwei Zeilen.\n\n• 'Wortabstand' setzt den Abstand zwischen zwei Worten.\n\n• 'Gleich breite Versnummern' gleicht die Pixelbreite der Versnummern so an, dass die Verse immer gleich weit eingerückt sind.\n\n• 'Leerzeilen unterdrücken' zeigt mehr Text, indem keine Leerzeilen dargestellt werden.\n\n• 'Fußnoten zeigen als' stellt ein, mit welchen Symbol ausgeblendete Fußnoten angezeigt werden (nicht, Stern oder Kreis). Vorhandene Fußnoten können dann mit 'Bearb.>Fußnoten Ein/Aus' im Menü des Hauptfensters gezeigt werden."
+    "strPrefsNavigationHelp" = "• 'Buchsortierung' stellt ein, ob die Bücher im Buchauswahldialog alphabetisch oder kanonisch gezeigt werden sollen.\n\n• 'Verswahl nach Buchwahl' zeigt automatisch die Versauswahl nach der Buchauswahl an.\n\n• 'Anwendungstasten verwenden' ermöglicht Navigieren mittels der Tasten des Gerätes.\n\n• 'Verlauf speichern' merkt sich die angezeigten Bibelstellen auch nach Beendigung des Programms.\n\n• Ist die Option 'aktiviere Querverweise' gewählt, können Sie durch doppeltippen auf die Versnummer eine Liste mit Querverweisen aufrufen. Dies erfordert die Installation einer Querverweisdatenbank wie 'Treasury of Scripture Knowledge', welche Sie von der Bible+ Website herunterladen können."
+    "strPrefsDisplayHelp" = "• 'Bibel in Titel einblenden' ermöglicht das Anzeigen von Buch und Kapitel/Vers anstatt des Applikationsnamens in der Titelzeile.\n\n• 'Bibel in Titel einblenden' zeigt die aktive Bibel in der Titelzeile. Bei 2× Ansicht wird obere/untere angezeigt.\n\n• 'HiRes Titel' zeichnet die Titelzeile in einer Schriftart mit hoher Auflösung.\n\n• 'Bild weich rollen' rollt den angezeigten Text nach aus dem Fenster, wenn um eine Seite weiter geblättert wird.\n\n• Ist 'Um ganzes Bild rollen' ausgewählt, dann wird um ein ganzes Bild weitergeblättert, anstatt eine Zeile des alten Bildinhaltes zu behalten."
+    "strPrefsPerformanceHelp" = "• 'Beschleunigte Suche' aktiviert den schnellen Suchalgorithmus des ARM Prozessors.\n\n• 'Bild ständig erneuern' baut ständig den Bildschirminhalt neu auf. Dies funktioniert noch nicht ganz, zeichnet z.B. über Menüs.\n\n• 'Schriften nicht für FontHack umcodieren' bringt einen Geschwindigkeitsgewinn für Geräte, welche kein FontHack verwenden. FontHack läuft nur auf Geräten mit Palm OS vor Version 5."
+    "strPrefsInterfaceHelp" = "• 'PPI-Doppeltippen' ermöglicht eine Suche nach dem getippten Wort in einem externen Lexikon, über die Schnittstelle zu dem Programm Plucker (PPI).\n\n"\
+			      "• 'PPI: griechische Zeichenübersetzung' übersetzt Griechische Zeichen mit einer Zeichentabelle, bevor Sie an die PPI-Schnittstelle (s.o.) geschickt werden."
+
+    "strSplitWindowLine" = "Trennlinie"
+    "strEnableXrefs" = "aktiviere Querverweise"
+    "strCategory" = "Kategorie:"
+    "strDetails" = "Details"
+    "strNote" = "Notiz"
+    "strGo" = "Gehe"
+    "strSelectItem" = "Eintrag Auswählen"
+    "strSelectItemMsg" = "Sie müssen einen Eintrag ausgewählt haben, um diesen Befehl auszuführen. Um einen Eintrag auszuwählen, tippen Sie auf dessen Beschreibung."
+
+    /* 2.48 */
+    "strSearchPhrase" = "wie eingegeben"
+    "strSearchTerms"  = "Worte"
+    "strSmartQuote"  = "Autom. Abstand bei Anführungsz."
+    "strOldGoto"     = "Alte Kapitel/Versauswahl"
+    "strLookupInPPI" = "PPI-Doppeltippen"
+    "strXlitPPI"     = "PPI: griechische Zeichenübers."
+    "strGotoMenu"    = "Gehe zu Kapitel/Vers..."
+    "strJumpMenu"    = "Buch wählen..."
+
+    /* 2.46 */
+    "strHiddenFootnotes" = "Fußnoten zeigen als:"
+    "strNoFoot" = "(keine)"
+    "strAltFoot" = "*"
+    "strStdFoot" = "°"
+
+    /* 2.45 */
+    "strNoFontHack" = "Schrift nicht für FontHack umcod."
+    "strSaveHistory" = "Verlauf speichern (problem.)"
+    "strCtnRedraw" = "Bild ständig erneuern (problem.)"
+    "strNoVerMsg" = "Bitte Bibeln mit HotSync\nladen und erneut versuchen.\n\nHinweise auch in der Datei readme.txt\n oder unter http://palmbibleplus.\nsourceforge.net/bibles.html"
+    "strUI" = "UI" /* User Interface */
+    "strFontSize" = "Schriftgröße"
+    "strLarge" = "groß"
+    "strNormal" = "normal"
+    "strTiny" = "klein"
+
+    /* 2.39 */
+    "strHiresTitle" = "HiRes Titel"
+
+    /* 2.31 */
+    "strSkinChooser" = "Oberfläche wählen"
+    "strSkinChooserMenu" = "Oberfläche..."
+    "strEnabled" = "Ausgewählt"
+    "strEnable" = "Wählen"
+    "strDisable" = "Abwählen"
+    "strDisabled" = "verfügbar"
+    "strBusyTitle" = "Bibel in Titel einblenden"
+    "strAnnote" = "Annotation"
+
+    /* 2.3 */
+/*    "strNoVerMsg" = "Synchronisieren Sie Ihre Bibeln neu. Weitere Hinweise finden Sie in der Datei readme.txt oder http://palmbibleplus.\nsourceforge.net/bibles.html"*/
+    "strDisabledSkins" = "Abgeschaltete Oberflächen:"
+    "strEnabledSkins" = "Eingeschaltete Oberflächen:"
+    "strDisableXref" = "Deaktiviere Querverweise"
+    "strEnableHiRes" = "Aktiviere HiRes+"
+
+    "strMisc2" = "Div. II"
+    "strNoFootnotes" = "Fußnoten ausblenden"
+    "strLargeFont" = "Große Schrift"
+    "strEqualVsNumWd" = "Versnummern gleiche Breite"
+
+    /* 2.2 */
+    "strViewer" = "Ansicht"
+    "strAltFootnotes" = "Fußnotenzeichen ist *"
+    "strMisc" = "Div."
+    "strGotoAfterJump" = "Kap.+Versdialog nach Buchwahl"
+    "strEntireScreen" =  "Um ganzes Bild rollen"
+    "strSwitchTitle" =   "Temporäre Vers-Anzeige"
+    "strSortBooknames" = "Sortiere Bücher alphabetisch"
+    "strContinueSearch" = "Weiter"
+    "strSpaceTab"       = "Abstände"
+    "strCaseSensitive" = "ABC<>abc"
+    "strCaseInsensitive" = "ABC=abc"
+    "strGreekTranslit" = "Gr. Zeichenumwandlung"
+    "strHebrewTranslit" = "Hebr. Zeichenumwandlung"
+
+    /* 2.1 */
+    "strSelectAll" = "Alles auswählen"
+    "strOutOfMemory" = "Zu wenig Speicher"
+    "strOutOfMemoryX" = "Zu wenig Speicher (^1)"
+    "strCannotReadBible" = "Diese Bibel darf aufgrund der Gesetzeslage nicht mit diesem Programm geöffnet werden."
+    "strReset" = "Rücksetzen"
+
+    /* 1.0-2.01 */
+    "strHighlight" = "Hervorh."
+    "strHardKeys" = "Anwendungstasten verwenden"
+    "strSmoothScroll" = "Bild weich rollen"
+    "strFastSearch" = "Beschleunigte Suche"
+    "strToggleFootnotes" = "Fußnoten ein/aus"
+    "strJump" = "Buch"
+    "strJumpMenu" = "Buch wählen..."
+    "strUnfiled" = "Nicht abgelegt"
+    "strExport" = "Export"
+    "strImport" = "Import"
+    "strCopy" = "Kopieren"
+    "strCut" = "Ausschneiden"
+    "strPaste" = "Einfügen"
+    "strNotes" = "Notizen"
+    "strUndo" = "Rückgängig"
+    "strCopyAnnotation" = "Anmerkung kopieren"
+    "strPasteAnnotation" = "Anmerkung einfügen"
+    "strSnapshots" = "Schnappschüsse"
+    "strCurrentBook" = "Aktuelles Buch"
+    "strTakeSnapshot" = "+ Schnappschuss"
+    "strDeleteSnapshot" = "- Schnappschuss"
+    "strSnapshotName" = "Schnappschuss benennen"
+    "strSnapshotNameMsg" = "Name des Schnappschusses:"
+    "strExportBookmarks" = "Exportiere Lesezeichen"
+    "strImportBookmarks" = "Importiere Lesezeichen"
+
+    "strBibleReader" = "Bible+"
+    "strEdit" = "Bearb."
+    "strSearch" = "Suchen"
+    "strSearching" = "Suche ...."
+    "strSearchNotFound" = "Text nicht gefunden!"
+    "strSearchResult" = "Suchergebnisse"
+    "strNavigate" = "Navigiere"
+    "strForward" = "Vorwärts"
+    "strBack" = "Zurück"
+    "strGoto" = "Gehe zu"
+    "strBookmark" = "Lesezeichen"
+    "strSearchMenu" = "Suchen..."
+    "strCopyScreen" = "Anzeige kopieren"
+    "strCopyVerse" = "Vers kopieren"
+    "strGotoMenu" = "Gehe zu..."
+    "strBookmarkMenu" = "Lesezeichen..."
+    "strOptions" = "Optionen"
+    "strFontsMenu" = "Schrift..."
+    "strPreferencesMenu" = "Einstellungen..."
+    "strAboutReader" = "Bible+-Info"
+    "strNext" = "Weiter"
+    "strNew" = "Neu"
+    "strClose" = "Schließen"
+    "strPreferences" = "Einstellungen"
+    "strText" = "Text"
+    "strBook" = "Buch"
+    "strChapNo" = "Kap.-Nr."
+    "strVerseNo" = "Vers-Nr."
+    "strTitle" = "Titel"
+    "strBold" = "Fett"
+    "strSpace" = "Zeilenabstand"
+    "strLine" = "Zeile"
+    "strWord" = "Wort"
+    "strVBold" = "Fettschrift simulieren"
+    "strNoBlank" = "Leerzeilen unterdrücken"
+    "strNormView" = "in Normalansicht"
+    "strDualView" = "in 2×Ansicht"
+    "strSelectColor" = "Farbe auswählen"
+    "strSearchText" = "Suchtext"
+    "strOK" = "OK"
+    "strCancel" = "Abbr."
+    "strAdd" = "Hinzufügen"
+    "strDelete" = "Löschen"
+    "strDeleteVerMenu" = "Bibeln löschen..."
+    "strCurrentVerse" = "Aktuell - "
+    "strChapter" = "Kapitel"
+    "strVerse" = "Vers     "
+    "strFrom" = "Von"
+    "strTo" = "Bis"
+    "strDualVer" = "2× Ansicht"
+    "strNoVer" = "Keine Bibeln gefunden"
+    "strFreeWare" = "FREEWARE"
+    "strGnuLicense"  = "Unter GNU GPL-Lizenz"
+    "strCopyright"  = "Copyright bei allen,"
+    "strCopyrightOwner"  = "die mitprogrammiert haben"
+    "strDelVer" = "Lösche Bibeln"
+    "strDelCfm" = "Bibel löschen"
+    "strDelCfmMsg" = "Möchten Sie diese Bibel wirklich löschen?\n\n(Sie können diese Bibel später wieder per Synchronisation installieren.)"
+    "strLastVer" = "Letzte Bibel"
+    "strLastVerMsg" = "Sie können die letzte Bibel nicht löschen!"
+    "strExit" = "PalmBible+ Abbruch"
+    "strExitMsg" = "PalmBible+ wird beendet."
+    "strBookNotFound" = "Buch nicht gefunden"
+    "strVersionInfo" = "Installierte Bibeln"
+    "strVersionInfoMenu" = "Installierte Bibeln..."
+    "strBlankBuffer" = "                                                            "
+END
+
+/*
+    Localized by Horst Roos <horst.roos@uumail.de>
+    Updated by Oliver Ottinger <Oliver.Ottinger@GETRAG.de>
+*/
+
+/*
+    Notes on this localization:
+
+    0. "strFontsMenu" is currently unused.
+       dto. "strNext" is unused.
+       dto. "strAdd" is unused.
+
+    1. The english localization talks uses the terms "bible versions" and
+       "bibles" interchangeably. We will only use the term "Bibel" or
+       "Bibeln" (plural form).
+
+    2. To a user without knowledge about the development history of Bible+
+       the differences of "goto" and "jump" are unclear. Our attempt here
+       is to use "Buch" ("book") in the context of "jump", since the user
+       jumps to a *book*.
+ */
+
+TRANSLATION "GERMAN"
+BEGIN
+    /* New entries for 3.1.x */
+
+"$$KEY: HARD1"                      =   "Taste 1"
+"$$KEY: HARD2"                      =   "Taste 2"
+"$$KEY: HARD3"                      =   "Taste 3"
+"$$KEY: HARD4"                      =   "Taste 4"
+
+    "FAKE_KEY_TAP" = "Auf Anzige tippen"
+    "strSpeaking" = "Spreche Vers"
+    "strWaitForEndOfVerse" = "Bitte auf das Ende des Verses warten."
+
+    "SPEAK_VERSE" = "Vers sprechen"
+    "SPEAK_LABELED_VERSE" = "Vers+Ref sprechen"
+    "SPEAK_TEXT"  = "sprechen start/stopp"
+    "strShowChapterVerseInSearch" = "Kapitel/Vers in Suche anzeigen"
+    "strErrorParsing"   = "Fehler beim parsen"
+    "strErrorParsingX"  = "Die Suchabfrage kann nicht interpretiert werden.  Hilfe durch Tap auf das Information Icon."
+    "strSearchFormHelp" = "• Verwenden Sie die Listen 'Von' (Links) und 'Bis' (rechts) um das erste und letzte Buch der Suche auszuwählen.  Wenn Sie die Auswahl zusätzlich auf Teile von Büchern treffen möchten, aktivieren sie die Vers/Kapitel Auswahl in den Optionen | Einstellungen | Interface.\n\n"\
+				          "• In der Auswahlliste rechts unten kann eingestellt werden, ob zwischen Groß- und Kleinschreibung unterschieden wird (ABC<>abc) oder nicht (ABC=abc) oder es kann Griechische bzw. Hebräische Zeichenumwandlung aktiviert werden.\n\n• Verwenden Sie das Schnappschuss-Icon um die Suchkriterien zu speichern. Ein vordefinierter Schnappschuss ist das aktuell angezeigte Buch.\n\n"\
+                          "• Griechische und Hebräische Texte werden automatisch in romanische Zeichen ungewandelt.  Hebräische Vokalmarkierungen und Griechische Akzente werden gänzlich ignoriert und alle Zeichen werden bei der Suche als Kleinbuchstaben behandelt.\n\n"\
+                          "• Verwenden Sie die Suche 'wie eingegeben' um die eingegebenen Begriffe genau in der Reihenfolge zu finden oder 'Worte', wenn die eingegebenen Begriffe in irgendeiner Reihenfolge innerhalb eines Verses vorkommen dürfen.\n\n"\
+                          "• Links neben dem Eingabfeld für den Suchbegriff befinget sich ein Pop-Up Feld in der Sie die Art der Suche vorgeben können.\n\n 'Wortsuche' findet den/die eingegeben Suchbegriff. Wenn dieser nicht innerhalb eines Wortes vorkommen soll beginnen Sie die Eingabe mit einem Leerzeichen. \n\n Bei der 'Satzsuche' müssen die Worte direkt hintereinander stehen. \n\n Bei der 'Komplex' Suche müssen Sie '?' vorgeben, wenn das Wort innerhalb eines anderen Wortes beginnen oder enden darf. Zusätzlich können sie hier AND NOT und OR auch mit Klammern angeben."\
+						  "• Für den Suchbegriff kann als Platzhalter '?' verwendet werden, um ein oder mehrere Zeichen zu spezifizieren. \n\n Mit 2 Punkten können Sie steuern ob ein Wort vor dem anderen vorkommen muß. /n/n Beispiel: abc..ghi findet 'abc def ghi' aber nicht 'ghi def abc'. /n/n  Der '..' Operator kann auch 2 Suchgruppen trennen Gott ..(schuf or machte) im Expertenmodus findt Verse in denen Gott vorkommt aber auch (schuf oder machte). /n/n Bei den Operatoren ist Groß/Kleinschreibung nicht relvant (not = NoT). /n/n Es können auch Abkürzungen verwendet werden: '&' oder '/' für and '|' für 'or', und auch '-' bzw. '~' für 'not', und '.' oder '...' für '..'.\n\n • Aus technischen Gründen fügen Sie vor Satzzeichen ein Komma ein anstelle von 'Wassern, die' schreiben Sie 'Wassern , die' Dies gilt für die Suche in Satz und die komplexe Suche.\n\n "\
+                          "Griechische Zeichenumwandlung:\n"\
+                          "a\talpha\n"\
+                          "b\tbeta\n"\
+                          "g\tgamma\n"\
+                          "d\tdelta\n"\
+                          "e\tepsilon\n"\
+                          "h\teta\n"\
+                          "y\ttheta\n"\
+                          "i\tiota\n"\
+                          "k\tkappa\n"\
+                          "l\tlambda\n"\
+                          "m\tmu\n"\
+                          "m\tnu\n"\
+                          "x\txi\n"\
+                          "o\tomicron\n"\
+                          "p\tpi\n"\
+                          "r\trho\n"\
+                          "s\tsigma\n"\
+                          "t\ttau\n"\
+                          "u\tupsilon\n"\
+                          "f\tphi\n"\
+                          "c\tchi\n"\
+                          "q\tpsi\n"\
+                          "w\tomega\n\n"\
+                          "Hebräische Zeichenumwandlung:\n"\
+                          "a\talef\n"\
+                          "b\tbet\n"\
+                          "g\tgimel\n"\
+                          "d\tdalet\n"\
+                          "h\the\n"\
+                          "w\tvav\n"\
+                          "z\tzayin\n"\
+                          "x\tkhet\n"\
+                          "j\ttet\n"\
+                          "y\tyod\n"\
+                          "k\tkaf\n"\
+                          "l\tlamed\n"\
+                          "m\tmem\n"\
+                          "n\tnun\n"\
+                          "c\tsamek\n"\
+                          "e\t`ayin\n"\
+                          "p\tpe\n"\
+                          "u\ttsade\n"\
+                          "q\tqof\n"\
+                          "r\tresh\n"\
+                          "s\tshin/sin\n"\
+                          "t\ttav"
+    "strSearchAdvanced" = "Expertenmodus"
+    "strAutoOffInAutoScroll" = "Autm. aus bei autom. Bildlauf"
+    "strAutoOff" = "Autom. aus"
+    "strAutoOffDefault" = "Standard"
+    "strAutoOffNever" = "Nie"
+    "PREVIOUS_BOOK"      = "Buch zurück"
+    "NEXT_BOOK"          = "Buch vor"
+    "strOutOfMemoryZLib" = "Kein Speicher für zlib Daten"
+    "strOutOfMemoryZLibX" = "Sie haben nicht genügend Speicher für diese zlib Operation."
+    "strErrZLib" = "Fehler in der zlib"
+    "strErrZLibX" = "Fehler beim entpacken"
+    "strNoZLib" = "zlib nicht installiert"
+    "strNoZLibX" = "Diese Datenbank benötigt syszlib.prc."
+    "strTapAutoScroll" = "autom. Bildlauf durch tippen"
+    "strKeyboard" = "Tastatur"
+    "strCmdUndo" = "U"
+    "strCmdCut" = "X"
+    "strCmdCopy" = "C"
+    "strCmdPaste" = "V"
+    "strCmdSelectAll" = "A"
+    "strCmdKeyBoard" = "T"
+
+    "strDmxVersionLimit" = "Maximale Anzahl Bibeln"
+    "strPrefsBookmarksColors" = "Lesezeichen-Farben"
+    "strColorMarker" = "Farbmarker"
+    "strForceMaxDepth" = "Maximale Anzahl Farben erzwingen"
+
+    /* New entries for 3.1.0 */
+
+    "strJustify" = "Text ausrichten"
+    "strXlitPPI" = "Zeichenumwandlung vor PPI"
+
+    /* NOTE: lass die Versionsnummer auf 0.99 und sie wird automatisch ersetzt werden. */
+
+    "strVersion" = "0.99"
+
+    /* splash screen wird sich mit jeder Version ändern */
+
+    "strStartup" = "Bible+ 0.99\nUnd du sollst den HERRN, deinen Gott,\n lieb haben von ganzem Herzen, \nvon ganzer Seele und mit \nall deiner Kraft. [5. Mo 6,5]\nDu sollst deinen Nächsten \nlieben wie dich selbst. [3. Mo 19,18]\n\nhttp://palmbibleplus.sourceforge.net/\nBible+ ist Freeware (GNU GPL)."
+    "strSplitHorizontally" = "Fenster nebeneinander"
+    "strRotate"     = "Drehung: "
+    "strRotateNone" = "keine"
+    "strRotateCW"   = "im Uhrzeigersinn"
+    "strRotateCCW"  = "gegen den Uhrzeigersinn"
+
+    "strRatio"      = "Größenverhältnis: "
+
+    "strMinimizeAfterNum" = "Leerzeichen nach Zahl minim."
+    "strPrefsFonts" = "Schrift/Farbe"
+    "strPrefsLayout" = "Layout"
+    "strPrefsNavigation" = "Navigation"
+    "strPrefsDisplay" = "Darstellung"
+    "strPrefsPerformance" = "Leistung"
+    "strPrefsInterface" = "Interface"
+
+    /* Ich konnte den code zur Verschiebung des Titeltextes in den Voreinstellungen
+       nicht korrekt zum laufen bekommen (Hilfe-Icon war immer versteckt bis zum ersten tippen),
+       daher hier ein Text mit führenden Leerzeichen. */
+    "str------Preferences" = "      Einstellungen"
+    "strSplitWindowLine" = "Linie, inaktive Seite"
+    "strSplitWindowLineSelected" = "Linie, aktive Seite"
+    "strEnableXrefs" = "Querverweise aktiv"
+    "strAlphabetically" = "Alphabetisch"
+    "strCanonically" = "Kanonisch"
+
+    "strKeyboardMenu" = "Steuerung anpassen..."
+
+    "NONE"              = "keine Aktion"
+    "FULL_PAGE_UP"      = "Bild hoch"
+    "FULL_PAGE_DOWN"    = "Bild runter"
+    "PREVIOUS_CHAPTER"  = "Kapitel zurück"
+    "NEXT_CHAPTER"      = "Kapitel vor"
+    "PREVIOUS_VERSE"    = "Vers zurück"
+    "NEXT_VERSE"        = "Vers vor"
+    "GO_BACK"              = "zurück"
+    "GO_FORWARD"           = "vor"
+    "DELETE_VERSION_FORM"    = "Bibeln löschen..."
+    "SHOW_BOOK_FORM"       = "Buch wählen..."
+    "SHOW_GOTO_FORM"       = "Gehe zu..."
+    "SHOW_BOOKMARKS_FORM"  = "Lesezeichen"
+    "ADD_BOOKMARK"         = "Lesezeichen hinzufügen"
+    "SHOW_PERSONAL_NOTE_FORM" = "Notizen..."
+    "SHOW_FIND_FORM"          = "Suchen..."
+    "TOGGLE_FOOTNOTES"        = "Fußnoten an/aus"
+    "SPLIT_UNSPLIT_WINDOW"    = "2×/1× Ansicht"
+    "SWAP_SPLIT_WINDOWS"      = "tausche Fenster"
+    "COPY_SCREEN"             = "kopiere Anzeige"
+    "COPY_VERSE"              = "kopiere Vers"
+    "SHOW_PREFERENCES_FORM"   = "Einstellungen..."
+    "SHOW_CONTROLS_FORM"      = "Anpassen..."
+    "SHOW_SNAPSHOT_NAVIGATE_POPUP"    = "Schnappschüsse..."
+    "SHOW_SELECT_BIBLE_POPUP"         = "wähle Bibel"
+    "SHOW_SKINS_FORM"                 = "Oberflächen..."
+    "SHOW_ABOUT_BIBLES_FORM"          = "Installierte Bibeln..."
+    "COMMAND_STROKE"                  = "Iconleiste aufrufen"
+    "MENU"                            = "Menü..."
+    "BRIGHTNESS_ADJUST"               = "Helligkeit einstellen"
+    "TOGGLE_BACKLIGHT"                = "Hintergrundbeleuchtung"
+    "CONTRAST_ADJUST"                 = "Kontrast einstellen"
+    "NEXT_SEARCH_RESULT"              = "nächstes Suchergebnis"
+    "PREVIOUS_SEARCH_RESULT"          = "voriges Suchergebnis"
+    "CROSSREFERENCE"                  = "Querverweis"
+    "VERSE_SEPARATOR"                 = "Verstrenner (:)"
+    "COPY_VERSE_REFERENCE"            = "kopiere Verweis"
+    "TOGGLE_SONY_STATUS_BAR"          = "Sony Statusleiste ein/aus"
+    "ROTATE_CW"                       = "drehe im Uhrzeigersinn"
+    "ROTATE_CCW"                      = "drehe gegen Uhrzeigersinn"
+    "SWAP_SPLIT_TYPE"                 = "Neben-/Untereinander"
+    "WINDOW_DECREASE"                 = "erstes Fenster kleiner"
+    "WINDOW_INCREASE"                 = "erstes Fenster größer"
+    "CHANGE_ACTIVE"                   = "aktives Fenster wechseln"
+    "TOGGLE_AUTOSCROLL"               = "autom. Bildlauf an/aus"
+
+"$$KEYBOARD: SET KEYBOARD / GRAFFITI"        =   "Anpassen"
+"$$KEYBOARD: KEYBOARD OR GRAFFITI"         =   "Tastatur/Graffiti"
+"$$KEYBOARD: SPECIAL KEYS"          =   "Steuerungstasten"
+"$$KEYBOARD: OK"                    =   "OK"
+"$$KEYBOARD: CANCEL"                =   "Abbr."
+"$$KEYBOARD: DEFAULT"               =   "Standard"
+"$$KEYBOARD: CLEAR"                 =   "Entf."
+"$$KEYBOARD: INTERFERENCE MSG1"     =   "Einige Einstellungen könnten zu"
+"$$KEYBOARD: INTERFERENCE MSG2"     =   "Graffiti inkompatibel sein."
+"$$KEYBOARD: HELP"                  =
+    "• Sie können PalmBible+ mit Tastatur, Jog Dial oder 5-Wege Naviagtion bedienen. "\
+    "Ebenso kann PalmBible+ durch schreiben von Graffiti-Zeichen "\
+    "bedient werden."\
+    "\n\n"\
+    "• Druckbare Zeichen wie 'a' oder '$' können direkt mit "\
+    "Graffiti oder Tastatur in das Anpassen-Formular eingegeben und "\
+    "die gewünschte Aktion aus der Auswahlliste gewählt werden."\
+    "\n\n"\
+    "• Steuerungstasten oder Eingaben wie 'Return', 'Jog Up' oder Pfeiltasten "\
+    "müssen aus der linken Auswahlliste gewählt werden. Danach kann die Aktion aus der "\
+    "rechten Liste gewählt werden."\
+    "\n\n"\
+    "• Manche Zeichen werden nicht funktionieren, weil sie schon über die "\
+    "Voreinstellungen für andere Aktionen verwendet werden."\
+    "\n\n"\
+    "• Manche Zeichen sind mit Graffiti 2 inkompatibel. Wenn Sie PalmBible+ "\
+    "mit Graffiti 2 verwenden möchten und hier Anpassungen vornehmen, "\
+    "weisen Sie den Zeichen mit mehreren Strichen keine Aktionen zu. "\
+    "Ebenso werden Sie unerwartete Ergebnisse bekommen, wenn Sie Graffiti 2 "\
+    "Zeichen mit mehreren Strichen eingeben und dem Zeichen l, Leerzeichen, "\
+    "Hochkomma, Minus oder Rücktaste (löschen) eine Aktion zugewiesen haben."
+
+"$$KEY: RETURN"                     =   "Eingabe"
+"$$KEY: TAB"                        =   "Tab"
+"$$KEY: UP"                         =   "Hoch"
+"$$KEY: DOWN"                       =   "Runter"
+"$$KEY: LEFT"                       =   "Links"
+"$$KEY: RIGHT"                      =   "Rechts"
+"$$KEY: BACKSPACE"                  =   "Rücktaste"
+"$$KEY: PAGE UP"                    =   "Bild hoch"
+"$$KEY: PAGE DOWN"                  =   "Bild runter"
+"$$KEY: HARD1"                      =   "Kalender"
+"$$KEY: HARD2"                      =   "Adressen"
+"$$KEY: HARD3"                      =   "Aufgaben"
+"$$KEY: HARD4"                      =   "Memo"
+"FAKE_KEY_NAV_UP"                   =   "Nav Hoch"
+"FAKE_KEY_NAV_DOWN"                 =   "Nav Runter"
+"FAKE_KEY_NAV_LEFT"                 =   "Nav Links"
+"FAKE_KEY_NAV_RIGHT"                =   "Nav Rechts"
+"FAKE_KEY_NAV_PRESS"                =   "Nav Drücken"
+"vchrJogUp"                         =   "Jog Hoch"
+"vchrJogDown"                       =   "Jog Runter"
+"vchrJogPush"                       =   "Jog Drücken"
+"vchrJogPushedUp"                   =   "Jog Hoch Drücken"
+"vchrJogPushedDown"                 =   "Jog Runter Drücken"
+"vchrJogBack"                       =   "Jog Zurück"
+"FAKE_KEY_GESTURE_LEFT"             =   "Strich Links"
+"FAKE_KEY_GESTURE_RIGHT"            =   "Strich Rechts"
+"FAKE_KEY_GESTURE_DIAGONAL_LEFT"    =   "Strich ro-lu"
+"FAKE_KEY_GESTURE_DIAGONAL_RIGHT"   =   "Strich lo-ru"
+"FAKE_KEY_DIVIDER_TAP"              =   "Teiler tippen"
+"FAKE_KEY_BTN_SWAPVER"              =   "Icon 1"
+"FAKE_KEY_BTN_SETVER"               =   "Icon 2"
+"FAKE_KEY_BTN_GOTO"                 =   "Icon 3"
+"FAKE_KEY_BTN_SEARCH"               =   "Icon 4"
+"FAKE_KEY_BTN_BOOKMARK"             =   "Icon 5"
+"FAKE_KEY_BTN_SNAPSHOT"             =   "Icon 6"
+"FAKE_KEY_BTN_TOGGLE_DUAL"          =   "Icon 7"
+
+    "strNewBookmark" = "Neu"
+
+    "strFastGotoFormHelp" = "• Tippen Sie hintereinander die gewünschte Kapitel- und Versnummer.  In der Titelleiste sehen Sie, welches Buch aktiv ist.\n\n• Haben Sie das falsche Kapitel getippt, können Sie mit dem Zurück-Button in der Versauswahl wieder zur Kapitelauswahl zurück.\n\n• Damit große Bücher oder Verse auch ausgewählt werden können, kann dort mit dem 'Vorwärts' Button die nächste Seite mit Kapiteln (oder Versen) aufgerufen werden."
+    "strVerseIncrement"  = "Aktiviere Vers +/- Graffiti"	//Josh Little, 03-29-2004: added to make new verse increment/decrement feature optional
+
+    /* New from Robert O'Connor */
+    "strNotesMenu" = "Persönliche Notizen..."
+    "strSplitUnsplitWindow" = "1× / 2× Ansicht"
+    "strSwapSplitWindows" = "Tausche Fenster"
+    "strNewSearch" = "Neu"
+    "strFontStyle" = "Schrift und Farbe:"
+    "strView" = "Ansicht"
+    "strAddEditBookmark" = "Lesezeichen erstellen/ändern"
+    "strAddBookmarkMenu" = "Neues Lesezeichen..."
+    "strSearchResultFormHelp" = "• Es werden immer 10 Treffer der Suche angezeigt. Tippen Sie 'Weiter' um die nächsten 10 Treffer anzuzeigen.\n\n• Tippen Sie auf eine Zeile in der Ergebnisliste um zu dieser Bibelstelle zu springen.\n\n• Tippen Sie 'Neu' um wieder in den Suchen-Dialog zu wechseln und eine andere Suche zu beginnen.\n\n• Tippen Sie 'Schließen' um die Suche zu beenden und die zuletzt angezeigte Bibelstelle wieder anzuzeigen."
+    "strAddBookmarkFormHelp" = "• 'Ziel' ist der Vers, auf den das Lesezeichen zeigt: Es ist der oberste Vers im Hauptfenster.\n\n• Mit der Auswahlliste 'Kategorie' können Sie dem Lesezeichen eine Kategorie zuordnen. Wenn Sie ein neues Lesezeichen erstellen, ist die Vorgabe die Kategorie, welche in der Lesezeichenübersicht gerade ausgewählt ist.\n\n• Tippen Sie 'Notiz' um Ihrem Lesezeichen eine zusätzliche Beschreibung zu geben."
+    "strBookmarkFormHelp" = "• Tippen Sie 'Neu' um ein neues Lesezeichen für den obersten Vers im Hauptfenster zu erstellen.\n\n• Wählen Sie ein Lesezeichen aus der Liste und tippen 'Details' um dessen Kategorie einzustellen oder die Beschreibung zu ändern bzw. zu erstellen.\n\n• Wählen Sie ein Lesezeichen aus der Liste und tippen 'Gehe' um an diese Stelle zu springen. Alternativ können Sie auch auf einen Eintrag in der Liste doppeltippen, um dort hin zu springen.\n\n• Sie können Ihre Lesezeichen mit der Auswahlliste rechts oben nach Kategorie anzeigen."
+    "strGotoFormHelp" = "• Sie können die gewünschte Bibel über die Auswahlliste oben wählen.\n\n• Bei Auswahl von '2×Ansicht' (unten) erscheint oben eine zweite Liste, in der die zweite Bibel für die geteilte Ansicht gewählt werden kann."
+    "strGotoYCHFormHelp" = "• Tippen Sie ein Buch der aktiven Bibel, um zu diesem Buch zu springen.\n\n• Alternativ können Sie ein Buch auswählen, indem Sie die gezeigte Abkürzung schreiben.\n\n• Die aktive Bibel kann über die Auswahlliste oben gewählt werden.\n\n• Durch wählen von '2× Ansicht' (unten) erscheint oben eine zweite Auswahlliste mit der die zweite Bibel für die geteilte Ansicht gewählt werden kann."
+    "strSelectColorFormHelp" = "• wählen Sie die gewünschte Farbe, indem Sie auf ein Kästchen tippen."
+    "strDeleteVerFormHelp" =  "• Um eine Bibel zu löschen, wählen Sie diese aus der Liste und tippen den 'Löschen' Button.\n\n• Es ist nicht möglich die letzte Bibel zu löschen."
+    "strVersionInfoFormHelp" =  "• Hier sehen Sie Informationen zu den installierten Bibeln, wie Copyright, Ursprung, Namen der Übersetzer."
+    "strMemoEditFormHelp" = "• Durch tippen auf 'Export' wird die Notiz in die Memo-Anwendung exportiert."
+    "strAnnoteEditFormHelp" = "• Geben Sie eine persönliche Beschreibung zu dem Lesezeichen ein und tippen Sie 'OK', um sie zu speichern.\n\n• Wenn Sie dieses Formular schließen, kehren Sie wieder zum Hauptfenster bzw. zum Lesezeichen-Fenster zurück."
+    "strSkinChooserFormHelp" = "• Die obere Liste zeigt Oberflächen und Plugins, welche aktiviert sind, an.\n\n• Wählen Sie ein Plugin aus der oberen Liste und tippen 'Abwählen' um es zu deaktivieren.\n\n• Die untere Liste zeigt die deaktivierten Plugins.\n\n• Wählen Sie einen Eintrag aus der unteren Liste und tippen 'Wählen', um ihn zu aktivieren bzw. 'Löschen', um es von aus dem Speicher zu entfernen."
+    "strPrefsFontsHelp" = "• 'Schriftart' kann individuell für Buch, Titel, Kapitel, Versnummerierung und normalen Text eingestellt werden. Jeder dieser Texte kann Fett und in gewählter Farbe (bei Farbdisplay) dargestellt werden.\n\n• 'Hervorheben' wählt die Hintergrundfarbe für Verse, die in den Lesezeichen enthalten sind.\n\n• 'Trennlinie' wählt die Farbe der Linie zwischen den beiden Bibeln in der geteilten Ansicht..\n\n• 'Fettschrift simulieren' zeigt auch Fettschrift auf Geräten, die diese nicht integriert haben.\n\n• 'Schriftgröße' wählt die Größe der Schrift im Hauptfenster. Für manche Schriften, wie der Schmalschrift muss das entsprechende Plugin installiert sein."
+    "strPrefsLayoutHelp" = "• 'Zeilenabstand' setzt die Größe des Abstands zwischen zwei Zeilen.\n\n• 'Wortabstand' setzt den Abstand zwischen zwei Worten.\n\n• 'Gleich breite Versnummern' gleicht die Pixelbreite der Versnummern so an, dass die Verse immer gleich weit eingerückt sind.\n\n• 'Leerzeilen unterdrücken' zeigt mehr Text, indem keine Leerzeilen dargestellt werden.\n\n• 'Fußnoten zeigen als' stellt ein, mit welchen Symbol ausgeblendete Fußnoten angezeigt werden (nicht, Stern oder Kreis). Vorhandene Fußnoten können dann mit 'Bearb.>Fußnoten Ein/Aus' im Menü des Hauptfensters gezeigt werden."
+    "strPrefsNavigationHelp" = "• 'Buchsortierung' stellt ein, ob die Bücher im Buchauswahldialog alphabetisch oder kanonisch gezeigt werden sollen.\n\n• 'Verswahl nach Buchwahl' zeigt automatisch die Versauswahl nach der Buchauswahl an.\n\n• 'Anwendungstasten verwenden' ermöglicht Navigieren mittels der Tasten des Gerätes.\n\n• 'Verlauf speichern' merkt sich die angezeigten Bibelstellen auch nach Beendigung des Programms.\n\n• Ist die Option 'aktiviere Querverweise' gewählt, können Sie durch doppeltippen auf die Versnummer eine Liste mit Querverweisen aufrufen. Dies erfordert die Installation einer Querverweisdatenbank wie 'Treasury of Scripture Knowledge', welche Sie von der Bible+ Website herunterladen können."
+    "strPrefsDisplayHelp" = "• 'Bibel in Titel einblenden' ermöglicht das Anzeigen von Buch und Kapitel/Vers anstatt des Applikationsnamens in der Titelzeile.\n\n• 'Bibel in Titel einblenden' zeigt die aktive Bibel in der Titelzeile. Bei 2× Ansicht wird obere/untere angezeigt.\n\n• 'HiRes Titel' zeichnet die Titelzeile in einer Schriftart mit hoher Auflösung.\n\n• 'Bild weich rollen' rollt den angezeigten Text nach aus dem Fenster, wenn um eine Seite weiter geblättert wird.\n\n• Ist 'Um ganzes Bild rollen' ausgewählt, dann wird um ein ganzes Bild weitergeblättert, anstatt eine Zeile des alten Bildinhaltes zu behalten."
+    "strPrefsPerformanceHelp" = "• 'Beschleunigte Suche' aktiviert den schnellen Suchalgorithmus des ARM Prozessors.\n\n• 'Bild ständig erneuern' baut ständig den Bildschirminhalt neu auf. Dies funktioniert noch nicht ganz, zeichnet z.B. über Menüs.\n\n• 'Schriften nicht für FontHack umcodieren' bringt einen Geschwindigkeitsgewinn für Geräte, welche kein FontHack verwenden. FontHack läuft nur auf Geräten mit Palm OS vor Version 5."
+    "strPrefsInterfaceHelp" = "• 'PPI-Doppeltippen' ermöglicht eine Suche nach dem getippten Wort in einem externen Lexikon, über die Schnittstelle zu dem Programm Plucker (PPI).\n\n"\
+			      "• 'PPI: griechische Zeichenübersetzung' übersetzt Griechische Zeichen mit einer Zeichentabelle, bevor Sie an die PPI-Schnittstelle (s.o.) geschickt werden."
+
+    "strSplitWindowLine" = "Trennlinie"
+    "strEnableXrefs" = "aktiviere Querverweise"
+    "strCategory" = "Kategorie:"
+    "strDetails" = "Details"
+    "strNote" = "Notiz"
+    "strGo" = "Gehe"
+    "strSelectItem" = "Eintrag Auswählen"
+    "strSelectItemMsg" = "Sie müssen einen Eintrag ausgewählt haben, um diesen Befehl auszuführen. Um einen Eintrag auszuwählen, tippen Sie auf dessen Beschreibung."
+
+    /* 2.48 */
+    "strSearchPhrase" = "wie eingegeben"
+    "strSearchTerms"  = "Worte"
+    "strSmartQuote"  = "Autom. Abstand bei Anführungsz."
+    "strOldGoto"     = "Alte Kapitel/Versauswahl"
+    "strLookupInPPI" = "PPI-Doppeltippen"
+    "strXlitPPI"     = "PPI: griechische Zeichenübers."
+    "strGotoMenu"    = "Gehe zu Kapitel/Vers..."
+    "strJumpMenu"    = "Buch wählen..."
+
+    /* 2.46 */
+    "strHiddenFootnotes" = "Fußnoten zeigen als:"
+    "strNoFoot" = "(keine)"
+    "strAltFoot" = "*"
+    "strStdFoot" = "°"
+
+    /* 2.45 */
+    "strNoFontHack" = "Schrift nicht für FontHack umcod."
+    "strSaveHistory" = "Verlauf speichern (problem.)"
+    "strCtnRedraw" = "Bild ständig erneuern (problem.)"
+    "strNoVerMsg" = "Bitte Bibeln mit HotSync\nladen und erneut versuchen.\n\nHinweise auch in der Datei readme.txt\n oder unter http://palmbibleplus.\nsourceforge.net/bibles.html"
+    "strUI" = "UI" /* User Interface */
+    "strFontSize" = "Schriftgröße"
+    "strLarge" = "groß"
+    "strNormal" = "normal"
+    "strTiny" = "klein"
+
+    /* 2.39 */
+    "strHiresTitle" = "HiRes Titel"
+
+    /* 2.31 */
+    "strSkinChooser" = "Oberfläche wählen"
+    "strSkinChooserMenu" = "Oberfläche..."
+    "strEnabled" = "Ausgewählt"
+    "strEnable" = "Wählen"
+    "strDisable" = "Abwählen"
+    "strDisabled" = "verfügbar"
+    "strBusyTitle" = "Bibel in Titel einblenden"
+    "strAnnote" = "Annotation"
+
+    /* 2.3 */
+/*    "strNoVerMsg" = "Synchronisieren Sie Ihre Bibeln neu. Weitere Hinweise finden Sie in der Datei readme.txt oder http://palmbibleplus.\nsourceforge.net/bibles.html"*/
+    "strDisabledSkins" = "Abgeschaltete Oberflächen:"
+    "strEnabledSkins" = "Eingeschaltete Oberflächen:"
+    "strDisableXref" = "Deaktiviere Querverweise"
+    "strEnableHiRes" = "Aktiviere HiRes+"
+
+    "strMisc2" = "Div. II"
+    "strNoFootnotes" = "Fußnoten ausblenden"
+    "strLargeFont" = "Große Schrift"
+    "strEqualVsNumWd" = "Versnummern gleiche Breite"
+    
+    /* 2.2 */
+    "strViewer" = "Ansicht"
+    "strAltFootnotes" = "Fußnotenzeichen ist *"
+    "strMisc" = "Div."
+    "strGotoAfterJump" = "Kap.+Versdialog nach Buchwahl"
+    "strEntireScreen" =  "Um ganzes Bild rollen"
+    "strSwitchTitle" =   "Temporäre Vers-Anzeige"
+    "strSortBooknames" = "Sortiere Bücher alphabetisch"
+    "strContinueSearch" = "Weiter"
+    "strSpaceTab"       = "Abstände"
+    "strCaseSensitive" = "ABC<>abc"
+    "strCaseInsensitive" = "ABC=abc"
+    "strGreekTranslit" = "Gr. Zeichenumwandlung"
+    "strHebrewTranslit" = "Hebr. Zeichenumwandlung"
+
+    /* 2.1 */
+    "strSelectAll" = "Alles auswählen"
+    "strOutOfMemory" = "Zu wenig Speicher"
+    "strOutOfMemoryX" = "Zu wenig Speicher (^1)"
+    "strCannotReadBible" = "Diese Bibel darf aufgrund der Gesetzeslage nicht mit diesem Programm geöffnet werden."
+    "strReset" = "Rücksetzen"
+
+    /* 1.0-2.01 */
+    "strHighlight" = "Hervorh."
+    "strHardKeys" = "Anwendungstasten verwenden"
+    "strSmoothScroll" = "Bild weich rollen"
+    "strFastSearch" = "Beschleunigte Suche"
+    "strToggleFootnotes" = "Fußnoten ein/aus"
+    "strJump" = "Buch"
+    "strJumpMenu" = "Buch wählen..."
+    "strUnfiled" = "Nicht abgelegt"
+    "strunfiled" = "Nicht abgelegt"
+    "strExport" = "Export"
+    "strImport" = "Import"
+    "strCopy" = "Kopieren"
+    "strCut" = "Ausschneiden"
+    "strPaste" = "Einfügen"
+    "strNotes" = "Notizen"
+    "strUndo" = "Rückgängig"
+    "strCopyAnnotation" = "Anmerkung kopieren"
+    "strPasteAnnotation" = "Anmerkung einfügen"
+    "strSnapshots" = "Schnappschüsse"
+    "strCurrentBook" = "Aktuelles Buch"
+    "strTakeSnapshot" = "+ Schnappschuss"
+    "strDeleteSnapshot" = "- Schnappschuss"
+    "strSnapshotName" = "Schnappschuss benennen"
+    "strSnapshotNameMsg" = "Name des Schnappschusses:"
+    "strExportBookmarks" = "Exportiere Lesezeichen"
+    "strImportBookmarks" = "Importiere Lesezeichen"
+
+    "strBibleReader" = "Bible+"
+    "strEdit" = "Bearb."
+    "strSearch" = "Suchen"
+    "strSearching" = "Suche ...."
+    "strSearchNotFound" = "Text nicht gefunden!"
+    "strSearchResult" = "Suchergebnisse"
+    "strNavigate" = "Navigiere"
+    "strForward" = "Vorwärts"
+    "strBack" = "Zurück"
+    "strGoto" = "Gehe zu"
+    "strBookmark" = "Lesezeichen"
+    "strSearchMenu" = "Suchen..."
+    "strCopyScreen" = "Anzeige kopieren"
+    "strCopyVerse" = "Vers kopieren"
+    "strGotoMenu" = "Gehe zu..."
+    "strBookmarkMenu" = "Lesezeichen..."
+    "strOptions" = "Optionen"
+    "strFontsMenu" = "Schrift..."
+    "strPreferencesMenu" = "Einstellungen..."
+    "strAboutReader" = "Bible+-Info"
+    "strNext" = "Weiter"
+    "strNew" = "Neu"
+    "strClose" = "Schließen"
+    "strPreferences" = "Einstellungen"
+    "strText" = "Text"
+    "strBook" = "Buch"
+    "strChapNo" = "Kap.-Nr."
+    "strVerseNo" = "Vers-Nr."
+    "strTitle" = "Titel"
+    "strBold" = "Fett"
+    "strSpace" = "Zeilenabstand"
+    "strLine" = "Zeile"
+    "strWord" = "Wort"
+    "strVBold" = "Fettschrift simulieren"
+    "strNoBlank" = "Leerzeilen unterdrücken"
+    "strNormView" = "in Normalansicht"
+    "strDualView" = "in 2×Ansicht"
+    "strSelectColor" = "Farbe auswählen"
+    "strSearchText" = "Suchtext"
+    "strOK" = "OK"
+    "strCancel" = "Abbr."
+    "strAdd" = "Hinzufügen"
+    "strDelete" = "Löschen"
+    "strDeleteVerMenu" = "Bibeln löschen..."
+    "strCurrentVerse" = "Aktuell - "
+    "strChapter" = "Kapitel"
+    "strVerse" = "Vers     "
+    "strFrom" = "Von"
+    "strTo" = "Bis"
+    "strDualVer" = "2× Ansicht"
+    "strNoVer" = "Keine Bibeln gefunden"
+    "strFreeWare" = "FREEWARE"
+    "strGnuLicense"  = "Unter GNU GPL-Lizenz"
+    "strCopyright"  = "Copyright bei allen,"
+    "strCopyrightOwner"  = "die mitprogrammiert haben"
+    "strDelVer" = "Lösche Bibeln"
+    "strDelCfm" = "Bibel löschen"
+    "strDelCfmMsg" = "Möchten Sie diese Bibel wirklich löschen?\n\n(Sie können diese Bibel später wieder per Synchronisation installieren.)"
+    "strLastVer" = "Letzte Bibel"
+    "strLastVerMsg" = "Sie können die letzte Bibel nicht löschen!"
+    "strExit" = "PalmBible+ Abbruch"
+    "strExitMsg" = "PalmBible+ wird beendet."
+    "strBookNotFound" = "Buch nicht gefunden"
+    "strVersionInfo" = "Installierte Bibeln"
+    "strVersionInfoMenu" = "Installierte Bibeln..."
+    "strBlankBuffer" = "                                                            "
+END
+

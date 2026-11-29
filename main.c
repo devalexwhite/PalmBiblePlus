@@ -25,7 +25,7 @@
 #include <PalmOS.h>
 #include "profiler/palmprof.h"
 #include "PalmBible.h"
-#include "PalmBible_res.h"
+#include "Palmbible_Res.h"
 #include "grayfont.h"
 #include "keyboard.h"
 #include "keyboardform.h"

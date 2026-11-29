@@ -27,7 +27,7 @@
 
 #include <PalmOS.h>
 #include "PalmBible.h"
-#include "PalmBible_Res.h"
+#include "Palmbible_Res.h"
 
 static DmOpenRef bookmarkDB;
 extern UInt16 currentBookmarkCategory;

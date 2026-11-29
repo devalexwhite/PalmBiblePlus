@@ -23,7 +23,7 @@
 #include "sonyjog.h"
 #include "tw.h"
 #include "PalmBible.h"
-#include "PalmBible_res.h"
+#include "Palmbible_Res.h"
 
 #include "keyboard.h"
 

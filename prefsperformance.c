@@ -27,7 +27,7 @@
 
 #include <PalmOS.h>
 #include "PalmBible.h"
-#include "PalmBible_res.h"
+#include "Palmbible_Res.h"
 #include "prefsperformance.h"
 
 UInt16 versionLimits[] = { 12, 24, 48, 100, 150, 200, 500 };

@@ -25,7 +25,7 @@
 
 #include <PalmOS.h>
 #include "PalmBible.h"
-#include "PalmBible_res.h"
+#include "Palmbible_Res.h"
 #include "rotate.h"
 #include "DIA.h"
 

@@ -27,7 +27,7 @@
 #include <WinGlue.h>
 #include "util.h"
 #include "PalmBible.h"
-#include "PalmBible_res.h"
+#include "Palmbible_Res.h"
 #include "cpuspeed.h"
 #include "DIA.h"
 

@@ -4,7 +4,7 @@
 
 #include <PalmOS.h>
 #include "PalmBible.h"
-#include "PalmBible_res.h"
+#include "Palmbible_Res.h"
 #include "resize.h"
 
 static DmOpenRef memoDB;

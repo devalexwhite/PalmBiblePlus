@@ -28,7 +28,7 @@
 #include <PalmOS.h>
 #include <TblGlue.h>
 #include "PalmBible.h"
-#include "PalmBible_res.h"
+#include "Palmbible_Res.h"
 #include "PalmChars.h"
 #include "DIA.h"
 #include "sonyjog.h"

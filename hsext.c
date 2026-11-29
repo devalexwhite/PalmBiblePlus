@@ -2,7 +2,7 @@
  * $Id: status.c,v 1.3 2009/01/01 00:02:16 rramirez Exp $
  */
 #include "Hs.h"
-#include "hsExt.h"
+#include "hsext.h"
 
 Boolean hsEx = false;
 Boolean hsExGadget = false;

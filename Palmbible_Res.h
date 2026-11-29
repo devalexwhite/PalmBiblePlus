@@ -205,6 +205,7 @@
 #define lblCVLabel      1463    //yihchun
 #define cmdDetails  1464
 #define cmdGo       1465
+#define cmdAppendVerse 1466
 #define	chkBoldBook	1501
 #define	ggtBook	1502
 #define	chkBoldDesc	1503

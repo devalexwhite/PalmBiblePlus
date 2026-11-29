@@ -231,6 +231,39 @@ static MEMOEDIT_SECTION Boolean frmMemoEdit_sclText_OnChange(EventPtr event)
     return false;
 }
 
+static MEMOEDIT_SECTION Boolean frmMemoEdit_AppendVerse(void)
+{
+    FieldType *field = getObjectPtr(fldText);
+    UInt16 end = FldGetTextLength(field);
+    char *reference = InfGetComplexFormattedVerse(currentViewer->version,
+        currentViewer->book, currentViewer->chapter, currentViewer->verse);
+    char entry[128];
+    UInt16 entryLength;
+    UInt16 scrollPos, textHeight, fieldHeight;
+
+    if (reference == NULL)
+        return true;
+
+    entryLength = StrPrintF(entry, "\n\n- %s -\n\n", reference);
+    MemPtrFree(reference);
+
+    if (end + entryLength > FldGetMaxChars(field)) {
+        SndPlaySystemSound(sndError);
+        return true;
+    }
+
+    FrmSetFocus(currentForm, getObjectIndex(fldText));
+    FldSetSelection(field, 0, 0);
+    FldSetInsertionPoint(field, end);
+    FldInsert(field, entry, entryLength);
+    FldGetScrollValues(field, &scrollPos, &textHeight, &fieldHeight);
+    if (textHeight > scrollPos + fieldHeight)
+        FldScrollField(field, textHeight - scrollPos - fieldHeight, winDown);
+    setFieldScrollValue(fldText, sclText);
+
+    return true;
+}
+
 static MEMOEDIT_SECTION void ReturnMemoText()
 {
     char *txt = MemHandleLock(localText);
@@ -337,6 +370,9 @@ Boolean frmMemoEdit_HandleEvent(EventPtr event)
                     break;
                 case cmdOK:
                     ExportText();
+                    break;
+                case cmdAppendVerse:
+                    handled = frmMemoEdit_AppendVerse();
                     break;
                 case btnMemoEditFormHelp:
                     handled = frmMemoEdit_btnMemoEditFormHelp_OnSelect(event);
